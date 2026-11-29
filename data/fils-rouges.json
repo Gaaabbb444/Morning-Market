@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-28T17:59:06+01:00",
+  "mis_a_jour_le": "2026-11-29T14:18:36+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat budgétaire se poursuit avec la révision à la hausse du déficit prévu pour 2027. Le Sénat a adopté une taxe de cinq euros par jour pour les détenus solvables, mesure soutenue par les Républicains et contestée par la gauche. Cette initiative s'ajoute aux efforts demandés aux grandes entreprises et au rétablissement du taux réduit de TVA à 10 % sur les services de télévision payante. Le gouvernement maintient son objectif de déficit public à 5 % pour 2027.",
-      "ou_en_est_on_maj_le": "2026-11-28",
+      "ou_en_est_on": "Le débat budgétaire se poursuit avec la réduction par le Sénat de l'effort financier demandé aux collectivités locales, ramené de 5,5 à environ 2,2 milliards d'euros. Parallèlement, près de 300 dirigeants d'entreprises interpellent l'exécutif pour demander la suppression d'une mesure du budget de la Sécurité sociale limitant les exonérations de cotisations sur les bas salaires. Le gouvernement maintient ses objectifs dans un contexte de forte contestation des mesures d'économies par les différents acteurs économiques et politiques.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -844,6 +844,27 @@
               "titre": "Budget 2027 : le Sénat vote une taxe de cinq euros par jour pour les détenus solvables",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/banques-finance/32930611705287/budget-2027-le-senat-vote-une-taxe-de-cinq-euros-par-jour-pour-les-detenus-solvables"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "Près de 300 patrons demandent la suppression de l'article 7 du budget de la Sécurité sociale sur les exonérations, tandis que le Sénat a réduit l'effort demandé aux collectivités.",
+          "liens": [
+            {
+              "titre": "\"Un surcoût de 500 à 800 euros annuels\" par salarié: Dominique Schelcher, Alexandre Bompard... Près de 300 patrons écrivent à Emmanuel Macron pour réclamer la suppression d'une mesure du budget de la Sécu qui pénaliserait le partage de la valeur",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/un-surcout-de-500-a-800-euros-annuels-par-salarie-dominique-schelcher-alexandre-bompard-pres-de-300-patrons-ecrivent-a-emmanuel-macron-pour-reclamer-la-suppression-d-une-mesure-du-budget-de-la-secu-qui-penaliserait-le-partage-de-la-valeur_AD-202611290173.html"
+            },
+            {
+              "titre": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-copie-gouvernementale-nous-parait-absolument-insoutenable-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales-dans-le-budget-2027_AD-202611290259.html"
+            },
+            {
+              "titre": "OPINION. « Ne pénalisez pas les entreprises qui partagent ! », par Agathe Monpays, Thierry Cotillard, Alexandre Bompard, Daniel Baal et 290 dirigeants",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/13572883350693/opinion-ne-penalisez-pas-les-entreprises-qui-partagent-par-agathe-monpays-thierry-cotillard-alexandre-bompard-daniel-baal-et-290-dirigeants"
             }
           ]
         }
@@ -2071,8 +2092,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l'approche du scrutin de 2027, les candidats précisent leurs programmes économiques. Marine Le Pen propose de rendre progressif l'impôt sur les sociétés pour les PME et de supprimer la surtaxe sur les grands groupes, tandis qu'Édouard Philippe a détaillé son projet de santé prévoyant des économies sur les retraités et chômeurs. Par ailleurs, des notes de think tanks pointent les incohérences de certains programmes et des acteurs économiques expriment leurs inquiétudes face aux propositions en présence.",
-      "ou_en_est_on_maj_le": "2026-11-26",
+      "ou_en_est_on": "À l'approche du scrutin de 2027, les candidats voient leurs programmes économiques et leurs propositions examinés par les experts et les acteurs sectoriels. Les représentants en lice sont notamment interpellés sur les politiques climatiques et la gestion de l'eau, tandis que la viabilité des programmes, à l'instar de celui du Rassemblement national, fait l'objet de vifs débats sur la réalité de leurs recettes fiscales.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2404,6 +2425,27 @@
               "url": "https://www.lemonde.fr/politique/article/2026/11/27/jeu-video-en-crise-le-secteur-interpelle-les-candidats-a-l-election-presidentielle_6815838_823448.html"
             }
           ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "Les candidats à l'élection présidentielle sont interpellés sur les enjeux liés à la gestion de l'eau, tandis que la trajectoire économique du Rassemblement national est critiquée.",
+          "liens": [
+            {
+              "titre": "Impôts, retraite, dépense publique... le RN et son programme économique fragile",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/15697592092813/impots-retraite-depense-publique-le-rn-et-son-programme-economique-fragile"
+            },
+            {
+              "titre": "David Lisnard : mais que se passe-t-il exactement ?",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/david-lisnard-mais-que-se-passe-t-il-exactement"
+            },
+            {
+              "titre": "Climat, infrastructures, financement... Les candidats à la présidentielle appelés à la rescousse pour réformer le modèle de l'eau",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/climat/transitions-ecologiques/43799963252378/climat-infrastructures-financement-les-candidats-a-la-presidentielle-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau"
+            }
+          ]
         }
       ]
     },
@@ -2610,8 +2652,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "Le gouvernement envisage de mobiliser l’épargne réglementée, notamment le Livret A, pour financer des projets d’infrastructure, suscitant l’opposition de certains élus. Des amendements au Budget 2027 ont élargi le prêt à taux zéro et supprimé le tour de vis fiscal sur la location meublée non professionnelle. Une chronique de Capital interroge l’intérêt d’ouvrir un plan d’épargne retraite avant la fin de l’année, reflétant les incertitudes des épargnants. Le débat porte sur les avantages fiscaux du PER face aux perspectives budgétaires.",
-      "ou_en_est_on_maj_le": "2026-11-15",
+      "ou_en_est_on": "Les débats sur la fiscalité de l'épargne s'articulent autour de l'évolution des comportements des ménages, dont les retraits sur certains livrets dépassent les dépôts face aux incertitudes économiques. Des propositions émergent pour orienter l'épargne vers le financement des entreprises, à l'image de la création suggérée d'un plan épargne dépendance, alors que se discute l'utilisation de l'épargne réglementée.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2786,6 +2828,22 @@
               "url": "https://www.bfmtv.com/economie/patrimoine/les-francais-ne-placent-pas-spontanement-l-ethique-en-tete-lorsqu-il-s-agit-d-epargner-plusieurs-criteres-rentrent-en-compte-et-pas-uniquement-le-rendement_AN-202611190502.html"
             }
           ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "L'ancienne ministre Olivia Grégoire propose la création d'un plan épargne dépendance pour inciter les particuliers à financer les PME.",
+          "liens": [
+            {
+              "titre": "Olivia Grégoire, députée Renaissance de Paris : « Je propose la création d’un plan épargne dépendance »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/26859505730542/olivia-gregoire-deputee-renaissance-de-paris-je-propose-la-creation-d-un-plan-epargne-dependance"
+            },
+            {
+              "titre": "Épargne: les Français sont-ils en train de délaisser leurs livrets et de puiser dans leurs économies?",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-epargne-les-francais-sont-ils-en-train-de-delaisser-leurs-livrets-et-de-puiser-dans-leurs-economies_VN-202611290109.html"
+            }
+          ]
         }
       ]
     },
@@ -2800,8 +2858,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'économie française est en récession au troisième trimestre 2026, avec un recul du PIB de 0,2 %. La consommation des ménages en biens reste stable, tandis que la grande distribution demande aux industriels de modérer leurs prix pour 2027. Deux économistes analysent ces indicateurs lors d'une émission hebdomadaire, soulignant la faiblesse de la croissance et la résilience de la consommation. Le débat s'inscrit dans le contexte des négociations commerciales à venir pour 2027.",
-      "ou_en_est_on_maj_le": "2026-11-28",
+      "ou_en_est_on": "L'économie française fait face à une entrée en récession au troisième trimestre 2026, combinée à des tensions sur le pouvoir d'achat et à la préparation des négociations commerciales annuelles entre distributeurs et industriels. Le gouvernement a confirmé un coup de pouce au Smic d'au moins 0,6 %, qui s'ajoute à la revalorisation automatique. Dans le même temps, les acteurs de la grande distribution et le secteur agricole expriment leurs divergences sur la répartition des efforts face à une inflation alimentaire anticipée pour début 2027.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3752,8 +3810,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle fait face à des défis de financement et de forte volatilité sur les marchés, incitant les investisseurs à la prudence. Pour tenter de combler son retard technologique, l'Europe envisage la mise en place d'un fonds souverain de 50 milliards d'euros, mêlant fonds publics et privés. Parallèlement, le développement de nouvelles infrastructures spatiales et l'impact de l'IA sur l'emploi de bureau amènent les DRH à réévaluer les besoins en compétences.",
-      "ou_en_est_on_maj_le": "2026-11-26",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle est marqué par un durcissement des restrictions américaines sur l'accès des entreprises chinoises aux semi-conducteurs. Parallèlement, la forte croissance des besoins énergétiques liée aux centres de données met en lumière des défis d'infrastructure majeurs, notamment aux États-Unis, tandis que la filière européenne discute des investissements nécessaires pour maintenir sa compétitivité technologique.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4547,6 +4605,37 @@
               "titre": "« Tout le monde les regarde » : moins chers et adaptables, les modèles chinois d’IA séduisent aussi les grands groupes français",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/tout-le-monde-les-regarde-moins-chers-et-adaptables-les-modeles-chinois-d-ia-seduisent-aussi-les-grands-groupes-francais-20261126"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "Les États-Unis renforcent leurs restrictions sur l'accès aux semi-conducteurs pour la Chine sur fond de tensions géopolitiques et de forte demande énergétique.",
+          "liens": [
+            {
+              "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html"
+            },
+            {
+              "titre": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/energie/le-pays-n-a-construit-que-10-des-lignes-electriques-dont-il-aura-besoin-l-ia-fait-exploser-la-consommation-mais-les-etats-unis-n-ont-pas-assez-de-lignes-a-haute-tension_AN-202611290077.html"
+            },
+            {
+              "titre": "« La croissance des data centers va profiter à toute une filière »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/la-croissance-des-data-centers-va-profiter-a-toute-une-filiere"
+            },
+            {
+              "titre": "\"On participe à la course en s’achetant un billet en tribune\": la France est à la pointe sur la fusion nucléaire, pourtant elle risque de rater le virage industriel de \"l'énergie du soleil\"",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/energie/on-participe-a-la-course-en-s-achetant-un-billet-en-tribune-la-france-est-a-la-pointe-sur-la-fusion-nucleaire-pourtant-elle-risque-de-rater-le-virage-industriel-de-l-energie-du-soleil_AN-202611290247.html"
+            },
+            {
+              "titre": "Il jure que la France se fera dépasser par le Maroc ou l'Inde: le PDG de la seule licorne de défense française appelle l'armée à accélérer sur la robotisation et l'IA",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/defense/il-jure-que-la-france-se-fera-depasser-par-le-maroc-ou-l-inde-le-pdg-de-la-seule-licorne-de-defense-francaise-appelle-l-armee-a-accelerer-sur-la-robotisation-et-l-ia_AN-202611290081.html"
             }
           ]
         }

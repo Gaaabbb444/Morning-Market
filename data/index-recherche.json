@@ -1,7 +1,223 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-28T17:56:31+01:00",
+  "mis_a_jour_le": "2026-11-29T14:14:22+01:00",
   "entrees": [
+    {
+      "d": "2026-11-29",
+      "i": "bb3a036fea06",
+      "t": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "r": "L’administration américaine a restreint l’accès des entreprises chinoises aux puces américaines, intensifiant la guerre des semi‑conducteurs entre les deux pays.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "94f8daa616fe",
+      "t": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
+      "r": "Le ministre du Commerce Serge Papin a déclaré que l’inflation dans l’alimentaire était inévitable, alors que les prix des denrées ont déjà progressé de 1,3 % sur un an en novembre, avec une hausse de 9,4 % des produits frais par rapport à novembre 2025.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "830d33f39769",
+      "t": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
+      "r": "Une étude indique que les États‑Unis ne construisent que 10 % des lignes électriques nécessaires pour répondre à la demande croissante, notamment due à l’essor de l’intelligence artificielle.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "c5fb69ca26d7",
+      "t": "\"Un surcoût de 500 à 800 euros annuels\" par salarié: Dominique Schelcher, Alexandre Bompard... Près de 300 patrons écrivent à Emmanuel Macron pour réclamer la suppression d'une mesure du budget de la Sécu qui pénaliserait le partage de la valeur",
+      "r": "Près de 300 grands patrons, dont ceux de Carrefour et Bouygues, ont écrit à Emmanuel Macron pour demander la suppression d’un article du budget de la Sécurité sociale qui limiterait les exonérations de cotisations patronales sur les bas salaires.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "9a0913e08056",
+      "t": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
+      "r": "Le Sénat a réduit de 2,2 milliards d’euros l’effort demandé aux collectivités locales, contre les 5,5 milliards initialement prévus dans le projet de loi de finances 2027.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "8140502d88d1",
+      "t": "« La croissance des data centers va profiter à toute une filière »",
+      "r": "Les acteurs de la filière soulignent les besoins d'investissements et la nécessité d'une stratégie européenne cohérente pour le développement des data centers.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "c16fc5fa58b5",
+      "t": "\"On participe à la course en s’achetant un billet en tribune\": la France est à la pointe sur la fusion nucléaire, pourtant elle risque de rater le virage industriel de \"l'énergie du soleil\"",
+      "r": "Un rapport alerte sur le risque pour la France de rater le virage industriel de la fusion nucléaire malgré ses avances en recherche fondamentale.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "7e74daf136ae",
+      "t": "Un hiver rigoureux en Europe pourrait faire monter les prix de l'énergie « encore plus haut », prévient la tête d'une agence",
+      "r": "Le directeur de l'Agence internationale de l'énergie estime impossible un retour du système énergétique à son état d'avant-guerre.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "25a672d23f1d",
+      "t": "Il jure que la France se fera dépasser par le Maroc ou l'Inde: le PDG de la seule licorne de défense française appelle l'armée à accélérer sur la robotisation et l'IA",
+      "r": "Le PDG de Harmattan AI appelle l'armée française à accélérer sur la robotisation et l'IA pour éviter d'être dépassée par des pays comme le Maroc ou l'Inde.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "d5b75724f300",
+      "t": "Plus de 460 incidents impliquant des navires marchands dans le monde en 2026: comment la guerre bouleverse l’économie de la mer",
+      "r": "Les Assises de l'économie de la mer abordent la sécurité maritime, la souveraineté et la décarbonation dans un contexte marqué par plus de 460 incidents impliquant des navires marchands.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "e68b4f239136",
+      "t": "Pour brider l'IA chinoise, Nvidia suspend ses livraisons de puces à l'Asie du Sud-Est",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "7912b70f727c",
+      "t": "Les Suisses votent pour l'assouplissement des règles d'exportations d'armes, les opposants à la réforme y voient une menace pour le principe de neutralité",
+      "r": "Les Suisses ont approuvé par votation une réforme assouplissant les règles d'exportations d'armes, malgré les critiques sur la neutralité.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "3e7377b6be1f",
+      "t": "Comment la guerre au Moyen-Orient redessine l'économie du Golfe",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "1bc4d5664aec",
+      "t": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
+      "r": "La jurisprudence s'adapte aux nouvelles arnaques bancaires, le remboursement des victimes dépendant directement du statut juridique de l'opération en cause.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "7ad7cc8e9af4",
+      "t": "Wake up. La chronique de Charles Consigny",
+      "r": "Face à l'entrée de l'économie française en récession fin novembre, des mesures sont préclamées pour relancer l'activité.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "fccb67c20180",
+      "t": "Impôts, retraite, dépense publique... le RN et son programme économique fragile",
+      "r": "La trajectoire budgétaire et le programme économique de Marine Le Pen présentés en octobre laissent les experts perplexes quant à la réalité de certaines recettes fiscales.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "040ce93735f8",
+      "t": "Le coup de pouce au smic sera d'\"au moins 0,6 %\", confirme le ministre du Travail",
+      "r": "Le ministre du Travail confirme un coup de pouce au Smic d'au moins 0,6 %, s'ajoutant à la hausse automatique liée à l'inflation.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "99021a7b3c91",
+      "t": "\"On grignote nos marges pendant les années inflationnistes\", assure la déléguée générale de la Fédération du commerce et de la distribution",
+      "r": "Alors que les négociations commerciales annuelles vont débuter, la déléguée générale de la Fédération du commerce et de la distribution estime que les industriels doivent faire des efforts après des années inflationnistes.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "7c6620c1b451",
+      "t": "OPINION. « Ne pénalisez pas les entreprises qui partagent ! », par Agathe Monpays, Thierry Cotillard, Alexandre Bompard, Daniel Baal et 290 dirigeants",
+      "r": "Plus de 290 dirigeants demandent au président de la République de ne pas pénaliser dans le budget 2027 les entreprises associant leurs salariés aux résultats.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "9bb079aa5385",
+      "t": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
+      "r": "Le monde agricole exprime ses inquiétudes sur ses revenus à l'approche des négociations annuelles entre la grande distribution et les industriels.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "f03afa2819ab",
+      "t": "À Tarbes, la dernière forge française des obus du canon Caesar en quête d’un sauveur",
+      "r": "La dernière forge française d'obus du canon Caesar est menacée, interrogeant sur l'action du gouvernement en matière de souveraineté.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "6628a993f558",
+      "t": "Du père Noël aux rayons des supermarchés, comment Coca-Cola a fait des fêtes de fin d’année un business mondial",
+      "r": "Le géant américain Coca-Cola déploie une stratégie rigoureuse de ses archives à ses campagnes publicitaires pour stimuler ses ventes à l'approche des fêtes de fin d'année.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "6e6539198732",
+      "t": "Olivia Grégoire, députée Renaissance de Paris : « Je propose la création d’un plan épargne dépendance »",
+      "r": "L'ancienne ministre Olivia Grégoire propose la création d'un plan épargne dépendance et souhaite inciter les particuliers à financer les PME françaises avec leur épargne.",
+      "c": "epargne",
+      "s": "La Tribune",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "7a655a9dba71",
+      "t": "Épargne: les Français sont-ils en train de délaisser leurs livrets et de puiser dans leurs économies?",
+      "r": "Les retraits sur certains livrets d'épargne dépassent les dépôts, reflétant une évolution des habitudes des ménages face à la baisse des taux et aux incertitudes.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "fiscalite-epargne-patrimoine"
+    },
     {
       "d": "2026-11-28",
       "i": "93829894f40b",

@@ -2,6 +2,14 @@
   "version_schema": 1,
   "recaps": [
     {
+      "fichier": "recaps/semaine-2026-W48.json",
+      "type": "semaine",
+      "periode": "2026-W48",
+      "libelle": "Semaine du 23 novembre au 29 novembre 2026",
+      "du": "2026-11-23",
+      "au": "2026-11-29"
+    },
+    {
       "fichier": "recaps/semaine-2026-W47.json",
       "type": "semaine",
       "periode": "2026-W47",

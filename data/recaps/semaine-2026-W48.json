@@ -1,0 +1,94 @@
+{
+  "version_schema": 1,
+  "type": "semaine",
+  "periode": "2026-W48",
+  "libelle": "Semaine du 23 novembre au 29 novembre 2026",
+  "du": "2026-11-23",
+  "au": "2026-11-29",
+  "genere_le": "2026-11-29T14:18:59+01:00",
+  "accroche": "Ralentissement français, récession technique, budget 2027 sous tension, S&P dégrade la note, hausse inflation US, guerre des puces",
+  "synthese": "La conjoncture française s’est détériorée, le PIB recule et le pays entre en récession technique, ce qui remet en cause les hypothèses de croissance du budget 2027. Le gouvernement cherche un compromis budgétaire tout en devant ramener le déficit à 5 % du PIB, sous la pression des marchés après la dégradation de la perspective de notation par S&P. Au niveau européen, les négociations sur le budget de l’UE restent bloquées, menaçant le financement de la PAC française. Aux États‑Unis, l’inflation a atteint 3,8 % et la croissance a bondi, renforçant les attentes d’une nouvelle hausse des taux de la Fed, tandis que Washington prépare de nouveaux droits de douane. Parallèlement, la rivalité technologique s’intensifie avec le durcissement de la guerre des puces entre les États‑Unis et la Chine, impactant les chaînes d’approvisionnement mondiales. Enfin, la BCE se prépare à une nouvelle présidence, ce qui pourrait influencer la politique monétaire face à une inflation persistante dans la zone euro.",
+  "faits_marquants": [
+    {
+      "date": "2026-11-23",
+      "titre": "L'économie française n'en finit plus de ralentir: déjà bonnet d'âne de la zone euro, la France s'enfonce encore plus dans le ralentissement et risque désormais la récession",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/l-economie-francaise-n-en-finit-plus-de-ralentir-deja-bonnet-d-ane-de-la-zone-euro-la-france-s-enfonce-encore-plus-dans-le-ralentissement-et-risque-desormais-la-recession_AV-202611230364.html",
+      "categorie": "croissance",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "7e9cb7afd43e",
+      "a_retenir": null
+    },
+    {
+      "date": "2026-11-24",
+      "titre": "Budget : Sébastien Lecornu tend la main aux parlementaires pour un compromis, sans toucher au déficit",
+      "titre_fr": null,
+      "source": "Le Figaro",
+      "url": "https://www.lefigaro.fr/politique/budget-sebastien-lecornu-tend-la-main-aux-parlementaires-pour-un-compromis-sans-toucher-au-deficit-20261124",
+      "categorie": "finance",
+      "fil_rouge": "budget-2027",
+      "article_id": "b4c77b26ae48",
+      "a_retenir": "Le ministre du Budget tente un compromis sans toucher au déficit, illustrant les tensions budgétaires internes."
+    },
+    {
+      "date": "2026-11-25",
+      "titre": "Une inflation qui grimpe à 3,8% et une croissance qui bondit à 4,3%: l'économie américaine tourne à plein régime et pourrait contraindre la Fed à relever encore ses taux",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/international/une-inflation-qui-grimpe-a-3-8-et-une-croissance-qui-bondit-a-4-3-l-economie-americaine-tourne-a-plein-regime-et-pourrait-contraindre-la-fed-a-relever-encore-ses-taux_AN-202611250638.html",
+      "categorie": "finance",
+      "fil_rouge": "inflation-bce",
+      "article_id": "650bce487d22",
+      "a_retenir": "L'inflation américaine à 3,8 % et la forte croissance poussent la Fed à envisager de nouveaux hausses de taux."
+    },
+    {
+      "date": "2026-11-25",
+      "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/11/25/l-administration-trump-annonce-de-nouveaux-droits-de-douane-contre-ses-principaux-partenaires-commerciaux-dont-l-ue-la-chine-et-le-mexique_6815099_3210.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "7c310b46dc8e",
+      "a_retenir": "Les nouveaux droits de douane américains contre l’UE, la Chine et le Mexique renforcent le protectionnisme commercial."
+    },
+    {
+      "date": "2026-11-26",
+      "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/economie-et-social/bce-l-espagnol-pablo-hernandez-cos-devrait-sauf-surprise-succeder-a-christine-lagarde-en-fevrier-2027/",
+      "categorie": "finance",
+      "fil_rouge": "inflation-bce",
+      "article_id": "ea8619c5b980",
+      "a_retenir": "La nomination du futur président de la BCE influence les anticipations de politique monétaire dans la zone euro."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le budget 2027 reste en négociation, avec des compromis recherchés mais aucune réduction du déficit acceptée."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "S&P a abaissé la perspective de la note souveraine française, reflétant la détérioration de la confiance des marchés."
+    },
+    {
+      "id": "inflation-bce",
+      "evolution": "La nomination du futur président de la BCE intervient alors que l’inflation reste un enjeu majeur pour la politique monétaire."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "La France passe d’un ralentissement à une récession technique, remettant en cause les prévisions de croissance du budget."
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "Les tensions autour des puces et les besoins en infrastructures électriques montrent l’impact croissant de l’IA sur l’économie."
+    },
+    {
+      "id": "budget-ue",
+      "evolution": "Les négociations du budget de l’UE restent bloquées, menaçant le financement de la PAC française."
+    }
+  ]
+}
