@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-29T14:14:22+01:00",
+  "mis_a_jour_le": "2026-11-29T17:58:41+01:00",
   "entrees": [
     {
       "d": "2026-11-29",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-11-29",
+      "i": "59908fabb721",
+      "t": "\"On change de monde\", \"on tâtonne un peu\": comment l'armée de Terre tente de s'adapter à la \"révolution\" des drones et de l'IA",
+      "r": "L'armée de Terre adapte ses équipements au défi technologique en augmentant son parc de drones et en intégrant l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-29",
       "i": "d5b75724f300",
       "t": "Plus de 460 incidents impliquant des navires marchands dans le monde en 2026: comment la guerre bouleverse l’économie de la mer",
       "r": "Les Assises de l'économie de la mer abordent la sécurité maritime, la souveraineté et la décarbonation dans un contexte marqué par plus de 460 incidents impliquant des navires marchands.",
@@ -121,12 +130,30 @@
     },
     {
       "d": "2026-11-29",
+      "i": "60627765f73d",
+      "t": "\"On ne peut pas construire un prix sans tenir compte de nos coûts de production\", alerte Légumes de France à l'approche des négociations commerciales",
+      "r": "À l'approche des négociations commerciales annuelles, Légumes de France alerte sur la nécessité de répercuter les coûts de production face aux pertes subies.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
       "i": "1bc4d5664aec",
       "t": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
       "r": "La jurisprudence s'adapte aux nouvelles arnaques bancaires, le remboursement des victimes dépendant directement du statut juridique de l'opération en cause.",
       "c": "finance",
       "s": "Le Monde",
       "f": null
+    },
+    {
+      "d": "2026-11-29",
+      "i": "9800054001c5",
+      "t": "« Les agents peuvent flouter la frontière entre les activités régulées et non régulées » : le Royaume-Uni fixe les limites de l'IA appliquée aux finances personnelles",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-11-29",
@@ -166,6 +193,15 @@
     },
     {
       "d": "2026-11-29",
+      "i": "5ebb5745f6a7",
+      "t": "Ils sont très coûteux pour les finances publiques et accusés de créer des trappes à bas salaires: la ministre de l'Apprentissage favorable à concentrer les allègements de charges sur les secteurs en tension qui recrutent",
+      "r": "La ministre de l'Apprentissage se prononce pour concentrer les allègements de cotisations patronales sur les secteurs en tension qui recrutent le plus.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-29",
       "i": "7c6620c1b451",
       "t": "OPINION. « Ne pénalisez pas les entreprises qui partagent ! », par Agathe Monpays, Thierry Cotillard, Alexandre Bompard, Daniel Baal et 290 dirigeants",
       "r": "Plus de 290 dirigeants demandent au président de la République de ne pas pénaliser dans le budget 2027 les entreprises associant leurs salariés aux résultats.",
@@ -202,6 +238,15 @@
     },
     {
       "d": "2026-11-29",
+      "i": "10ca90a3edef",
+      "t": "Et si l’entreprise se mettait au service des principes de la République ?",
+      "r": "Un essai de la sociologue Dominique Schnapper et d'Alain Schnapper interroge le rôle de l'entreprise au service de la démocratie et de l'environnement.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-11-29",
       "i": "6e6539198732",
       "t": "Olivia Grégoire, députée Renaissance de Paris : « Je propose la création d’un plan épargne dépendance »",
       "r": "L'ancienne ministre Olivia Grégoire propose la création d'un plan épargne dépendance et souhaite inciter les particuliers à financer les PME françaises avec leur épargne.",
@@ -217,6 +262,15 @@
       "c": "epargne",
       "s": "BFM Business",
       "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-11-29",
+      "i": "151942788d29",
+      "t": "Crédit immobilier indépendant : comment convaincre sa banque sans fiche de paie",
+      "r": "Emprunter sans fiche de paie ni CDI reste possible pour les indépendants en mobilisant bilans comptables, apport, épargne ou co-emprunteur.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
     },
     {
       "d": "2026-11-28",

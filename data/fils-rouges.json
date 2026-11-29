@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-29T14:18:36+01:00",
+  "mis_a_jour_le": "2026-11-29T18:02:17+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat budgétaire se poursuit avec la réduction par le Sénat de l'effort financier demandé aux collectivités locales, ramené de 5,5 à environ 2,2 milliards d'euros. Parallèlement, près de 300 dirigeants d'entreprises interpellent l'exécutif pour demander la suppression d'une mesure du budget de la Sécurité sociale limitant les exonérations de cotisations sur les bas salaires. Le gouvernement maintient ses objectifs dans un contexte de forte contestation des mesures d'économies par les différents acteurs économiques et politiques.",
+      "ou_en_est_on": "Le débat budgétaire s’intensifie avec la réduction de l’effort demandé aux collectivités et la demande des chefs d’entreprise de supprimer l’article 7 du budget de la Sécurité sociale. Le Sénat a également limité la contribution forfaitaire aux frais d’incarcération. S’ajoute la proposition de la ministre de l’Apprentissage de cibler les allègements de charges sur les secteurs en tension, afin de soutenir l’emploi là‑où les besoins sont les plus forts. Le gouvernement doit désormais concilier ces différentes mesures dans le cadre de son objectif de maîtrise des dépenses publiques.",
       "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
@@ -849,7 +849,7 @@
         },
         {
           "date": "2026-11-29",
-          "resume": "Près de 300 patrons demandent la suppression de l'article 7 du budget de la Sécurité sociale sur les exonérations, tandis que le Sénat a réduit l'effort demandé aux collectivités.",
+          "resume": "La ministre de l'Apprentissage propose de concentrer les allègements de cotisations patronales sur les secteurs en tension qui recrutent le plus.",
           "liens": [
             {
               "titre": "\"Un surcoût de 500 à 800 euros annuels\" par salarié: Dominique Schelcher, Alexandre Bompard... Près de 300 patrons écrivent à Emmanuel Macron pour réclamer la suppression d'une mesure du budget de la Sécu qui pénaliserait le partage de la valeur",
@@ -865,6 +865,11 @@
               "titre": "OPINION. « Ne pénalisez pas les entreprises qui partagent ! », par Agathe Monpays, Thierry Cotillard, Alexandre Bompard, Daniel Baal et 290 dirigeants",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/13572883350693/opinion-ne-penalisez-pas-les-entreprises-qui-partagent-par-agathe-monpays-thierry-cotillard-alexandre-bompard-daniel-baal-et-290-dirigeants"
+            },
+            {
+              "titre": "Ils sont très coûteux pour les finances publiques et accusés de créer des trappes à bas salaires: la ministre de l'Apprentissage favorable à concentrer les allègements de charges sur les secteurs en tension qui recrutent",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/france/ils-sont-tres-couteux-pour-les-finances-publiques-et-accuses-de-creer-des-trappes-a-bas-salaires-la-ministre-de-l-apprentissage-favorable-a-concentrer-les-allegements-de-charges-sur-les-secteurs-en-tension-qui-recrutent_AD-202611290309.html"
             }
           ]
         }
@@ -880,8 +885,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "L'agence de notation S&P a abaissé la perspective de la note souveraine de la France de stable à négative, rejoignant les inquiétudes exprimées par Fitch face à la détérioration budgétaire et à l'entrée du pays en récession. Tout en maintenant la note à A+, l'agence pointe les difficultés à réduire le déficit, tandis que la Banque centrale européenne se veut rassurante en écartant un scénario de type grec. Face à ces tensions sur la signature française, les débats persistent sur la trajectoire des finances publiques et les réformes structurelles nécessaires.",
-      "ou_en_est_on_maj_le": "2026-11-28",
+      "ou_en_est_on": "S&P a maintenu la note souveraine de la France à A+ tout en abaissant sa perspective de stable à négative, rappelant les tensions budgétaires et la récession. Cette évolution est perçue, selon un chroniqueur, comme le reflet d’une conjoncture économique difficile combinée à des incertitudes politiques. Fitch partage déjà des inquiétudes similaires, tandis que la BCE rassure en excluant un scénario à la grecque. Le débat porte désormais sur les réponses politiques et structurelles à ces pressions multiples.",
+      "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1237,6 +1242,17 @@
               "titre": "S&P maintient la note de la France mais menace de la dégrader, \"la faute à une politique économique qui soigne le mal par le mal\" selon Éric Coquerel",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/s-p-maintient-la-note-de-la-france-mais-menace-de-la-degrader-la-faute-a-une-politique-economique-qui-soigne-le-mal-par-le-mal-selon-eric-coquerel_8304498.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "Un chroniqueur souligne que la perspective négative de Standard & Poor's reflète à la fois des difficultés économiques et politiques en France.",
+          "liens": [
+            {
+              "titre": "La France « en perspective négative », et pas seulement pour l'économie !",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/la-france-en-perspective-negative-et-pas-seulement-pour-leconomie"
             }
           ]
         }
@@ -2858,7 +2874,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'économie française fait face à une entrée en récession au troisième trimestre 2026, combinée à des tensions sur le pouvoir d'achat et à la préparation des négociations commerciales annuelles entre distributeurs et industriels. Le gouvernement a confirmé un coup de pouce au Smic d'au moins 0,6 %, qui s'ajoute à la revalorisation automatique. Dans le même temps, les acteurs de la grande distribution et le secteur agricole expriment leurs divergences sur la répartition des efforts face à une inflation alimentaire anticipée pour début 2027.",
+      "ou_en_est_on": "L’économie française est en récession depuis le troisième trimestre 2026, avec un recul du PIB de 0,2 %. Le gouvernement a confirmé un revalorisation du Smic d’au moins 0,6 % et les négociations commerciales entre distributeurs et industriels se préparent. Malgré la mobilisation prévue de 5,8 millions d’agents publics, la SNCF et la RATP prévoient un trafic normal, indiquant une résilience du secteur des transports. Le débat se poursuit sur la capacité des entreprises à absorber les pressions inflationnistes et à maintenir la demande.",
       "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
@@ -3796,6 +3812,17 @@
               "url": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/croissance-en-berne-consommation-stable-ou-va-l-economie-francaise_8281877.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-11-29",
+          "resume": "La SNCF et la RATP annoncent que la grève du 1er décembre n’aura pas d’impact sur le trafic, malgré l’appel à la mobilisation de 5,8 millions d’agents publics.",
+          "liens": [
+            {
+              "titre": "Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html"
+            }
+          ]
         }
       ]
     },
@@ -3810,7 +3837,7 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle est marqué par un durcissement des restrictions américaines sur l'accès des entreprises chinoises aux semi-conducteurs. Parallèlement, la forte croissance des besoins énergétiques liée aux centres de données met en lumière des défis d'infrastructure majeurs, notamment aux États-Unis, tandis que la filière européenne discute des investissements nécessaires pour maintenir sa compétitivité technologique.",
+      "ou_en_est_on": "Les restrictions américaines sur l’accès des entreprises chinoises aux semi‑conducteurs se durcissent, tandis que la demande énergétique des data‑centers augmente. Parallèlement, l’armée de Terre française accélère le déploiement de drones et l’intégration de l’IA, montrant une extension de la technologie au secteur de la défense. Les groupes du CAC 40 s’intéressent aux modèles d’IA chinois pour réduire leurs coûts, et les États‑Unis renforcent leurs restrictions. Le débat porte sur la souveraineté technologique européenne et les investissements nécessaires pour soutenir cette dynamique.",
       "ou_en_est_on_maj_le": "2026-11-29",
       "evenements": [
         {
@@ -4610,7 +4637,7 @@
         },
         {
           "date": "2026-11-29",
-          "resume": "Les États-Unis renforcent leurs restrictions sur l'accès aux semi-conducteurs pour la Chine sur fond de tensions géopolitiques et de forte demande énergétique.",
+          "resume": "L’armée de Terre française augmente son parc de drones de 4 000 à 14 000 d’ici fin 2026 et intègre l’IA dans ses systèmes, illustrant l’adoption croissante de l’IA dans le secteur de la défense.",
           "liens": [
             {
               "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
