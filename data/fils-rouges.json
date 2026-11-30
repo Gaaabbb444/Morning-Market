@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-30T16:14:56+01:00",
+  "mis_a_jour_le": "2026-11-30T22:30:23+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat budgétaire s’intensifie alors que le Sénat a adopté la partie recettes du projet de loi de finances pour 2027 en modifiant des dispositions relatives à l'immobilier. Le gouvernement mène des discussions avec les groupes parlementaires, comme le Parti socialiste qui évoque une menace de censure, en ciblant un objectif de déficit à 5 % et le principe de stabilité fiscale. Parallèlement, des revendications persistent, à l'instar de la CGT qui réclame un dégel du point d'indice des fonctionnaires, tandis que l'exécutif cherche des compromis pour concilier maîtrise des dépenses et exigences des partis.",
+      "ou_en_est_on": "Le débat budgétaire s’intensifie alors que le Sénat a adopté la première partie du projet de loi de finances pour 2027 relative aux recettes, avec une issue sur les dépenses qui reste très incertaine. Les employeurs contestent vivement le projet gouvernemental de diminution des allègements de charges, tandis que la Cour des comptes pointe un risque de surchauffe pour le budget de la Défense. Parallèlement, des collectivités comme la ville de Lille augmentent leur taxe foncière en invoquant le coût du budget 2027, alors que l'exécutif cherche des compromis pour concilier maîtrise des dépenses et exigences des partis.",
       "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
@@ -875,7 +875,7 @@
         },
         {
           "date": "2026-11-30",
-          "resume": "Le Sénat a adopté la première partie du projet de loi de finances pour 2027 en modifiant plusieurs dispositions, tandis que le gouvernement discute d'un compromis budgétaire visant un déficit à 5 %.",
+          "resume": "Le Sénat a adopté la première partie du projet de loi de finances pour 2027 relative aux recettes, tandis que la version finale adoptée est jugée de nature à aggraver les comptes publics selon certaines analyses.",
           "liens": [
             {
               "titre": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
@@ -896,6 +896,11 @@
               "titre": "\"Qui est là pendant les canicules, les incendies, les tempêtes, les crises sanitaires, les crises sécuritaires ? Les agents publics. Ça se rémunère\", rappelle Sophie Binet",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-30-novembre-2026_8291306.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Budget : comment les sénateurs ont finalement échoué à contenir le déficit",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/budget-comment-les-senateurs-ont-finalement-echoue-a-contenir-le-deficit-20261130"
             }
           ]
         }
@@ -1310,7 +1315,7 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les tensions au Moyen-Orient continuent de peser sur le marché de l'énergie, entraînant une nouvelle hausse de la facture de référence du gaz en décembre. Les pays exportateurs de pétrole choisissent de repousser la réorganisation de leur production dans l'attente d'une évolution de la situation régionale. En France, la question des réserves stratégiques d'urgence et l'évolution des cours restent au cœur des préoccupations face aux risques d'approvisionnement.",
+      "ou_en_est_on": "Les tensions au Moyen-Orient continuent de peser sur le marché de l'énergie, entraînant une hausse de la facture de référence du gaz en décembre, tandis que les pays exportateurs de pétrole repoussent la réorganisation de leur production. En France, les prix du gazole et de l'essence poursuivent leur chute pour atteindre leur plus bas niveau depuis juillet, offrant un répit partiel aux automobilistes malgré les incertitudes d'approvisionnement.",
       "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
@@ -1741,7 +1746,7 @@
         },
         {
           "date": "2026-11-30",
-          "resume": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut, tandis que la facture de gaz s'alourdit en décembre en raison des tensions au Moyen-Orient.",
+          "resume": "Le tarif moyen du gazole en France a chuté de près de 8 centimes la semaine dernière, selon le ministère de la Transition écologique.",
           "liens": [
             {
               "titre": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut",
@@ -1757,6 +1762,11 @@
               "titre": "OPINION. « \"Un pour tous et chacun pour soi »... Quand les intérêts nationaux aggravent la crise énergétique »",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/idees/1990092420707314/opinion-un-pour-tous-et-chacun-pour-soi-quand-les-interets-nationaux-aggravent-la-crise-energetique"
+            },
+            {
+              "titre": "Carburants : les prix du gazole et de l’essence poursuivent leur chute, au plus bas depuis juillet",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130"
             }
           ]
         }
@@ -1772,8 +1782,8 @@
         "finance",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les dirigeants de la zone euro ont désigné l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne à partir de février 2027. Cette nomination intervient alors que le taux directeur est maintenu à 2,5 % et que l'inflation en France atteint 3,4 % sur un an en octobre, portée par la hausse des prix de l'énergie.",
-      "ou_en_est_on_maj_le": "2026-11-26",
+      "ou_en_est_on": "Les dirigeants de la zone euro ont désigné l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne à partir de février 2027. La croissance de la zone euro pour 2026 est estimée à 1,2 %, portée notamment par les investissements liés à l'intelligence artificielle selon la BCE. Parallèlement, une flambée généralisée des coûts fait craindre une inflation alimentaire inévitable au début de l'année 2027.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-21",
@@ -1953,6 +1963,22 @@
               "titre": "Jézabel Couppey-Soubeyran, économiste : « Pour mettre la politique monétaire au service de la transition écologique, c’est un “pivert” qu’il faut à la tête de la BCE »",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/idees/article/2026/11/27/jezabel-couppey-soubeyran-economiste-pour-mettre-la-politique-monetaire-au-service-de-la-transition-ecologique-c-est-un-pic-vert-qu-il-faut-a-la-tete-de-la-bce_6815809_3232.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "La présidente de la BCE Christine Lagarde anticipe une croissance de la zone euro supérieure aux prévisions en 2026, atteignant 1,2 %, tandis qu'une inflation alimentaire est annoncée pour début 2027.",
+          "liens": [
+            {
+              "titre": "En dépit d'une France qui décroche par rapport à ses voisins, la zone euro devrait dépasser sa prévision de croissance en 2026 avec une hausse de 1,2%",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/en-depit-d-une-france-qui-decroche-par-rapport-a-ses-voisins-la-zone-euro-devrait-depasser-sa-prevision-de-croissance-en-2026-avec-une-hausse-de-1-2_AV-202611300687.html"
+            },
+            {
+              "titre": "Le cocktail infernal d'une inflation alimentaire « inévitable » en 2027",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/le-cocktail-infernal-dune-inflation-alimentaire-inevitable-en-2027"
             }
           ]
         }
@@ -2565,8 +2591,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Les constructeurs européens font face à une concurrence accrue de la Chine, poussant Mercedes‑Benz à suspendre ses investissements en Allemagne et à envisager des fermetures d'usines ou l'allongement du temps de travail. Le syndicat IG Metall s'oppose à ces mesures. Le récent arrêt de la cour néerlandaise interdit à BYD de vendre son SUV clone du Defender dans l'UE, soulignant les enjeux de propriété intellectuelle dans le secteur. Ces développements renforcent le débat européen sur les règles douanières et la protection industrielle.",
-      "ou_en_est_on_maj_le": "2026-11-22",
+      "ou_en_est_on": "Les constructeurs européens font face à une concurrence accrue de la Chine, illustrée par l'offensive agressive de BYD qui brade une large partie de sa gamme sur le marché allemand. Cette situation s'ajoute aux difficultés de Mercedes-Benz, qui a suspendu ses investissements en Allemagne, et aux mesures de chômage partiel prises par Stellantis face à la baisse des commandes. Ces développements renforcent le débat européen sur les règles douanières et la protection industrielle.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2685,6 +2711,17 @@
               "titre": "\"On est quand même inquiets pour l'avenir du site\" : des salariés de Stellantis mis en chômage partiel à Rennes et Mulhouse face aux difficultés du groupe",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/industrie/on-est-quand-meme-inquiets-pour-l-avenir-du-site-des-salaries-de-stellantis-mis-en-chomage-partiel-a-rennes-et-mulhouse-face-aux-difficultes-du-groupe_8303127.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Le constructeur chinois BYD pratique d'importantes réductions de prix en Allemagne, menaçant directement les acteurs européens du secteur.",
+          "liens": [
+            {
+              "titre": "Un modèle deux fois moins cher que son équivalent chez Volkswagen: pourquoi BYD casse les prix en Allemagne avec des rabais allant jusqu'à près de 50%, aides comprises",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/industries/un-modele-deux-fois-moins-cher-que-son-equivalent-chez-volkswagen-pourquoi-byd-casse-les-prix-en-allemagne-avec-des-rabais-allant-jusqu-a-pres-de-50-aides-comprises_AV-202611300698.html"
             }
           ]
         }
@@ -2974,7 +3011,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "Alors que l'économie française est en récession au troisième trimestre 2026, l'actualité sociale et conjoncturelle est marquée par l'ouverture des négociations commerciales entre industriels et distributeurs, avec des anticipations de hausse des prix en rayons pour l'an prochain. Une étude de l'Unedic indique par ailleurs que près de 80 % d'une classe d'âge a déjà été inscrite à France Travail au cours de sa vie. Enfin, la baisse du salaire moyen des cadres et les propositions ciblant les allégements de charges sur les secteurs en tension animent le débat sur l'emploi.",
+      "ou_en_est_on": "Alors que l'économie française est confrontée à une croissance en berne, l'actualité sociale est marquée par un appel à la grève interprofessionnelle de syndicats de la fonction publique et du privé pour de meilleurs salaires. Par ailleurs, des élus locaux ont manifesté leur mécontentement à Bercy concernant le modèle économique et l'avenir de la fibre optique en zone rurale. Les négociations commerciales entre industriels et distributeurs s'ouvrent également dans un contexte de hausses de coûts.",
       "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
@@ -3926,7 +3963,7 @@
         },
         {
           "date": "2026-11-30",
-          "resume": "Une étude de l'Unedic révèle que près de 80 % des Français ont déjà connu le chômage, tandis que les négociations commerciales s'ouvrent entre distributeurs et industriels.",
+          "resume": "Des syndicats appellent à une journée de grève pour demander de meilleurs salaires, tandis que des élus locaux manifestent leur mécontentement concernant la fibre optique.",
           "liens": [
             {
               "titre": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
@@ -3968,7 +4005,7 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Les restrictions américaines sur l'accès aux technologies de pointe se renforcent, à l'image du durcissement des règles de Nvidia et des auditions de son patron au Congrès américain pour éviter les détournements vers la Chine. En Île-de-France, l'essor exponentiel des centres de données dédiés à l'intelligence artificielle soulève un défi énergétique majeur avec une consommation électrique en forte hausse. Parallèlement, l'adoption de l'IA se poursuit dans le secteur privé, comme chez Opella, et interroge la communauté scientifique face aux performances croissantes des modèles.",
+      "ou_en_est_on": "Les restrictions américaines sur l'accès aux technologies de pointe se renforcent, à l'image du durcissement des règles de Nvidia et des auditions de son patron au Congrès américain. Un rapport remis à la Commission européenne prône par ailleurs une accélération de l'usage de l'intelligence artificielle dans l'industrie et l'agriculture. En Île-de-France, l'essor des centres de données dédiés à l'IA soulève des défis énergétiques majeurs, tandis que les entreprises et les administrations poursuivent l'intégration de ces technologies.",
       "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
@@ -4799,7 +4836,7 @@
         },
         {
           "date": "2026-11-30",
-          "resume": "Le dirigeant de Nvidia est auditionné au Congrès américain dans un contexte de durcissement de la régulation, tandis que l'essor des data centers pose des défis énergétiques en Île-de-France.",
+          "resume": "Un rapport remis à la Commission européenne préconise une adoption rapide de l'intelligence artificielle dans l'industrie et l'agriculture.",
           "liens": [
             {
               "titre": "Nvidia et les géants de l'IA ne sont plus en état de grâce à Washington",

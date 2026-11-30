@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-30T16:14:33+01:00",
+  "mis_a_jour_le": "2026-11-30T22:30:04+01:00",
   "entrees": [
     {
       "d": "2026-11-30",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-11-30",
+      "i": "e65d15b1c62d",
+      "t": "En dépit d'une France qui décroche par rapport à ses voisins, la zone euro devrait dépasser sa prévision de croissance en 2026 avec une hausse de 1,2%",
+      "r": "La croissance de la zone euro en 2026 devrait dépasser les prévisions de la Commission européenne pour atteindre 1,2%, selon la présidente de la BCE Christine Lagarde.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-11-30",
       "i": "b0dbe9c57999",
       "t": "Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger",
       "r": "Nvidia renforce le contrôle de l'utilisation de ses puces à l'étranger pour éviter les détournements vers des acteurs chinois.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-11-30",
+      "i": "045d3627ce49",
+      "t": "L’Europe possède une technologie que le monde entier lui envie et les États-Unis veulent l’empêcher de la vendre à la Chine: Bruxelles hausse le ton",
+      "r": "Les États-Unis utilisent l'extraterritorialité de leur droit pour restreindre les exportations d'entreprises technologiques européennes comme ASML vers la Chine.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
       "i": "cab1d3303d16",
       "t": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "r": "",
@@ -153,6 +171,15 @@
       "r": "Thales envisage l'acquisition de Lumibird, une opération qui pourrait générer d'importantes synergies financières et industrielles selon l'analyse financière.",
       "c": "finance",
       "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "ceeb77fa606d",
+      "t": "Wall Street va ouvrir 23 heures sur 24",
+      "r": "Le projet d'ouvrir Wall Street 23 heures sur 24 suscite des débats sur le risque de volatilité accrue et s'oppose aux pratiques des marchés asiatiques.",
+      "c": "finance",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-11-30",
+      "i": "5e414a4dc63c",
+      "t": "Budget : comment les sénateurs ont finalement échoué à contenir le déficit",
+      "r": "Le Sénat a adopté une version du budget qui tend à aggraver les comptes publics pour 2027 malgré la recherche d'économies par le gouvernement.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-30",
       "i": "c5f8c7d54051",
       "t": "Programmes spatiaux européens : une enveloppe budgétaire à revoir à la baisse",
       "r": "Le président du Conseil européen propose une baisse de l'enveloppe budgétaire dédiée à la défense et à l'espace, malgré les critiques de la France et de l'Allemagne.",
@@ -217,6 +253,15 @@
       "c": "ue",
       "s": "Les Echos",
       "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "f8d2a23156e8",
+      "t": "« Ça ira forcément au clash avec Marine Le Pen » : l'Europe, angle mort de la campagne",
+      "r": "A Bruxelles, les regards se tournent vers l'élection présidentielle française, constatant que les propositions des candidats sur l'Europe rencontrent peu d'écho.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
     },
     {
       "d": "2026-11-30",
@@ -256,6 +301,15 @@
     },
     {
       "d": "2026-11-30",
+      "i": "78158991538b",
+      "t": "\"On a des intérêts qui sont parfois contradictoires avec eux\" : les négociations entre industriels et grandes enseignes s'ouvriront le 1er décembre",
+      "r": "Les négociations annuelles entre les industriels et les grandes enseignes de la grande distribution s'ouvrent le 1er décembre.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
       "i": "fb16b79f0e5e",
       "t": "Des retraits de cash au plus haut depuis 2009: les Britanniques font des réserves d'espèces après avoir été appelés par le gouvernement à faire des provisions en cas de crise",
       "r": "Face aux appels du gouvernement à constituer des réserves pour trois jours en cas de crise, les Britanniques ont accumulé 700 millions de livres en espèces.",
@@ -289,6 +343,15 @@
       "c": "epargne",
       "s": "Les Echos",
       "f": "dette-marches"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "1b38d9efe01e",
+      "t": "Pourquoi la location meublée a doublé en vingt ans, déstabilisant le marché locatif",
+      "r": "Une étude de l'Anil montre que le développement de la location meublée, encouragé par des facteurs fiscaux, contribue à la hausse des loyers.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-11-29",
