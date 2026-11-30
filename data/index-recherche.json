@@ -1,7 +1,295 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-29T17:58:41+01:00",
+  "mis_a_jour_le": "2026-11-30T16:14:33+01:00",
   "entrees": [
+    {
+      "d": "2026-11-30",
+      "i": "af7207861f0c",
+      "t": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+      "r": "Une note de 14 pages, produite par l’entourage du ministre du Travail, indique que la réforme des retraites du RN entraînerait un déficit net de 18,5 milliards d’euros en 2032 et un coût estimé à 23 milliards d’euros d’ici 2032.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "c7ffd24b6fe9",
+      "t": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+      "r": "Le Sénat a adopté, le 29 novembre 2026, la partie « recettes » du projet de loi de finances 2027, en maintenant l’abattement fiscal de 10 % sur les pensions de retraite.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "6f0ba67c68f3",
+      "t": "\"Les équipes y vont le couteau entre les dents\" : l'inquiétude d'un patron de PME, à la veille des négociations entre industriels et distributeurs",
+      "r": "À la veille des négociations entre industriels et distributeurs, la hausse des prix alimentaires est attendue autour de 4 % selon le gouvernement.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "82f9297527ae",
+      "t": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
+      "r": "Selon l’Unedic, environ 8 Français sur 10 ont été inscrits au moins une fois à France Travail, d’après une étude portant sur les personnes nées en 1978, aujourd’hui âgées de 48 ans.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "1dbc4d97deb8",
+      "t": "Geler ou annuler une partie de la dette publique, le débat qui divise",
+      "r": "Le débat porte sur la possibilité de geler ou d’annuler une partie de la dette publique, avec des positions divergentes parmi les spécialistes.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "7f5329e647d1",
+      "t": "Comment le fabricant du Doliprane automatise son marketing grâce à l’intelligence artificielle",
+      "r": "Opella automatise le contrôle de ses publications marketing grâce à l'intelligence artificielle, tout en conservant une validation finale humaine.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "08b977d439f1",
+      "t": "Elle voulait fermer toutes ses centrales nucléaires d'ici 2035: avec la victoire de la droite et le choc de la méga-panne, l'Espagne s'apprête à changer de cap",
+      "r": "L'Espagne s'apprête à remettre en cause la sortie du nucléaire prévue d'ici 2035 pour prolonger ses centrales et renforcer sa sécurité énergétique.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "f3935759a234",
+      "t": "Data centers : comment le climat pourrait rebattre les cartes de leur implantation",
+      "r": "Des recherches exclusives mettent en lumière l'influence directe du climat sur l'implantation stratégique des centres de données.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "dd176bc1e54e",
+      "t": "France 2030 : où iront les 10 milliards d’euros restants de ce grand plan d’investissement ?",
+      "r": "Sur les 54 milliards d'euros du plan d'investissement France 2030 dédié à l'innovation, 44,5 milliards avaient été engagés en juin 2026.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "b0dbe9c57999",
+      "t": "Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger",
+      "r": "Nvidia renforce le contrôle de l'utilisation de ses puces à l'étranger pour éviter les détournements vers des acteurs chinois.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "87e2bc2691c2",
+      "t": "Aux Etats-Unis, le tour de vis sur l’immigration prive les entreprises d'employés de bureau étrangers",
+      "r": "Aux États-Unis, les restrictions sur l'immigration légale et les visas de travail privent les entreprises d'employés de bureau étrangers.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "61e8cfe2941e",
+      "t": "En se rendant en Chine, Kim Jong-un dicte son tempo à Donald Trump et Xi Jinping",
+      "r": "A deux semaines du G20 à Miami, le dirigeant nord-coréen se rend en Chine pour préparer d'éventuelles négociations avec les États-Unis.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "fafeb117d3b7",
+      "t": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut",
+      "r": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut en attendant l'évolution de la situation au Proche et Moyen-Orient.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "cab1d3303d16",
+      "t": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "r": "",
+      "c": "finance",
+      "s": "BCE",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "8a3352336472",
+      "t": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller !",
+      "r": "La Bourse de Paris hésite et surveille les taux à long terme après le maintien de la note de la France assortie d'une perspective négative.",
+      "c": "finance",
+      "s": "Capital",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "69adbd4c0718",
+      "t": "Monte Paschi Banque devient Banque Nouvant après son rachat par J.C. Flowers",
+      "r": "L'ancienne filiale française de Monte dei Paschi di Siena est rachetée par J.C. Flowers, devient Banque Nouvant et se recentre sur les services patrimoniaux.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "a3e08854f22b",
+      "t": "Bourse : après la pépite de la défense Exail, Thales va-t-il signer un nouveau coup de maître avec Lumibird ?",
+      "r": "Thales envisage l'acquisition de Lumibird, une opération qui pourrait générer d'importantes synergies financières et industrielles selon l'analyse financière.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "32b4172ef05a",
+      "t": "Les tomates et les courgettes ont déjà flambé de 25% mais pas encore les biscuits et les pâtes: pourquoi l'inflation alimentaire va changer de visage en 2027 et faire mal au porte-monnaie",
+      "r": "Alors que les produits frais ont flambé, les industriels réclament des hausses de tarifs qui devraient se répercuter sur l'ensemble de l'inflation alimentaire.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "ac5f19095a78",
+      "t": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
+      "r": "Le gouvernement discute du budget 2027 avec les groupes parlementaires en ciblant un déficit à 5 % et le principe de stabilité fiscale.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "d7879d9dd970",
+      "t": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
+      "r": "Le premier secrétaire du Parti socialiste évoque une possible censure du budget 2027 tout en participant aux discussions à Matignon.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "cf2d28e38fa1",
+      "t": "5 graphiques pour comprendre pourquoi la France bat des records d’inégalités",
+      "r": "Dix années de politique ont effacé les efforts de redistribution, portant le nombre de personnes pauvres en France à un niveau record depuis 1996.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "c5f8c7d54051",
+      "t": "Programmes spatiaux européens : une enveloppe budgétaire à revoir à la baisse",
+      "r": "Le président du Conseil européen propose une baisse de l'enveloppe budgétaire dédiée à la défense et à l'espace, malgré les critiques de la France et de l'Allemagne.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "1e8f823e584f",
+      "t": "« Pour Pékin comme pour Washington, une Europe divisée est plus facile à conquérir »",
+      "r": "L'économiste Marco Simoni appelle l'Union européenne à s'unir pour faire face aux pressions géopolitiques des États-Unis et de la Chine.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "fc670ebd71b9",
+      "t": "Facebook, Instagram : Bruxelles impose à Meta de simplifier drastiquement le signalement des contenus illicites",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "d4a115ef029d",
+      "t": "Nvidia et les géants de l'IA ne sont plus en état de grâce à Washington",
+      "r": "Le dirigeant de Nvidia, Jensen Huang, fait face à des auditions au Congrès américain dans un contexte de durcissement de la réglementation.",
+      "c": "entreprises",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "58e27e234df6",
+      "t": "La pépite française du spatial Wheere se tourne vers les États-Unis pour lever des fonds",
+      "r": "La jeune entreprise française Wheere s'installe à San Francisco pour se rapprocher de l'écosystème spatial américain et lever des fonds.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "1686515cb44e",
+      "t": "Trois questions pour Jensen Huang de Nvidia lors de son audition devant le Congrès",
+      "r": "Le dirigeant de l'entreprise de puces pour l'intelligence artificielle est auditionné à huis clos par des parlementaires américains.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "20bded01aaab",
+      "t": "Les grands groupes miniers, soumis à des risques inédits, privilégient la rentabilité aux nouveaux projets",
+      "r": "Selon un rapport du cabinet EY, les grands groupes miniers privilégient la rentabilité à court terme face à des risques inédits.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "fb16b79f0e5e",
+      "t": "Des retraits de cash au plus haut depuis 2009: les Britanniques font des réserves d'espèces après avoir été appelés par le gouvernement à faire des provisions en cas de crise",
+      "r": "Face aux appels du gouvernement à constituer des réserves pour trois jours en cas de crise, les Britanniques ont accumulé 700 millions de livres en espèces.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "7804379bd809",
+      "t": "Son taux pourrait passer de 1,7% à 2,5% au 1er février: délaissé par les Français, le Livret A va-t-il redevenir intéressant en 2027?",
+      "r": "Le taux du Livret A pourrait passer de 1,7 % à 2,5 % au 1er février pour s'adapter au rebond de l'inflation.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-11-30",
+      "i": "543deceabe7f",
+      "t": "Immobilier : la portabilité des crédits, une promesse de campagne séduisante... et très risquée",
+      "r": "Plusieurs candidats proposent de rendre obligatoire la portabilité des emprunts immobiliers afin de fluidifier les transactions sur le marché du logement.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-11-30",
+      "i": "859850ef2bfb",
+      "t": "Fonds en euros de l'assurance-vie : quel poids pour la dette française dans vos placements ?",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": "dette-marches"
+    },
     {
       "d": "2026-11-29",
       "i": "bb3a036fea06",

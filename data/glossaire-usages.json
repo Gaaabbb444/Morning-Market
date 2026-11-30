@@ -1,67 +1,135 @@
 {
   "version_schema": 1,
   "notions": {
-    "inflation": [
+    "deficit-public-et-solde-primaire": [
+      {
+        "date": "2026-11-30",
+        "id": "af7207861f0c",
+        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-11-29",
-        "id": "94f8daa616fe",
-        "titre": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
+        "id": "9a0913e08056",
+        "titre": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
+        "date": "2026-11-27",
+        "id": "0883a53f3a0e",
+        "titre": "Budget 2027 : le gouvernement contraint de réviser sa prévision de croissance",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-23",
+        "id": "13caff96d842",
+        "titre": "Budget : une règle d'or bientôt dans la Constitution française pour sortir de la spirale de la dette ?",
+        "source": "Toute l'Europe",
+        "contexte": "Concept du jour"
+      },
+      {
         "date": "2026-11-18",
-        "id": "bec93ec6de44",
-        "titre": "Le paiement en 3 fois devient un crédit à la consommation",
-        "source": "franceinfo",
+        "id": "3909a60cd5bb",
+        "titre": "Budget de la Sécu 2027 : pensions, mutuelles, cotisations, ce que le Sénat a modifié",
+        "source": "Capital",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-11",
-        "id": "4fb60736a818",
-        "titre": "US inflation rose 0.4% in October as price increases cooled and gas costs dipped",
-        "source": "The Guardian",
+        "date": "2026-11-17",
+        "id": "6c823ffe9b7c",
+        "titre": "\"On a vu une forte hausse des écarts entre les taux d'emprunt\": la Commission européenne appelle la France et la Belgique à réduire leur déficit et leur dette",
+        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-01",
-        "id": "113caf33f837",
-        "titre": "« Il ne faut pas renoncer, sinon, c’est la fin de la démocratie » : malgré des cortèges moins fournis, la jeunesse mobilisée",
+        "date": "2026-11-16",
+        "id": "8d7bffb176e0",
+        "titre": "Budget 2027 : le gouvernement face au casse-tête d’une cible de déficit à 5 % intenable ?",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-31",
-        "id": "34d8bdd7b6b9",
-        "titre": "L'Insee prévoit une inflation à 3,4% sur un an en octobre, au plus haut depuis janvier 2024",
-        "source": "franceinfo",
+        "date": "2026-11-13",
+        "id": "fbcdf8b1016f",
+        "titre": "Budget : la majorité sénatoriale veut diminuer le déficit de 6 milliards d'euros de plus",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-10",
+        "id": "1cf014e395d8",
+        "titre": "La Cour des comptes repart à la charge contre les niches fiscales",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-05",
+        "id": "fa30e66b169d",
+        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "18db03c9d05f",
+        "titre": "« Ils ne tiennent plus le manche » : le budget de Sébastien Lecornu s’enfonce dans l’impasse",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "72cc7fef130b",
+        "titre": "Budget : comment le gouvernement compte réduire de plus de 9 milliards d’euros le déficit de la Sécurité sociale",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-30",
+        "id": "5af0963a4958",
+        "titre": "Budget 2027 : les députés votent 28 milliards d’euros de dépenses supplémentaires",
+        "source": "Le Figaro",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-10-27",
-        "id": "1fc158ac434d",
-        "titre": "European gas prices soar to four-year high over winter supply fears",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "transition-energetique": [
-      {
-        "date": "2026-11-29",
-        "id": "830d33f39769",
-        "titre": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
+        "id": "36ad0562eb79",
+        "titre": "L'objectif de déficit public de 5% \"reste intangible\": David Amiel prévient que les 5 milliards d'euros pour répondre à la colère lycéenne devront \"être financés par des efforts supplémentaires\"",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-19",
-        "id": "f40b2eda78ae",
-        "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
-        "source": "La Tribune",
+        "date": "2026-10-26",
+        "id": "c26fa3c4d999",
+        "titre": "La colère sociale fragilise encore davantage les perspectives économiques de la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "6d9f67eeb539",
+        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-20",
+        "id": "2f73fb7a1b50",
+        "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
+        "source": "Le Figaro",
         "contexte": "Top 5 du jour"
       }
     ],
     "politique-budgetaire": [
+      {
+        "date": "2026-11-30",
+        "id": "c7ffd24b6fe9",
+        "titre": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-11-29",
         "id": "c5fb69ca26d7",
@@ -196,117 +264,139 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "deficit-public-et-solde-primaire": [
+    "inflation": [
+      {
+        "date": "2026-11-30",
+        "id": "6f0ba67c68f3",
+        "titre": "\"Les équipes y vont le couteau entre les dents\" : l'inquiétude d'un patron de PME, à la veille des négociations entre industriels et distributeurs",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-11-29",
-        "id": "9a0913e08056",
-        "titre": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
+        "id": "94f8daa616fe",
+        "titre": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-27",
-        "id": "0883a53f3a0e",
-        "titre": "Budget 2027 : le gouvernement contraint de réviser sa prévision de croissance",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-23",
-        "id": "13caff96d842",
-        "titre": "Budget : une règle d'or bientôt dans la Constitution française pour sortir de la spirale de la dette ?",
-        "source": "Toute l'Europe",
-        "contexte": "Concept du jour"
       },
       {
         "date": "2026-11-18",
-        "id": "3909a60cd5bb",
-        "titre": "Budget de la Sécu 2027 : pensions, mutuelles, cotisations, ce que le Sénat a modifié",
-        "source": "Capital",
+        "id": "bec93ec6de44",
+        "titre": "Le paiement en 3 fois devient un crédit à la consommation",
+        "source": "franceinfo",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-17",
-        "id": "6c823ffe9b7c",
-        "titre": "\"On a vu une forte hausse des écarts entre les taux d'emprunt\": la Commission européenne appelle la France et la Belgique à réduire leur déficit et leur dette",
-        "source": "BFM Business",
+        "date": "2026-11-11",
+        "id": "4fb60736a818",
+        "titre": "US inflation rose 0.4% in October as price increases cooled and gas costs dipped",
+        "source": "The Guardian",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-16",
-        "id": "8d7bffb176e0",
-        "titre": "Budget 2027 : le gouvernement face au casse-tête d’une cible de déficit à 5 % intenable ?",
+        "date": "2026-11-01",
+        "id": "113caf33f837",
+        "titre": "« Il ne faut pas renoncer, sinon, c’est la fin de la démocratie » : malgré des cortèges moins fournis, la jeunesse mobilisée",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-13",
-        "id": "fbcdf8b1016f",
-        "titre": "Budget : la majorité sénatoriale veut diminuer le déficit de 6 milliards d'euros de plus",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-10",
-        "id": "1cf014e395d8",
-        "titre": "La Cour des comptes repart à la charge contre les niches fiscales",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-05",
-        "id": "fa30e66b169d",
-        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "18db03c9d05f",
-        "titre": "« Ils ne tiennent plus le manche » : le budget de Sébastien Lecornu s’enfonce dans l’impasse",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "72cc7fef130b",
-        "titre": "Budget : comment le gouvernement compte réduire de plus de 9 milliards d’euros le déficit de la Sécurité sociale",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-30",
-        "id": "5af0963a4958",
-        "titre": "Budget 2027 : les députés votent 28 milliards d’euros de dépenses supplémentaires",
-        "source": "Le Figaro",
+        "date": "2026-10-31",
+        "id": "34d8bdd7b6b9",
+        "titre": "L'Insee prévoit une inflation à 3,4% sur un an en octobre, au plus haut depuis janvier 2024",
+        "source": "franceinfo",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-10-27",
-        "id": "36ad0562eb79",
-        "titre": "L'objectif de déficit public de 5% \"reste intangible\": David Amiel prévient que les 5 milliards d'euros pour répondre à la colère lycéenne devront \"être financés par des efforts supplémentaires\"",
+        "id": "1fc158ac434d",
+        "titre": "European gas prices soar to four-year high over winter supply fears",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "chomage-definition-du-bit": [
+      {
+        "date": "2026-11-30",
+        "id": "82f9297527ae",
+        "titre": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "24834da47d2c",
+        "titre": "Les offres d'emploi au Smic de plus en plus nombreuses",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-26",
-        "id": "c26fa3c4d999",
-        "titre": "La colère sociale fragilise encore davantage les perspectives économiques de la France",
+        "date": "2026-11-17",
+        "id": "9413d8a85d23",
+        "titre": "Pour la première fois, une étude établit un lien entre l'IA et les recrutements: 25.000 offres d'emploi ont disparu en seulement trois mois en France",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "a59fe565fe17",
+        "titre": "Marché du travail aux Etats-Unis : chômage en baisse, créations d’emplois en hausse",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-21",
-        "id": "6d9f67eeb539",
-        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
-        "source": "Capital",
+        "date": "2026-10-26",
+        "id": "aefc29f5f987",
+        "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "dette-publique": [
+      {
+        "date": "2026-11-30",
+        "id": "1dbc4d97deb8",
+        "titre": "Geler ou annuler une partie de la dette publique, le débat qui divise",
+        "source": "Alternatives Économiques",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "8ea8493d0266",
+        "titre": "Plus de 500 milliards d’euros en dix ans : ces fortunes englouties par la France rien que pour payer les intérêts de sa dette",
+        "source": "Le Figaro",
         "contexte": "Concept du jour"
       },
       {
-        "date": "2026-10-20",
-        "id": "2f73fb7a1b50",
-        "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
-        "source": "Le Figaro",
+        "date": "2026-11-06",
+        "id": "c6585b5b1b1d",
+        "titre": "Debt of poorest countries at record $9.4tn high, World Bank data shows",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "retraite-par-repartition": [
+      {
+        "date": "2026-11-30",
+        "id": "af7207861f0c",
+        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "transition-energetique": [
+      {
+        "date": "2026-11-29",
+        "id": "830d33f39769",
+        "titre": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-19",
+        "id": "f40b2eda78ae",
+        "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -944,36 +1034,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "chomage-definition-du-bit": [
-      {
-        "date": "2026-11-22",
-        "id": "24834da47d2c",
-        "titre": "Les offres d'emploi au Smic de plus en plus nombreuses",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "9413d8a85d23",
-        "titre": "Pour la première fois, une étude établit un lien entre l'IA et les recrutements: 25.000 offres d'emploi ont disparu en seulement trois mois en France",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "a59fe565fe17",
-        "titre": "Marché du travail aux Etats-Unis : chômage en baisse, créations d’emplois en hausse",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-26",
-        "id": "aefc29f5f987",
-        "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "sanctions-economiques": [
       {
         "date": "2026-11-22",
@@ -1359,22 +1419,6 @@
         "id": "29955208af0b",
         "titre": "\"Ça a été une bombe pour moi, je me suis senti volé\": l'effondrement des fonds de pension après un pari financier raté inflige de lourdes pertes à des milliers de retraités chiliens qui pensaient avoir choisi le placement le moins risqué",
         "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "dette-publique": [
-      {
-        "date": "2026-11-11",
-        "id": "8ea8493d0266",
-        "titre": "Plus de 500 milliards d’euros en dix ans : ces fortunes englouties par la France rien que pour payer les intérêts de sa dette",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-06",
-        "id": "c6585b5b1b1d",
-        "titre": "Debt of poorest countries at record $9.4tn high, World Bank data shows",
-        "source": "The Guardian",
         "contexte": "Top 5 du jour"
       }
     ],

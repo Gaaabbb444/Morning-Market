@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-29T18:02:17+01:00",
+  "mis_a_jour_le": "2026-11-30T16:14:56+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat budgétaire s’intensifie avec la réduction de l’effort demandé aux collectivités et la demande des chefs d’entreprise de supprimer l’article 7 du budget de la Sécurité sociale. Le Sénat a également limité la contribution forfaitaire aux frais d’incarcération. S’ajoute la proposition de la ministre de l’Apprentissage de cibler les allègements de charges sur les secteurs en tension, afin de soutenir l’emploi là‑où les besoins sont les plus forts. Le gouvernement doit désormais concilier ces différentes mesures dans le cadre de son objectif de maîtrise des dépenses publiques.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "Le débat budgétaire s’intensifie alors que le Sénat a adopté la partie recettes du projet de loi de finances pour 2027 en modifiant des dispositions relatives à l'immobilier. Le gouvernement mène des discussions avec les groupes parlementaires, comme le Parti socialiste qui évoque une menace de censure, en ciblant un objectif de déficit à 5 % et le principe de stabilité fiscale. Parallèlement, des revendications persistent, à l'instar de la CGT qui réclame un dégel du point d'indice des fonctionnaires, tandis que l'exécutif cherche des compromis pour concilier maîtrise des dépenses et exigences des partis.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -872,6 +872,32 @@
               "url": "https://www.bfmtv.com/economie/economie-social/france/ils-sont-tres-couteux-pour-les-finances-publiques-et-accuses-de-creer-des-trappes-a-bas-salaires-la-ministre-de-l-apprentissage-favorable-a-concentrer-les-allegements-de-charges-sur-les-secteurs-en-tension-qui-recrutent_AD-202611290309.html"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Le Sénat a adopté la première partie du projet de loi de finances pour 2027 en modifiant plusieurs dispositions, tandis que le gouvernement discute d'un compromis budgétaire visant un déficit à 5 %.",
+          "liens": [
+            {
+              "titre": "LMNP, PTZ, plus-values : ce que le Sénat a voté pour l'immobilier",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/lmnp-ptz-plus-values-ce-que-le-senat-a-vote-pour-l-immobilier-1532264"
+            },
+            {
+              "titre": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Budget 2027 : \"En l'état, je ne vois pas comment nous ne censurerions pas\", déclare Olivier Faure, premier secrétaire du PS",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "\"Qui est là pendant les canicules, les incendies, les tempêtes, les crises sanitaires, les crises sécuritaires ? Les agents publics. Ça se rémunère\", rappelle Sophie Binet",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-lundi-30-novembre-2026_8291306.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -885,8 +911,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "S&P a maintenu la note souveraine de la France à A+ tout en abaissant sa perspective de stable à négative, rappelant les tensions budgétaires et la récession. Cette évolution est perçue, selon un chroniqueur, comme le reflet d’une conjoncture économique difficile combinée à des incertitudes politiques. Fitch partage déjà des inquiétudes similaires, tandis que la BCE rassure en excluant un scénario à la grecque. Le débat porte désormais sur les réponses politiques et structurelles à ces pressions multiples.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "S&P a maintenu la note souveraine de la France à A+ tout en abaissant sa perspective de stable à négative, maintenant la pression sur les taux à long terme et la Bourse de Paris. Cette situation relance les débats sur la gestion des finances publiques, entre l'option d'un gel de la dette suggérée par Jean-Luc Mélenchon et l'hypothèse de son annulation défendue par certains économistes. La BCE écarte quant à elle un scénario à la grecque, alors que persistent les incertitudes politiques et économiques.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1255,6 +1281,22 @@
               "url": "https://www.lopinion.fr/economie/la-france-en-perspective-negative-et-pas-seulement-pour-leconomie"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "La Bourse de Paris hésite après le maintien de la note souveraine de la France assortie d'une perspective négative, tandis que le débat divise sur un éventuel gel ou une annulation de la dette publique.",
+          "liens": [
+            {
+              "titre": "Geler ou annuler une partie de la dette publique, le débat qui divise",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/geler-ou-annuler-une-partie-de-la-dette-publique-le-debat-qui-divise_30-11-2026"
+            },
+            {
+              "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller !",
+              "source": "Capital",
+              "url": "https://www.capital.fr/entreprises-marches/cac-40-la-bourse-hesite-apres-le-sursis-sur-la-note-de-la-france-le-taux-a-10-ans-a-surveiller-1532261"
+            }
+          ]
         }
       ]
     },
@@ -1268,8 +1310,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "La tension au Moyen-Orient persiste, mais les marchés anticipent désormais une offre excédentaire qui fait baisser les prix du pétrole. Cette perspective intervient avant la réunion de l'Opep+ prévue ce dimanche, où seront définis les quotas pour 2027. En France, la baisse des prix du fioul soutient les achats des ménages, tandis que les tarifs globaux restent élevés. Les acteurs du secteur surveillent les décisions de l'Opep+ comme principal déterminant de l'évolution des cours.",
-      "ou_en_est_on_maj_le": "2026-11-28",
+      "ou_en_est_on": "Les tensions au Moyen-Orient continuent de peser sur le marché de l'énergie, entraînant une nouvelle hausse de la facture de référence du gaz en décembre. Les pays exportateurs de pétrole choisissent de repousser la réorganisation de leur production dans l'attente d'une évolution de la situation régionale. En France, la question des réserves stratégiques d'urgence et l'évolution des cours restent au cœur des préoccupations face aux risques d'approvisionnement.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1696,6 +1738,27 @@
               "url": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/29787161946587/petrole-la-menace-dune-offre-excedentaire-fait-reculer-les-cours-malgre-les-tensions-au-moyen-orient"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut, tandis que la facture de gaz s'alourdit en décembre en raison des tensions au Moyen-Orient.",
+          "liens": [
+            {
+              "titre": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-pays-exportateurs-de-petrole-repoussent-la-reorganisation-de-leur-production-de-brut_8284073.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "La facture de gaz s'alourdit encore en décembre, nouvelle conséquence de la guerre au Moyen-Orient et d'une bataille pour s'approvisionner avant l'hiver",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/environnement/energie/la-facture-de-gaz-s-alourdit-encore-en-decembre-nouvelle-consequence-de-la-guerre-au-moyen-orient-et-d-une-bataille-pour-s-approvisionner-avant-l-hiver_8301480.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "OPINION. « \"Un pour tous et chacun pour soi »... Quand les intérêts nationaux aggravent la crise énergétique »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/idees/1990092420707314/opinion-un-pour-tous-et-chacun-pour-soi-quand-les-interets-nationaux-aggravent-la-crise-energetique"
+            }
+          ]
         }
       ]
     },
@@ -2108,8 +2171,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l'approche du scrutin de 2027, les candidats voient leurs programmes économiques et leurs propositions examinés par les experts et les acteurs sectoriels. Les représentants en lice sont notamment interpellés sur les politiques climatiques et la gestion de l'eau, tandis que la viabilité des programmes, à l'instar de celui du Rassemblement national, fait l'objet de vifs débats sur la réalité de leurs recettes fiscales.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "À l'approche des échéances électorales, les programmes économiques font l'objet d'évaluations poussées, à l'instar d'une note du ministère du Travail estimant que la réforme des retraites du Rassemblement national générerait un déficit de 18,5 milliards d'euros en 2032. Les candidats voient leurs propositions passées au crible par les experts, qu'il s'agisse de la portabilité des crédits immobiliers, de mesures pour une alimentation durable ou des relations entretenues par les partis populistes avec les milieux économiques.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2462,6 +2525,32 @@
               "url": "https://www.latribune.fr/article/climat/transitions-ecologiques/43799963252378/climat-infrastructures-financement-les-candidats-a-la-presidentielle-appeles-a-la-rescousse-pour-reformer-le-modele-de-leau"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Une note ministérielle critique la réforme des retraites du Rassemblement national, tandis que l'AfD en Allemagne et divers acteurs en France multiplient les propositions économiques à l'approche des scrutins.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html"
+            },
+            {
+              "titre": "Il ne veut plus revenir au deutsche mark mais compte renouer avec la Russie pour son gaz: comme Marine Le Pen en France, l'AfD se rapproche (discrètement) des grands patrons allemands",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/international/il-ne-veut-plus-revenir-au-deutsche-mark-mais-compte-renouer-avec-la-russie-pour-son-gaz-comme-marine-le-pen-en-france-l-af-d-se-rapproche-discretement-des-grands-patrons-allemands_AN-202611300560.html"
+            },
+            {
+              "titre": "Immobilier : la portabilité des crédits, une promesse de campagne séduisante... et très risquée",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/immobilier-la-portabilite-des-credits-une-promesse-de-campagne-seduisante-et-tres-risquee"
+            },
+            {
+              "titre": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -2610,8 +2699,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Le financement des engagements européens fait l'objet de nouvelles discussions budgétaires avec la présentation par Antonio Costa d'un projet de budget de l'UE pour la période 2028-2034 réduit de 204 milliards d'euros, jugé insuffisant par l'Élysée. Le Premier ministre estonien Kristen Michal a par ailleurs souligné qu'un emprunt commun des Vingt-Sept serait probablement nécessaire pour assurer le soutien financier à l'Ukraine en 2027.",
-      "ou_en_est_on_maj_le": "2026-11-21",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel se tendent avec la proposition d'Antonio Costa de réduire l'enveloppe budgétaire de l'UE pour la période 2028-2034, notamment sur les volets défense et espace, ce qui suscrit les réticences de la France et de l'Allemagne. Cette discussion budgétaire se superpose aux exigences de financement pour l'Ukraine et aux différents ultimatums fixés pour parvenir à un accord.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -2654,6 +2743,17 @@
               "titre": "« S’il n’y a pas d’accord au 31 décembre… » : l’ultimatum de Macron pour trouver un deal sur le budget européen",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/sil-ny-a-pas-daccord-au-31-decembre-lultimatum-de-macron-pour-trouver-un-deal-sur-le-budget-europeen"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Le président du Conseil européen propose une baisse de l'enveloppe budgétaire dédiée à la défense et à l'espace, malgré les critiques des États membres.",
+          "liens": [
+            {
+              "titre": "Programmes spatiaux européens : une enveloppe budgétaire à revoir à la baisse",
+              "source": "La Tribune",
+              "url": "https://air-cosmos.latribune.fr/article/espace/3696775132646/programmes-spatiaux-europeens-une-enveloppe-budgetaire-a-revoir-a-la-baisse"
             }
           ]
         }
@@ -2874,8 +2974,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L’économie française est en récession depuis le troisième trimestre 2026, avec un recul du PIB de 0,2 %. Le gouvernement a confirmé un revalorisation du Smic d’au moins 0,6 % et les négociations commerciales entre distributeurs et industriels se préparent. Malgré la mobilisation prévue de 5,8 millions d’agents publics, la SNCF et la RATP prévoient un trafic normal, indiquant une résilience du secteur des transports. Le débat se poursuit sur la capacité des entreprises à absorber les pressions inflationnistes et à maintenir la demande.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "Alors que l'économie française est en récession au troisième trimestre 2026, l'actualité sociale et conjoncturelle est marquée par l'ouverture des négociations commerciales entre industriels et distributeurs, avec des anticipations de hausse des prix en rayons pour l'an prochain. Une étude de l'Unedic indique par ailleurs que près de 80 % d'une classe d'âge a déjà été inscrite à France Travail au cours de sa vie. Enfin, la baisse du salaire moyen des cadres et les propositions ciblant les allégements de charges sur les secteurs en tension animent le débat sur l'emploi.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3823,6 +3923,37 @@
               "url": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html"
             }
           ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Une étude de l'Unedic révèle que près de 80 % des Français ont déjà connu le chômage, tandis que les négociations commerciales s'ouvrent entre distributeurs et industriels.",
+          "liens": [
+            {
+              "titre": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/social/emploi-presque-tous-les-francais-sont-concernes-par-le-chomage-durant-leur-vie-professionnelle-devoile-une-etude-20261130"
+            },
+            {
+              "titre": "\"Profiteurs\", \"fainéants\"... Les Français ont des préjugés sur les chômeurs, pourtant près de 80% d'une classe d'âge a déjà été au chômage",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/profiteurs-faineants-les-francais-ont-des-prejuges-sur-les-chomeurs-pourtant-pres-de-80-d-une-classe-d-age-a-deja-ete-au-chomage_AN-202611300462.html"
+            },
+            {
+              "titre": "Négociations commerciales : «On sera entre 3 et 4% d’inflation» dans les rayons en avril prochain, avance le PDG de Carrefour",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conso/negociations-commerciales-on-sera-entre-3-et-4-d-inflation-dans-les-rayons-en-avril-prochain-avance-le-pdg-de-carrefour-20261130"
+            },
+            {
+              "titre": "Concentrer les allégements de charge dans les secteurs qui ont le plus de mal à recruter, bonne ou mauvaise idée ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/concentrer-les-allegements-de-charge-dans-les-secteurs-qui-ont-le-plus-de-mal-a-recruter-bonne-ou-mauvaise-idee_8284037.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "«Les remerciements sont appréciables, mais ils ne remplacent pas le salaire» : la rémunération, premier facteur de la grogne des cadres",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/vie-professionnelle/les-remerciements-sont-appreciables-mais-ils-ne-remplacent-pas-le-salaire-la-remuneration-premier-facteur-de-la-grogne-des-cadres-20261130"
+            }
+          ]
         }
       ]
     },
@@ -3837,8 +3968,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Les restrictions américaines sur l’accès des entreprises chinoises aux semi‑conducteurs se durcissent, tandis que la demande énergétique des data‑centers augmente. Parallèlement, l’armée de Terre française accélère le déploiement de drones et l’intégration de l’IA, montrant une extension de la technologie au secteur de la défense. Les groupes du CAC 40 s’intéressent aux modèles d’IA chinois pour réduire leurs coûts, et les États‑Unis renforcent leurs restrictions. Le débat porte sur la souveraineté technologique européenne et les investissements nécessaires pour soutenir cette dynamique.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "Les restrictions américaines sur l'accès aux technologies de pointe se renforcent, à l'image du durcissement des règles de Nvidia et des auditions de son patron au Congrès américain pour éviter les détournements vers la Chine. En Île-de-France, l'essor exponentiel des centres de données dédiés à l'intelligence artificielle soulève un défi énergétique majeur avec une consommation électrique en forte hausse. Parallèlement, l'adoption de l'IA se poursuit dans le secteur privé, comme chez Opella, et interroge la communauté scientifique face aux performances croissantes des modèles.",
+      "ou_en_est_on_maj_le": "2026-11-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4663,6 +4794,37 @@
               "titre": "Il jure que la France se fera dépasser par le Maroc ou l'Inde: le PDG de la seule licorne de défense française appelle l'armée à accélérer sur la robotisation et l'IA",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/entreprises/defense/il-jure-que-la-france-se-fera-depasser-par-le-maroc-ou-l-inde-le-pdg-de-la-seule-licorne-de-defense-francaise-appelle-l-armee-a-accelerer-sur-la-robotisation-et-l-ia_AN-202611290081.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "resume": "Le dirigeant de Nvidia est auditionné au Congrès américain dans un contexte de durcissement de la régulation, tandis que l'essor des data centers pose des défis énergétiques en Île-de-France.",
+          "liens": [
+            {
+              "titre": "Nvidia et les géants de l'IA ne sont plus en état de grâce à Washington",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/nvidia-et-les-geants-de-lia-ne-sont-plus-en-etat-de-grace-a-washington"
+            },
+            {
+              "titre": "Nvidia annonce renforcer le contrôle de l'utilisation de ses puces à l'étranger",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/nvidia-annonce-renforcer-le-controle-de-l-utilisation-de-ses-puces-a-l-etranger-20261130"
+            },
+            {
+              "titre": "Comment le fabricant du Doliprane automatise son marketing grâce à l’intelligence artificielle",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/comment-le-fabricant-du-doliprane-automatise-son-marketing-grace-a-l-intelligence-artificielle-20261130"
+            },
+            {
+              "titre": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titre": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html"
             }
           ]
         }
