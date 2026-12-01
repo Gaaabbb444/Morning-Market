@@ -1,0 +1,173 @@
+{
+  "version_schema": 1,
+  "type": "mois",
+  "periode": "2026-11",
+  "libelle": "Novembre 2026",
+  "du": "2026-11-01",
+  "au": "2026-11-30",
+  "genere_le": "2026-12-01T23:29:28+01:00",
+  "accroche": "Récession en France, dégradation budgétaire et abaissement de perspective par S&P, flambée de l'intelligence artificielle en Bourse, tensions pétrolières sur fond de crise d'Ormuz",
+  "synthese": "Le mois de novembre 2026 est marqué par une nette dégradation de la conjoncture macroéconomique française, confirmée par l'entrée en récession technique suite au recul du PIB au troisième trimestre. Les difficultés budgétaires s'accentuent, illustrées par le rejet du budget 2027 et la décision de l'agence S&P d'abaisser la perspective de la note souveraine de la France à négative, contraignant le gouvernement à réviser ses prévisions de croissance. Sur le plan monétaire et financier, la transition à la tête de la BCE se dessine avec la désignation probable de Pablo Hernández de Cos, tandis que les marchés mondiaux sont secoués par les fortes turbulences et valorisations records dans le secteur de l'intelligence artificielle, symbolisées par l'introduction en Bourse d'Anthropic. Enfin, les tensions géopolitiques persistantes autour du détroit d'Ormuz continuent de peser sur les coûts énergétiques et de nourrir les incertitudes commerciales internationales.",
+  "faits_marquants": [
+    {
+      "date": "2026-11-04",
+      "titre": "Récession française : la consommation tient mais l’industrie plonge",
+      "titre_fr": null,
+      "source": "L'Opinion",
+      "url": "https://www.lopinion.fr/economie/recession-francaise-la-consommation-tient-mais-lindustrie-plonge",
+      "categorie": "croissance",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "225e71a6c917",
+      "a_retenir": "Le recul du PIB au troisième trimestre illustre la fragilité de l'économie française, où la consommation des ménages résiste malgré la contraction de l'activité industrielle."
+    },
+    {
+      "date": "2026-11-05",
+      "titre": "L'Assemblée nationale rejette à l'unanimité le budget de l'Etat 2027 en première lecture",
+      "titre_fr": null,
+      "source": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/l-assemblee-nationale-rejette-a-l-unanimite-le-budget-de-l-etat-2027-en-premiere-lecture_8268527.html#xtor=RSS-3-%5Bgeneral%5D",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "b48b3728223b",
+      "a_retenir": "Le rejet à l'unanimité du projet de budget de l'État par l'Assemblée nationale met en évidence les blocages politiques et l'impasse des finances publiques."
+    },
+    {
+      "date": "2026-11-08",
+      "titre": "Bulle de l'IA : \"on est au début d'un krach\" 📉🫧",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/video-bulle-de-l-ia-on-est-au-debut-d-un-krach_VN-202611070387.html",
+      "categorie": "finance",
+      "fil_rouge": null,
+      "article_id": "2fb6c22384c2",
+      "a_retenir": "Les fortes turbulences sur les valorisations technologiques posent la question d'un retournement boursier majeur lié aux excès d'optimisme sur le secteur."
+    },
+    {
+      "date": "2026-11-12",
+      "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+      "titre_fr": null,
+      "source": "La Tribune",
+      "url": "https://www.latribune.fr/article/economie/4320375563790114/moodys-prevoit-seulement-0-2-de-croissance-en-france-pour-2026",
+      "categorie": "croissance",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "6ba2e3320848",
+      "a_retenir": "La révision à la baisse des prévisions de croissance par les institutions financières confirme le décrochage de l'économie française par rapport à la zone euro."
+    },
+    {
+      "date": "2026-11-19",
+      "titre": "72 millions de dollars par salarié en moyenne: l'introduction en Bourse d'Anthropic fait exploser les fortunes (dont celle de l'acteur Ashton Kutcher)",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/72-millions-de-dollars-par-salarie-en-moyenne-l-introduction-en-bourse-d-anthropic-fait-exploser-les-fortunes-dont-celle-de-l-acteur-ashton-kutcher_AV-202611190455.html",
+      "categorie": "finance",
+      "fil_rouge": "intelligence-artificielle",
+      "article_id": "9215859984b7",
+      "a_retenir": "L'introduction en Bourse historique d'Anthropic illustre la financiarisation massive et les valorisations inédites atteintes par les acteurs de pointe de l'intelligence artificielle."
+    },
+    {
+      "date": "2026-11-20",
+      "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/c-est-l-economie-europeenne-la-plus-dynamique-en-2026-grace-a-son-champion-novo-nordisk-la-croissance-du-danemark-devrait-depasser-4-cette-annee-mais-les-consommateurs-et-les-entreprises-en-profitent-peu_AV-202611200520.html",
+      "categorie": "croissance",
+      "fil_rouge": null,
+      "article_id": "f042ad99a768",
+      "a_retenir": "Le dynamisme de l'économie danoise, porté par un champion sectoriel, met en lumière l'impact macroéconomique asymétrique d'une grande entreprise sur un petit pays."
+    },
+    {
+      "date": "2026-11-26",
+      "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/economie-et-social/bce-l-espagnol-pablo-hernandez-cos-devrait-sauf-surprise-succeder-a-christine-lagarde-en-fevrier-2027/",
+      "categorie": "finance",
+      "fil_rouge": "inflation-bce",
+      "article_id": "ea8619c5b980",
+      "a_retenir": "La succession à la tête de la BCE constitue un enjeu majeur de gouvernance pour l'orientation de la politique monétaire de la zone euro."
+    },
+    {
+      "date": "2026-11-27",
+      "titre": "Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %) et le pouvoir d’achat des ménages rebondit (+0,2 % par unité de consommation après -0,5 %)",
+      "titre_fr": null,
+      "source": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9165918",
+      "categorie": "desequilibres",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "67cebbcfeb0d",
+      "a_retenir": "La confirmation de la récession technique au troisième trimestre s'accompagne d'un rebond statistique du pouvoir d'achat par unité de consommation."
+    },
+    {
+      "date": "2026-11-28",
+      "titre": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
+      "titre_fr": null,
+      "source": "La Tribune",
+      "url": "https://www.latribune.fr/article/economie/30991424411632/dette-s-p-abaisse-la-perspective-de-la-france-la-recession-inquiete",
+      "categorie": "desequilibres",
+      "fil_rouge": "dette-marches",
+      "article_id": "93829894f40b",
+      "a_retenir": "La dégradation de la perspective de la note souveraine par S&P accentue la pression des marchés financiers sur la trajectoire de la dette publique française."
+    },
+    {
+      "date": "2026-11-30",
+      "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+      "categorie": "desequilibres",
+      "fil_rouge": "presidentielle-2027",
+      "article_id": "af7207861f0c",
+      "a_retenir": "L'évaluation budgétaire des programmes politiques d'opposition met en lumière les arbitrages macroéconomiques complexes entre financement des retraites et équilibre des comptes sociaux."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le budget 2027 fait l'objet de rejets successifs et de débats intenses au Parlement, le gouvernement et le Sénat cherchant de nouvelles économies pour tenter de contenir le déficit public."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "La crédibilité de la signature française est mise à l'épreuve avec une charge d'intérêts record et une perspective de note abaissée à négative par S&P, sous l'œil vigilant des marchés."
+    },
+    {
+      "id": "choc-petrolier-ormuz",
+      "evolution": "Les tensions dans le détroit d'Ormuz continuent de provoquer une forte volatilité des prix des carburants et du gaz, pesant sur le pouvoir d'achat et les coûts des entreprises."
+    },
+    {
+      "id": "inflation-bce",
+      "evolution": "La transition à la présidence de la BCE se prépare dans un contexte d'inflation persistante et de divergences sur la trajectoire des taux directeurs."
+    },
+    {
+      "id": "ukraine-sanctions",
+      "evolution": "L'Union européenne intensifie son soutien financier à l'Ukraine via des propositions de prêts massifs pour faire face aux déficits budgétaires de Kiev."
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "Les formations politiques affinent leurs propositions économiques et font l'objet d'évaluations contradictoires de leurs impacts budgétaires et sociaux en vue de l'échéance de 2027."
+    },
+    {
+      "id": "automobile-europe-chine",
+      "evolution": "Les constructeurs et équipementiers automobiles européens traversent une crise sociale et industrielle profonde, accentuée par la concurrence chinoise et des menaces de restructuration."
+    },
+    {
+      "id": "budget-ue",
+      "evolution": "Les négociations sur le prochain cadre financier pluriannuel de l'Union européenne se crispent autour des exigences de contribution et des menaces de blocage budgétaire."
+    },
+    {
+      "id": "fiscalite-epargne-patrimoine",
+      "evolution": "Les projets de relèvement du plafond du Livret A pour financer des investissements stratégiques et la requalification de certains paiements en crédits animent le débat sur l'épargne."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "La conjoncture française s'enfonce dans la récession avec un climat des affaires dégradé, une croissance atone et des tensions sociales persistantes sur le pouvoir d'achat."
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "Le secteur de l'intelligence artificielle connaît des soubresauts boursiers d'envergure, entre valorisations historiques, craintes de bulle et régulations accrues face aux besoins énergétiques."
+    },
+    {
+      "id": "retraites",
+      "evolution": "Le débat sur les retraites reste polarisé par l'évaluation des coûts et des déficits induits par les différentes propositions de réforme des formations politiques."
+    }
+  ]
+}

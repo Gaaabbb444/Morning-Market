@@ -3,6 +3,13 @@
   "notions": {
     "deficit-public-et-solde-primaire": [
       {
+        "date": "2026-12-01",
+        "id": "2c1e25d45df0",
+        "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
         "date": "2026-11-30",
         "id": "af7207861f0c",
         "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
@@ -122,7 +129,202 @@
         "contexte": "Top 5 du jour"
       }
     ],
+    "pouvoir-d-achat": [
+      {
+        "date": "2026-12-01",
+        "id": "680d5cac5455",
+        "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-27",
+        "id": "05ed41fcd5fb",
+        "titre": "'We're scared to turn our heating on'",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "e40831adda66",
+        "titre": "«10% des salariés ont refusé un emploi faute de pouvoir se loger» : les Français piégés par la crise du logement",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "a06ffd401983",
+        "titre": "En Italie, Meta condamnée à 805 millions d’euros d’amende pour avoir accédé aux photos de ses utilisateurs sans leur consentement",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "931a62b1ccf2",
+        "titre": "Surendettement : 10,2% de dossiers supplémentaires déposés à la Banque de France depuis le début de l'année 2026",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-14",
+        "id": "09a484905f04",
+        "titre": "Salaires des fonctionnaires : les mesures d’urgence du gouvernement jugées « insuffisantes » par les syndicats",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "5294232b48a2",
+        "titre": "Logements : les promoteurs immobiliers s’enfoncent un peu plus dans la crise",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "9e316ae07889",
+        "titre": "REPORTAGE. \"Quoi de mieux pour faire passer le message que de paralyser le pays ?\" : en Espagne, une grève générale pour dénoncer la crise du logement",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "444f7f83820d",
+        "titre": "Tarifs de l'électricité pour les particuliers: le PDG d’EDF promet des prix de l’électricité stables \"jusqu’à la fin de l’hiver\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-06",
+        "id": "c623b0cc3dbe",
+        "titre": "Manifestations : face à la colère de la rue, le gouvernement dégaine une conférence sociale",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-01",
+        "id": "15b4255dffb6",
+        "titre": "Carburants : les prix du gazole doivent baisser à partir de ce week-end",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-27",
+        "id": "fa1814b3d302",
+        "titre": "Pouvoir d'achat : les salariés au SMIC réclament une hausse plus importante",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-26",
+        "id": "81d3a09a1c1c",
+        "titre": "\"On le dit, on continuera\" : une mobilisation sociale partie pour s'ancrer dans la durée ?",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "3cf1e8c28e56",
+        "titre": "12 à 18 centimes de moins par litre : les stocks de gazole libérés pourraient faire baisser les prix dès le 1er novembre",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "chaine-de-valeur-mondiale": [
+      {
+        "date": "2026-12-01",
+        "id": "a18d9908fa42",
+        "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "bb3a036fea06",
+        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "e09dc443d765",
+        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "ef52bb66c60c",
+        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-09",
+        "id": "eb07f8a2974c",
+        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-01",
+        "id": "274d3e22af88",
+        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "chomage-definition-du-bit": [
+      {
+        "date": "2026-12-01",
+        "id": "c3de4c08889f",
+        "titre": "L’américain Ford arrêtera la production de voitures en Allemagne en 2028",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-30",
+        "id": "82f9297527ae",
+        "titre": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "24834da47d2c",
+        "titre": "Les offres d'emploi au Smic de plus en plus nombreuses",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "9413d8a85d23",
+        "titre": "Pour la première fois, une étude établit un lien entre l'IA et les recrutements: 25.000 offres d'emploi ont disparu en seulement trois mois en France",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "a59fe565fe17",
+        "titre": "Marché du travail aux Etats-Unis : chômage en baisse, créations d’emplois en hausse",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-26",
+        "id": "aefc29f5f987",
+        "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "politique-budgetaire": [
+      {
+        "date": "2026-12-01",
+        "id": "2c1e25d45df0",
+        "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
       {
         "date": "2026-11-30",
         "id": "c7ffd24b6fe9",
@@ -315,43 +517,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "chomage-definition-du-bit": [
-      {
-        "date": "2026-11-30",
-        "id": "82f9297527ae",
-        "titre": "Emploi : presque tous les Français sont concernés par le chômage durant leur vie professionnelle, dévoile une étude",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "24834da47d2c",
-        "titre": "Les offres d'emploi au Smic de plus en plus nombreuses",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "9413d8a85d23",
-        "titre": "Pour la première fois, une étude établit un lien entre l'IA et les recrutements: 25.000 offres d'emploi ont disparu en seulement trois mois en France",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "a59fe565fe17",
-        "titre": "Marché du travail aux Etats-Unis : chômage en baisse, créations d’emplois en hausse",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-26",
-        "id": "aefc29f5f987",
-        "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "dette-publique": [
       {
         "date": "2026-11-30",
@@ -396,43 +561,6 @@
         "date": "2026-11-19",
         "id": "f40b2eda78ae",
         "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "chaine-de-valeur-mondiale": [
-      {
-        "date": "2026-11-29",
-        "id": "bb3a036fea06",
-        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "e09dc443d765",
-        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "ef52bb66c60c",
-        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "eb07f8a2974c",
-        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "274d3e22af88",
-        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
@@ -662,99 +790,6 @@
         "date": "2026-11-10",
         "id": "14842b10ab78",
         "titre": "\"Tous, sans exception\": l’Allemagne exige que chaque pays de l’UE contribue équitablement au financement de l’Ukraine avant de négocier le prochain budget européen",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "pouvoir-d-achat": [
-      {
-        "date": "2026-11-27",
-        "id": "05ed41fcd5fb",
-        "titre": "'We're scared to turn our heating on'",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "e40831adda66",
-        "titre": "«10% des salariés ont refusé un emploi faute de pouvoir se loger» : les Français piégés par la crise du logement",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "a06ffd401983",
-        "titre": "En Italie, Meta condamnée à 805 millions d’euros d’amende pour avoir accédé aux photos de ses utilisateurs sans leur consentement",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "931a62b1ccf2",
-        "titre": "Surendettement : 10,2% de dossiers supplémentaires déposés à la Banque de France depuis le début de l'année 2026",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-14",
-        "id": "09a484905f04",
-        "titre": "Salaires des fonctionnaires : les mesures d’urgence du gouvernement jugées « insuffisantes » par les syndicats",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "5294232b48a2",
-        "titre": "Logements : les promoteurs immobiliers s’enfoncent un peu plus dans la crise",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-12",
-        "id": "9e316ae07889",
-        "titre": "REPORTAGE. \"Quoi de mieux pour faire passer le message que de paralyser le pays ?\" : en Espagne, une grève générale pour dénoncer la crise du logement",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "444f7f83820d",
-        "titre": "Tarifs de l'électricité pour les particuliers: le PDG d’EDF promet des prix de l’électricité stables \"jusqu’à la fin de l’hiver\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-06",
-        "id": "c623b0cc3dbe",
-        "titre": "Manifestations : face à la colère de la rue, le gouvernement dégaine une conférence sociale",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "15b4255dffb6",
-        "titre": "Carburants : les prix du gazole doivent baisser à partir de ce week-end",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-27",
-        "id": "fa1814b3d302",
-        "titre": "Pouvoir d'achat : les salariés au SMIC réclament une hausse plus importante",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-26",
-        "id": "81d3a09a1c1c",
-        "titre": "\"On le dit, on continuera\" : une mobilisation sociale partie pour s'ancrer dans la durée ?",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "3cf1e8c28e56",
-        "titre": "12 à 18 centimes de moins par litre : les stocks de gazole libérés pourraient faire baisser les prix dès le 1er novembre",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }

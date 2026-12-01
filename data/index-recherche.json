@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-30T22:30:04+01:00",
+  "mis_a_jour_le": "2026-12-01T23:28:38+01:00",
   "entrees": [
+    {
+      "d": "2026-12-01",
+      "i": "2c1e25d45df0",
+      "t": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+      "r": "Le Premier ministre évoquera mercredi en conseil des ministres l’hypothèse du 49.3 pour faire voter le budget 2027 avant Noël, avec une cible de déficit à 4,8 % hors défense.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "680d5cac5455",
+      "t": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "r": "Le Smic est revalorisé à 1 501,94 euros nets par mois suite à une anticipation et un coup de pouce du gouvernement.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "4c68f6121a83",
+      "t": "L’Europe tente de préserver son industrie automobile face à l’offensive des constructeurs chinois de véhicules électriques",
+      "r": "Le ministre délégué à l’industrie défend un projet d’accord européen prévoyant un minimum de composants « made in Europe » dans les voitures et veut préserver des emplois en accueillant les constructeurs chinois.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "a18d9908fa42",
+      "t": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+      "r": "Le fleuron européen des semi‑conducteurs, ASML, risque un durcissement des restrictions américaines qui l’empêcheraient de vendre des machines de fabrication de puces en Chine.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "c3de4c08889f",
+      "t": "L’américain Ford arrêtera la production de voitures en Allemagne en 2028",
+      "r": "Ford prévoit de fermer son usine de Cologne en 2028, supprimant environ 2 300 emplois, en raison des coûts de l’énergie et de la concurrence asiatique.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "eaea700e81d2",
+      "t": "Le FMI exhorte l'Europe à réduire le fossé d'innovation avec les Etats-Unis et la Chine",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "ac10c4d614e7",
+      "t": "[Direct vidéo] Les Rencontres IA de Bercy : discours de Roland Lescure",
+      "r": "Le ministère de l'Économie organise les Rencontres IA de Bercy pour réunir les acteurs publics et privés autour de l'intelligence artificielle et du numérique.",
+      "c": "croissance",
+      "s": "Ministère de l'Économie",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "6a4e9e4faeae",
+      "t": "Mathématiques et IA : « En cryptographie, l’IA pose un vrai danger », alerte le médaillé Fields Hugo Duminil-Copin",
+      "r": "Le mathématicien Hugo Duminil-Copin alerte sur les dangers posés par l'intelligence artificielle pour la sécurité en cryptographie.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "325df760d515",
+      "t": "Robotique, santé et voitures autonomes : les paris européens de l’IA",
+      "r": "Un rapport recommanderait aux Vingt-Sept de se concentrer sur les applications industrielles de l'intelligence artificielle en matière de robotique, santé et voitures autonomes.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "5d0e726f7145",
+      "t": "Voitures «made in Europe» : la France refuse les pièces japonaises et coréennes",
+      "r": "La France refuse d'ouvrir la préférence européenne pour les véhicules aux composants japonais et coréens, lors des discussions sur le paquet automobile.",
+      "c": "mondialisation",
+      "s": "Capital",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "2b34903db727",
+      "t": "L'Iran s'en prend désormais à la flotte de remorqueurs qui permettent de maintenir la navigabilité du détroit d'Ormuz",
+      "r": "L'Iran élargit ses actions dans le détroit d'Ormuz en s'attaquant à la flotte de remorqueurs assurant la navigabilité de cette route maritime clé.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "250d1ff7059a",
+      "t": "Usine BYD en France : « Faire la courte échelle à la Chine quand on prétend lutter contre sa toute-puissance, c'est un peu bizarre »",
+      "r": "Le développement de l'implantation de constructeurs chinois en Europe illustre la dépendance croissante du secteur automobile européen face à la concurrence extérieure.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "d5fa686a45b9",
+      "t": "Lave-linge, boulons et radiateurs : l'Europe acte une avancée majeure en élargissant la taxe carbone à des centaines de produits finis",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "9f2aff128a77",
+      "t": "Le repli de l'inflation reste fragile en Europe avant la décision de la BCE sur les taux",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "0ded5926e608",
+      "t": "Les créanciers de Thames Water soumettent un plan de sauvetage de dernière minute",
+      "r": "Les prêteurs de Thames Water proposent d'effacer 40 % de sa dette, d'injecter des fonds et de réserver 1,5 milliard de livres pour de futures amendes.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "81e53f461813",
+      "t": "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
+      "r": "Les investisseurs en actions de TotalEnergies bénéficient d'une rémunération dynamique combinant rachats d'actions et dividendes.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "2e63a5c83f0f",
+      "t": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+      "r": "Robert Reich estime que le traitement réservé au PDG de Nvidia illustre une priorité donnée aux marchés boursiers plutôt qu'à la sécurité nationale.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "a5ccf60cfee1",
+      "t": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
+      "r": "Une nouvelle journée de grève et de manifestations interprofessionnelles a rassemblé entre 48 000 et 100 000 participants selon les sources.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "ad1cef7d2a28",
+      "t": "Inflation alimentaire: \"Je suis incapable de dire avec quel chiffre on sortira\" en février 2027, déclare Dominique Schelcher, PDG de Coopérative U",
+      "r": "Le PDG de Coopérative U signale un recul de la consommation en novembre et évoque les incertitudes sur l'inflation alimentaire future.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "2f1a81d788b9",
+      "t": "APL étudiant : vers une aide dégressive selon les revenus des parents ?",
+      "r": "Le projet de budget 2027 prévoit des mesures d'économies sur les APL, tandis que la commission des finances du Sénat propose une aide dégressive selon les revenus.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "6a0eb6bb1636",
+      "t": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+      "r": "À quatre mois du premier tour, l'emploi et les inégalités sont les deux thèmes les plus évoqués par les candidats à la présidentielle.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "f850724127dc",
+      "t": "Budget européen : à Rome, Giorgia Meloni et Friedrich Merz affichent leurs désaccords",
+      "r": "L'Italie et l'Allemagne affichent de fortes divergences sur le projet de budget européen lors d'une rencontre entre Giorgia Meloni et Friedrich Merz.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "31e2b69399d4",
+      "t": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "r": "Emmanuel Macron a appelé à réduire la forte dépendance de l'Europe envers Nvidia, tout en estimant qu'il n'y avait aucun risque de sécurité pour la France.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "e73bf7ef007d",
+      "t": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+      "r": "Édouard Philippe intègre l'Union européenne au cœur de ses propositions pour l'élection présidentielle de 2027 afin d'en faire un levier de la puissance française.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "178b6c475c69",
+      "t": "OPINION. « Les bons et les mauvais côtés des contrats sur différence dans l'industrie électrique »",
+      "r": "L'introduction des contrats sur différence par l'UE en 2024 reporte les fluctuations des prix de l'électricité sur les finances publiques pour soutenir les énergies propres.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "9875a7d8f63f",
+      "t": "Puces d’IA et Chine : Jensen Huang sous le feu des questions du Congrès américain",
+      "r": "Le PDG de Nvidia, Jensen Huang, a été auditionné par le Congrès américain concernant d'éventuelles fuites de technologies vers la Chine.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "c2c59aed6e72",
+      "t": "Les voitures électriques pour la première fois tête du marché du neuf en France",
+      "r": "En novembre, les voitures 100% électriques sont passées en tête des ventes sur le marché du neuf en France, représentant 47% des immatriculations.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "5f6ac45c0f13",
+      "t": "Ford va mettre fin à la production automobile en Allemagne après plus de 100 ans",
+      "r": "Le constructeur automobile prévoit d'arrêter la production à son usine de Cologne en raison de perspectives de rentabilité insuffisantes.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "1e1be0b6fe0d",
+      "t": "Comment Nvidia est devenue une machine à fabriquer de l'argent valant des billions",
+      "r": "En quelques années, le fabricant de puces Nvidia est devenu l'une des entreprises technologiques les plus importantes au monde.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "12ac1c2120d3",
+      "t": "Prix immobilier : les villes où les prix baissent et où les acheteurs négocient",
+      "r": "Les prix de l'immobilier ancien baissent dans plusieurs grandes villes, offrant des marges de négociation accrues aux acquéreurs malgré des taux de crédit élevés.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "eabb2512b704",
+      "t": "Immobilier : droit dans le mur en 2027 ?",
+      "r": "Les prévisions des économistes de la BPCE estiment que le marché immobilier souffrira en 2027 de l'attentisme et de la remontée des taux.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-01",
+      "i": "bef14821fd36",
+      "t": "Crédit immobilier refusé à cause des 35% : les solutions pour obtenir son prêt",
+      "r": "Face aux refus de prêts liés au taux d'endettement, plusieurs solutions existent, bien que la hausse des taux réduise la capacité d'emprunt.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-01",
+      "i": "dd09ef498f0c",
+      "t": "«En cinq ans, je n’ai rien gagné» : est-ce la fin de l’âge d’or pour les cryptomonnaies ?",
+      "r": "Le bitcoin a perdu plus de la moitié de sa valeur en un peu plus d'un an, accentuant la désillusion des épargnants.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
     {
       "d": "2026-11-30",
       "i": "af7207861f0c",

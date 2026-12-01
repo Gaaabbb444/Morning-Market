@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-30T22:30:23+01:00",
+  "mis_a_jour_le": "2026-12-01T23:29:09+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat budgétaire s’intensifie alors que le Sénat a adopté la première partie du projet de loi de finances pour 2027 relative aux recettes, avec une issue sur les dépenses qui reste très incertaine. Les employeurs contestent vivement le projet gouvernemental de diminution des allègements de charges, tandis que la Cour des comptes pointe un risque de surchauffe pour le budget de la Défense. Parallèlement, des collectivités comme la ville de Lille augmentent leur taxe foncière en invoquant le coût du budget 2027, alors que l'exécutif cherche des compromis pour concilier maîtrise des dépenses et exigences des partis.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 pousse l'exécutif à envisager le recours à l'article 49.3 de la Constitution, alors que les consultations à Matignon n'ont produit aucune avancée. Au Sénat, l'examen des dépenses se poursuit avec des débats sur le rabotage ou la dégressivité des APL étudiantes. Le Conseil économique, social et environnemental tente quant à lui d'éclairer le débat en lançant une convention citoyenne sur les finances publiques. L'équation budgétaire reste entière entre maîtrise du déficit et absence de majorité claire.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -903,6 +903,22 @@
               "url": "https://www.lefigaro.fr/conjoncture/budget-comment-les-senateurs-ont-finalement-echoue-a-contenir-le-deficit-20261130"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "Faute d'avancée dans les négociations avec les oppositions, le Premier ministre Sébastien Lecornu prépare l'évocation de l'article 49.3 en Conseil des ministres, tandis que le Sénat examine des pistes d'économies sur les APL étudiantes.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-evoquera-le-493-mercredi-en-conseil-des-ministres-1532314"
+            },
+            {
+              "titre": "APL étudiant : vers une aide dégressive selon les revenus des parents ?",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/apl-etudiant-vers-une-aide-degressive-selon-les-revenus-des-parents-1532310"
+            }
+          ]
         }
       ]
     },
@@ -1315,8 +1331,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les tensions au Moyen-Orient continuent de peser sur le marché de l'énergie, entraînant une hausse de la facture de référence du gaz en décembre, tandis que les pays exportateurs de pétrole repoussent la réorganisation de leur production. En France, les prix du gazole et de l'essence poursuivent leur chute pour atteindre leur plus bas niveau depuis juillet, offrant un répit partiel aux automobilistes malgré les incertitudes d'approvisionnement.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "La crise dans le détroit d'Ormuz franchit un nouveau palier : Téhéran ne s'en prend plus seulement aux navires marchands, mais vise directement l'infrastructure de remorquage essentielle au trafic maritime. Cette menace accrue sur la navigabilité fait peser un risque supplémentaire sur l'approvisionnement énergétique mondial. Sur le front des carburants en France, les prix à la pompe bénéficient encore des baisses récentes, mais l'incertitude géopolitique demeure très forte.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1769,6 +1785,17 @@
               "url": "https://www.lefigaro.fr/conso/carburants-les-prix-du-gazole-et-de-l-essence-poursuivent-leur-chute-au-plus-bas-depuis-juillet-20261130"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "L'Iran intensifie ses actions dans le détroit d'Ormuz en ciblant la flotte de remorqueurs nécessaire au maintien de la navigabilité du passage.",
+          "liens": [
+            {
+              "titre": "L'Iran s'en prend désormais à la flotte de remorqueurs qui permettent de maintenir la navigabilité du détroit d'Ormuz",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/liran-sen-prend-desormais-a-la-flotte-de-remorqueurs-qui-permettent-de-maintenir-la-navigabilite-du-detroit-dormuz"
+            }
+          ]
         }
       ]
     },
@@ -2197,8 +2224,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l'approche des échéances électorales, les programmes économiques font l'objet d'évaluations poussées, à l'instar d'une note du ministère du Travail estimant que la réforme des retraites du Rassemblement national générerait un déficit de 18,5 milliards d'euros en 2032. Les candidats voient leurs propositions passées au crible par les experts, qu'il s'agisse de la portabilité des crédits immobiliers, de mesures pour une alimentation durable ou des relations entretenues par les partis populistes avec les milieux économiques.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "À quelques mois du premier tour, l'emploi et la lutte contre les inégalités s'imposent comme les deux thèmes centraux de la campagne présidentielle selon les analyses. Les prétendants précisent leurs axes, à l'image d'Édouard Philippe qui met l'Union européenne au service de la puissance économique nationale. Parallèlement, le monde économique s'invite dans le débat : des universitaires proposent des fonds souverains industriels tandis que le secteur aérien interpelle les candidats face à la baisse de son activité.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2577,6 +2604,32 @@
               "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "À l'approche du scrutin, l'emploi et les inégalités dominent les thématiques des candidats, tandis qu'Édouard Philippe précise ses orientations européennes et que des économistes avancent leurs propositions industrielles.",
+          "liens": [
+            {
+              "titre": "Travail, pauvreté, coût de la vie, sécurité… Quels sont les thèmes les plus abordés par les candidats à la présidentielle ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/elections/travail-pauvrete-cout-de-la-vie-securite-quels-sont-les-themes-les-plus-abordes-par-les-candidats-a-la-presidentielle_8309739.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Philippe Aghion : « Je propose de créer un fonds Succession souveraineté »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/philippe-aghion-nous-devons-mettre-notre-epargne-abondante-au-service-des-innovations-de-rupture-en-conditionnant-la-fiscalite-sur-lassurance-vie-et-en-creant-un-fonds-succession-souverainete"
+            },
+            {
+              "titre": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/"
+            },
+            {
+              "titre": "La baisse du trafic aérien s'invite dans la campagne présidentielle",
+              "source": "La Tribune",
+              "url": "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/3070836179105514/la-baisse-du-trafic-aerien-sinvite-dans-la-campagne-presidentielle"
+            }
+          ]
         }
       ]
     },
@@ -2591,8 +2644,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Les constructeurs européens font face à une concurrence accrue de la Chine, illustrée par l'offensive agressive de BYD qui brade une large partie de sa gamme sur le marché allemand. Cette situation s'ajoute aux difficultés de Mercedes-Benz, qui a suspendu ses investissements en Allemagne, et aux mesures de chômage partiel prises par Stellantis face à la baisse des commandes. Ces développements renforcent le débat européen sur les règles douanières et la protection industrielle.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "Le débat sur la protection de l'industrie automobile européenne face à l'Asie se durcit à l'approche du Conseil Compétitivité de l'UE. Paris défend une stricte préférence européenne en excluant les composants d'origine japonaise ou sud-coréenne. Parallèlement, l'implantation accrue de constructeurs chinois comme BYD sur le sol européen alimente les inquiétudes quant à une perte d'autonomie industrielle, dans un secteur déjà fragilisé par les baisses de cadences.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2724,6 +2777,22 @@
               "url": "https://www.bfmtv.com/economie/entreprises/industries/un-modele-deux-fois-moins-cher-que-son-equivalent-chez-volkswagen-pourquoi-byd-casse-les-prix-en-allemagne-avec-des-rabais-allant-jusqu-a-pres-de-50-aides-comprises_AV-202611300698.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "Dans le cadre des négociations sur le paquet automobile européen, la France s'oppose à l'inclusion de pièces japonaises et coréennes dans les règles de préférence européenne.",
+          "liens": [
+            {
+              "titre": "Voitures «made in Europe» : la France refuse les pièces japonaises et coréennes",
+              "source": "Capital",
+              "url": "https://www.capital.fr/auto/voitures-made-in-europe-la-france-refuse-les-pieces-japonaises-et-coreennes-1532305"
+            },
+            {
+              "titre": "Usine BYD en France : « Faire la courte échelle à la Chine quand on prétend lutter contre sa toute-puissance, c'est un peu bizarre »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/usine-byd-en-france-faire-la-courte-echelle-a-la-chine-quand-on-pretend-lutter-contre-sa-toute-puissance-cest-un-peu-bizarre"
+            }
+          ]
         }
       ]
     },
@@ -2736,8 +2805,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel se tendent avec la proposition d'Antonio Costa de réduire l'enveloppe budgétaire de l'UE pour la période 2028-2034, notamment sur les volets défense et espace, ce qui suscrit les réticences de la France et de l'Allemagne. Cette discussion budgétaire se superpose aux exigences de financement pour l'Ukraine et aux différents ultimatums fixés pour parvenir à un accord.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 s'enlisent, illustrées par le constat de blocage formulé à Rome entre les dirigeants italien et allemand. Après le refus par Paris et Berlin des coupes proposées sur la défense et l'espace, les divergences entre capitales demeurent très marquées. La perspective d'un accord avant l'échéance fixée au 31 décembre apparaît de plus en plus incertaine.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -2791,6 +2860,17 @@
               "titre": "Programmes spatiaux européens : une enveloppe budgétaire à revoir à la baisse",
               "source": "La Tribune",
               "url": "https://air-cosmos.latribune.fr/article/espace/3696775132646/programmes-spatiaux-europeens-une-enveloppe-budgetaire-a-revoir-a-la-baisse"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "Les désaccords s'accentuent entre États membres sur le budget européen 2028-2034, Giorgia Meloni et Friedrich Merz constatant leurs profondes divergences à Rome.",
+          "liens": [
+            {
+              "titre": "Budget européen : à Rome, Giorgia Meloni et Friedrich Merz affichent leurs désaccords",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-europeen-a-rome-giorgia-meloni-et-friedrich-merz-affichent-leurs-desaccords/"
             }
           ]
         }
@@ -3011,8 +3091,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "Alors que l'économie française est confrontée à une croissance en berne, l'actualité sociale est marquée par un appel à la grève interprofessionnelle de syndicats de la fonction publique et du privé pour de meilleurs salaires. Par ailleurs, des élus locaux ont manifesté leur mécontentement à Bercy concernant le modèle économique et l'avenir de la fibre optique en zone rurale. Les négociations commerciales entre industriels et distributeurs s'ouvrent également dans un contexte de hausses de coûts.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "La situation économique française reste marquée par une consommation en berne et des perspectives sombres pour le secteur immobilier en 2027 selon la BPCE. Pour soutenir le pouvoir d'achat, le gouvernement a avancé la revalorisation du Smic à 1 501,94 euros nets au 1er décembre. Cette hausse n'a pas empêché les syndicats de descendre dans la rue pour réclamer de meilleurs salaires dans le public et le privé, maintenant la pression sociale sur l'exécutif.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3991,6 +4071,37 @@
               "url": "https://www.lefigaro.fr/vie-professionnelle/les-remerciements-sont-appreciables-mais-ils-ne-remplacent-pas-le-salaire-la-remuneration-premier-facteur-de-la-grogne-des-cadres-20261130"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "Le Smic augmente à 1 501,94 euros nets le 1er décembre, jour d'une mobilisation syndicale interprofessionnelle pour les salaires, alors que la distribution signale un recul de la consommation.",
+          "liens": [
+            {
+              "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/greve/greve/greve-du-1er-decembre-a-nice-une-mobilisation-en-baisse-en-raison-des-salaires-mais-des-revendications-intactes_8309592.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Inflation alimentaire: \"Je suis incapable de dire avec quel chiffre on sortira\" en février 2027, déclare Dominique Schelcher, PDG de Coopérative U",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-inflation-alimentaire-je-suis-incapable-de-dire-avec-quel-chiffre-on-sortira-en-fevrier-2027-declare-dominique-schelcher-pdg-de-cooperative-u_VN-202612010891.html"
+            },
+            {
+              "titre": "Immobilier : droit dans le mur en 2027 ?",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/immobilier-droit-dans-le-mur-en-2027"
+            },
+            {
+              "titre": "En décembre, Airbus contraint à l’exploit pour atteindre ses objectifs de livraisons",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/75993389338955/en-decembre-airbus-contraint-a-l-exploit-pour-atteindre-ses-objectifs-de-livraisons"
+            }
+          ]
         }
       ]
     },
@@ -4005,8 +4116,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Les restrictions américaines sur l'accès aux technologies de pointe se renforcent, à l'image du durcissement des règles de Nvidia et des auditions de son patron au Congrès américain. Un rapport remis à la Commission européenne prône par ailleurs une accélération de l'usage de l'intelligence artificielle dans l'industrie et l'agriculture. En Île-de-France, l'essor des centres de données dédiés à l'IA soulève des défis énergétiques majeurs, tandis que les entreprises et les administrations poursuivent l'intégration de ces technologies.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "La question de la souveraineté technologique s'accentue en Europe : Emmanuel Macron exhorte les pays européens à limiter leur dépendance aux processeurs américains de Nvidia. Dans le même temps, les institutions continuent de pousser l'adoption de l'IA dans l'industrie, la robotique et la santé, comme le préconise un récent rapport d'experts. Ces ambitions doivent toutefois composer avec les alertes montantes sur les coûts de la désinformation et les risques pesant sur la cryptographie.",
+      "ou_en_est_on_maj_le": "2026-12-01",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4862,6 +4973,37 @@
               "titre": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "resume": "Emmanuel Macron a plaidé pour une réduction de la dépendance de l'Europe vis-à-vis du fabricant américain Nvidia, tandis que les applications industrielles de l'IA continuent d'être mises en avant.",
+          "liens": [
+            {
+              "titre": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html"
+            },
+            {
+              "titre": "[Direct vidéo] Les Rencontres IA de Bercy : discours de Roland Lescure",
+              "source": "Ministère de l'Économie",
+              "url": "https://www.economie.gouv.fr/actualites/direct-video-les-rencontres-ia-de-bercy-discours-de-roland-lescure"
+            },
+            {
+              "titre": "Mathématiques et IA : « En cryptographie, l’IA pose un vrai danger », alerte le médaillé Fields Hugo Duminil-Copin",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/58227012806133/mathematiques-et-ia-en-cryptographie-l-ia-pose-un-vrai-danger-alerte-le-medaille-fields-hugo-duminil-copin"
+            },
+            {
+              "titre": "Robotique, santé et voitures autonomes : les paris européens de l’IA",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/robotique-sante-et-voitures-autonomes-les-paris-europeens-de-lia"
+            },
+            {
+              "titre": "« L’IA est en train de changer l’économie de cette industrie » : la désinformation a coûté 688 milliards de dollars au monde en 2025",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201"
             }
           ]
         }
