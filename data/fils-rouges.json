@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-01T23:29:09+01:00",
+  "mis_a_jour_le": "2026-12-02T06:53:37+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -2224,8 +2224,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À quelques mois du premier tour, l'emploi et la lutte contre les inégalités s'imposent comme les deux thèmes centraux de la campagne présidentielle selon les analyses. Les prétendants précisent leurs axes, à l'image d'Édouard Philippe qui met l'Union européenne au service de la puissance économique nationale. Parallèlement, le monde économique s'invite dans le débat : des universitaires proposent des fonds souverains industriels tandis que le secteur aérien interpelle les candidats face à la baisse de son activité.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "À l’approche du premier tour, l’emploi et les inégalités restent les thèmes centraux des programmes économiques. Les candidats sont également sollicités sur des questions de politique alimentaire, avec plus de 300 scientifiques et 141 associations proposant douze mesures pour une alimentation saine et durable. Ces propositions portent notamment sur l’encadrement des marges des distributeurs, l’obligation du Nutri‑Score et d’autres actions visant à améliorer la santé publique. Le débat s’enrichit ainsi d’enjeux environnementaux et sanitaires intégrés aux programmes électoraux.",
+      "ou_en_est_on_maj_le": "2026-12-02",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2628,6 +2628,17 @@
               "titre": "La baisse du trafic aérien s'invite dans la campagne présidentielle",
               "source": "La Tribune",
               "url": "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/3070836179105514/la-baisse-du-trafic-aerien-sinvite-dans-la-campagne-presidentielle"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "resume": "Des scientifiques et associations soumettent aux candidats à la présidentielle douze propositions pour une alimentation saine et durable.",
+          "liens": [
+            {
+              "titre": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -3091,8 +3102,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "La situation économique française reste marquée par une consommation en berne et des perspectives sombres pour le secteur immobilier en 2027 selon la BPCE. Pour soutenir le pouvoir d'achat, le gouvernement a avancé la revalorisation du Smic à 1 501,94 euros nets au 1er décembre. Cette hausse n'a pas empêché les syndicats de descendre dans la rue pour réclamer de meilleurs salaires dans le public et le privé, maintenant la pression sociale sur l'exécutif.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "La consommation reste en berne et le secteur immobilier fait face à des perspectives sombres pour 2027. Le Smic a été revalorisé à 1 501,94 euros nets le 1er décembre, mais les syndicats ont organisé une mobilisation interprofessionnelle pour réclamer de meilleurs salaires. Parallèlement, les négociations salariales s’inscrivent dans un climat social tendu, avec des salariés en rue et une pression du gouvernement sur les entreprises. Ces tensions renforcent la pression sociale sur l’exécutif et compliquent la dynamique de relance de la demande intérieure.",
+      "ou_en_est_on_maj_le": "2026-12-02",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4100,6 +4111,17 @@
               "titre": "En décembre, Airbus contraint à l’exploit pour atteindre ses objectifs de livraisons",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/75993389338955/en-decembre-airbus-contraint-a-l-exploit-pour-atteindre-ses-objectifs-de-livraisons"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "resume": "Les négociations salariales se déroulent dans un climat social tendu marqué par la mobilisation des salariés et la pression gouvernementale.",
+          "liens": [
+            {
+              "titre": "Entre colère des salariés et fronde patronale, les négociations salariales se tiennent dans un climat social tendu",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/02/entre-colere-des-salaries-et-fronde-patronale-les-negociations-salariales-se-tiennent-dans-un-climat-social-tendu_6817486_3234.html"
             }
           ]
         }

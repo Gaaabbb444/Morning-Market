@@ -1,7 +1,160 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-01T23:28:38+01:00",
+  "mis_a_jour_le": "2026-12-02T06:52:59+01:00",
   "entrees": [
+    {
+      "d": "2026-12-02",
+      "i": "5757af58ee26",
+      "t": "Il avait acheté ses premières actions à 11 ans, multiplié par 61.000 la valeur de son entreprise et vivait toujours dans sa maison achetée 31.500 dollars: la légende de Wall Street Warren Buffett est mort à 96 ans",
+      "r": "L'investisseur américain Warren Buffett est mort à l'âge de 96 ans. Connu pour sa stratégie d'investissement à long terme, il avait transformé une entreprise textile en un empire de plus de 1 000 milliards de dollars.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "4dbd921efdad",
+      "t": "Baisse de la somme versée quand on est malade ou malus pour les entreprises? Syndicats et patronat se réunissent pour trouver 1 milliard d'euros d'économies sur les arrêts de travail",
+      "r": "Les partenaires sociaux se réunissent pour négocier sur les arrêts de travail afin de trouver 1 milliard d'euros d'économies pour la Sécurité sociale.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "2c22e91cc718",
+      "t": "« On nous a dit qu’il fallait doubler les postes d’insertion, et maintenant, qu’il faut tout stopper » : les structures d’insertion vers l’emploi déstabilisées par les baisses de financement de l’Etat",
+      "r": "Les structures d'insertion par l'activité économique subissent des baisses de financement de l'État, les poussant à redimensionner leurs activités ou à embaucher des salariés en CDI classique.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "7fd8cd07c24d",
+      "t": "Les émissions importées, l'angle mort des politiques climatiques",
+      "r": "Les émissions de gaz à effet de serre liées au commerce international représentent plus de 20 % du total mondial, soulignant l'enjeu de leur comptabilisation par les pays importateurs nets.",
+      "c": "mondialisation",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "27fdf20dea63",
+      "t": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
+      "r": "Le groupe français Eramet gère la plus grande mine de manganèse du monde au Gabon, où les autorités souhaitent imposer la transformation locale du minerai face à la concurrence chinoise et indienne.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "d1230f26c94d",
+      "t": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
+      "r": "Des scientifiques et associations soumettent aux candidats à la présidentielle douze propositions pour une alimentation saine et durable.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-02",
+      "i": "bdc74c629d5d",
+      "t": "Warren Buffett : un milliardaire pas comme les autres",
+      "r": "Le magnat et philanthrope américain est mort à 96 ans après une longue carrière d'investisseur.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "b4c8104ff27a",
+      "t": "« Unique en son genre », « un mentor » : les hommages se succèdent après la mort de l’investisseur américain Warren Buffet",
+      "r": "Patrons de la tech et acteurs de la finance saluent la mémoire et le parcours de l'investisseur américain Warren Buffett.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "df1151d39d07",
+      "t": "Warren Buffett : « Le plus grand investisseur du monde » qui s'était engagé à donner sa fortune",
+      "r": "Le philanthrope américain surnommé l'Oracle d'Omaha a incité ses pairs milliardaires à céder une large part de leur richesse.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "cf4a57f209f1",
+      "t": "D'Omaha aux ukulélés : ce qui distinguait le milliardaire Buffett des super-riches",
+      "r": "L'approche simple de la vie et des affaires de Warren Buffett l'a démarqué de ses pairs dans le monde financier.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "b7e6e290113a",
+      "t": "Entre colère des salariés et fronde patronale, les négociations salariales se tiennent dans un climat social tendu",
+      "r": "Les négociations salariales se déroulent dans un climat social tendu marqué par la mobilisation des salariés et la pression gouvernementale.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-02",
+      "i": "e7b4c2475895",
+      "t": "Tabac, alcool, sucre : une étude sur les « taxes comportementales » révèle la défiance des contribuables français",
+      "r": "Une étude sur les taxes comportementales met en lumière la défiance des contribuables français face à la pression fiscale.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "9fbe4c693fc8",
+      "t": "Un don de 25 millions de dollars réclamé par Trump, des élus qui le trouvent \"très naïf\": ce qu'il faut retenir de l'audition de Jensen Huang par le Congrès",
+      "r": "Le PDG de Nvidia, Jensen Huang, a été auditionné par le Congrès américain sur fond de polémique concernant un don massif pour Donald Trump.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "907bf4e21b45",
+      "t": "L'Isae-Supaero et de l'Enac s'unissent pour créer le plus grand laboratoire européen de recherche aéronautique",
+      "r": "L'Isae-Supaero et l'Enac créent un laboratoire commun de recherche aéronautique pour renforcer leur visibilité face à la concurrence internationale.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "11c5749e6a29",
+      "t": "Les républicains estiment que Jensen Huang a fait preuve d'évitement et d'« aveuglement volontaire » dans le scandale d'espionnage chinois",
+      "r": "Le patron de Nvidia a été interrogé pendant de longues heures par les législateurs américains.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "9b62a0babb53",
+      "t": "L’intelligence artificielle, la nouvelle arme des commerçants contre le vol",
+      "r": "Les commerçants intègrent des caméras dotées d'intelligence artificielle pour détecter les gestes suspects et lutter contre le vol en magasin.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-02",
+      "i": "ca6b9cde3916",
+      "t": "Chaque jour, cinq distributeurs de billets sont supprimés en France: les commerçants prennent le relais mais un million de Français sont à une fermeture de perdre leur dernier point à proximité",
+      "r": "La suppression quotidienne de distributeurs de billets en France pousse les commerçants à relayer le service malgré des inaccessibilités persistantes.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
     {
       "d": "2026-12-01",
       "i": "2c1e25d45df0",
