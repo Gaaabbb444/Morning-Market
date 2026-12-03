@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-02T06:53:37+01:00",
+  "mis_a_jour_le": "2026-12-03T04:44:58+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 pousse l'exécutif à envisager le recours à l'article 49.3 de la Constitution, alors que les consultations à Matignon n'ont produit aucune avancée. Au Sénat, l'examen des dépenses se poursuit avec des débats sur le rabotage ou la dégressivité des APL étudiantes. Le Conseil économique, social et environnemental tente quant à lui d'éclairer le débat en lançant une convention citoyenne sur les finances publiques. L'équation budgétaire reste entière entre maîtrise du déficit et absence de majorité claire.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 conduit le Premier ministre Sébastien Lecornu à préparer le recours potentiel à l'article 49.3 ou aux ordonnances, après des consultations avec les groupes parlementaires. Parallèlement, le projet de budget de la Sécurité sociale a de nouveau été rejeté en commission, et le Sénat a adopté une mesure rendant l'APL étudiante dégressive selon les revenus des parents. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure du gouvernement.",
+      "ou_en_est_on_maj_le": "2026-12-03",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -919,6 +919,37 @@
               "url": "https://www.capital.fr/immobilier/apl-etudiant-vers-une-aide-degressive-selon-les-revenus-des-parents-1532310"
             }
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "Le Premier ministre Sébastien Lecornu envisage le recours à l'article 49.3 ou aux ordonnances pour faire adopter le budget 2027, tandis que le Sénat a voté une aide au logement étudiante dégressive selon les revenus des parents.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-n-exclut-pas-le-recours-au-49-3-ou-aux-ordonnances_8310834.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-nouveau-le-projet-de-budget-de-la-securite-sociale-en-commission_8311707.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Le Conseil des ministres ouvre la porte à une possible utilisation du 49.3 pour faire adopter le budget 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Budget : Lecornu consulte, mais garde encore son jeu secret pour la dernière ligne droite",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/budget-lecornu-consulte-mais-garde-encore-son-jeu-secret-pour-la-derniere-ligne-droite"
+            },
+            {
+              "titre": "« Un carnage » : 34 organisations accusent l'Etat de casser la transition énergétique",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/un-carnage-34-organisations-accusent-letat-de-casser-la-transition-energetique"
+            }
+          ]
         }
       ]
     },
@@ -1316,6 +1347,27 @@
               "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller !",
               "source": "Capital",
               "url": "https://www.capital.fr/entreprises-marches/cac-40-la-bourse-hesite-apres-le-sursis-sur-la-note-de-la-france-le-taux-a-10-ans-a-surveiller-1532261"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "Malgré la récession et la perspective négative de la note souveraine, le rendement de l'emprunt français à dix ans a reflué à 4,59 %.",
+          "liens": [
+            {
+              "titre": "Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/dette-le-taux-d-emprunt-francais-au-plus-bas-depuis-septembre-avec-la-montee-de-david-lisnard-dans-les-sondages-20261202"
+            },
+            {
+              "titre": "Un \"effet Lisnard\" plus fort que la récession? La France empruntait à 5% il y a un mois, aujourd'hui c'est à 4,59%: pourquoi les marchés se détendent",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-france-est-en-recession-l-agence-s-p-a-lance-un-avertissement-et-pourtant-la-fievre-retombe-un-peu-pour-les-taux-d-emprunts-francais-qui-continuent-de-baisser_AV-202612010441.html"
+            },
+            {
+              "titre": "\"Complément d'enquête\". Dette : qui a coulé la France ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/complement-d-enquete-dette-qui-a-coule-la-france_8280212.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2639,6 +2691,17 @@
               "titre": "Alimentation \"saine et durable\" : 12 propositions aux candidats à la présidentielle",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/sante/alimentation/alimentation-saine-et-durable-12-propositions-aux-candidats-a-la-presidentielle_8309865.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "Le candidat David Lisnard a exposé sa vision pour faire de la France une grande puissance industrielle lors d'une intervention devant les acteurs du secteur.",
+          "liens": [
+            {
+              "titre": "Industrie : \"Le système est complètement fou\", dénonce David Lisnard",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/industries/video-industrie-le-systeme-est-completement-fou-denonce-david-lisnard_VN-202612020918.html"
             }
           ]
         }
@@ -4124,6 +4187,37 @@
               "url": "https://www.lemonde.fr/economie/article/2026/12/02/entre-colere-des-salaries-et-fronde-patronale-les-negociations-salariales-se-tiennent-dans-un-climat-social-tendu_6817486_3234.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "Des agriculteurs manifestent sur l'autoroute A20 pour dénoncer la hausse des coûts, tandis que les négociations annuelles obligatoires affichent une revalorisation salariale moyenne de 1,92 % pour 2027.",
+          "liens": [
+            {
+              "titre": "Education : la dénatalité, un « dividende démographique », selon la Cour des comptes",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/education-la-denatalite-un-dividende-demographique-selon-la-cour-des-comptes"
+            },
+            {
+              "titre": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Augmentation de salaire : les premiers accords de NAO dans les entreprises revalorisent les rémunérations de 1,92 % pour 2027",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/02/augmentation-de-salaire-les-premiers-accords-de-nao-dans-les-entreprises-revalorisent-les-remunerations-de-1-92-pour-2027_6817545_3234.html"
+            },
+            {
+              "titre": "Les ex-dirigeants de Frichti relaxés des faits de travail dissimulé et emploi illégal d’étrangers",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html"
+            },
+            {
+              "titre": "«Ce n’est ni la honte, ni la mort» : le fabricant de jeans français 1083 placé en redressement judiciaire",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/ce-n-est-ni-la-honte-ni-la-mort-le-fabricant-de-jeans-francais-1083-place-en-redressement-judiciaire-20261202"
+            }
+          ]
         }
       ]
     },
@@ -4138,8 +4232,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "La question de la souveraineté technologique s'accentue en Europe : Emmanuel Macron exhorte les pays européens à limiter leur dépendance aux processeurs américains de Nvidia. Dans le même temps, les institutions continuent de pousser l'adoption de l'IA dans l'industrie, la robotique et la santé, comme le préconise un récent rapport d'experts. Ces ambitions doivent toutefois composer avec les alertes montantes sur les coûts de la désinformation et les risques pesant sur la cryptographie.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "La question de la souveraineté technologique en Europe connaît une avancée majeure avec l'annonce par Emmanuel Macron d'une alliance de huit géants industriels européens pour coopérer dans l'intelligence artificielle. Ce partenariat vise à faire émerger des champions capables de rivaliser avec les États-Unis et à générer d'importants gains de PIB d'ici 2030-2035. Parallèlement, le gouvernement français a présenté sa stratégie électronique 2035 pour sécuriser les chaînes d'approvisionnement et intégrer l'IA dans l'industrie.",
+      "ou_en_est_on_maj_le": "2026-12-03",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5028,6 +5122,37 @@
               "url": "https://www.lefigaro.fr/medias/l-ia-est-en-train-de-changer-l-economie-de-cette-industrie-la-desinformation-a-coute-688-milliards-de-dollars-au-monde-en-2025-20261201"
             }
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "Emmanuel Macron a annoncé une alliance de huit géants industriels européens pour coopérer dans l'intelligence artificielle et stimuler le PIB européen.",
+          "liens": [
+            {
+              "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/macron-annonce-une-alliance-de-huit-geants-industriels-europeens-autour-de-projets-pour-gagner-la-course-a-l-ia-20261202"
+            },
+            {
+              "titre": "Sommet Tech Creators : le plan de l'Europe pour rattraper les États-Unis dans l'IA",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/sommet-tech-creators-le-plan-de-l-europe-pour-rattraper-les-etats-unis-dans-l-ia-1532355"
+            },
+            {
+              "titre": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/02/l-elysee-promeut-une-equipe-d-europe-de-l-ia-industrielle-face-a-la-domination-sino-americaine_6817602_3234.html"
+            },
+            {
+              "titre": "Semi-conducteurs, IA, souveraineté : la France présente sa stratégie électronique 2035",
+              "source": "Ministère de l'Économie",
+              "url": "https://www.economie.gouv.fr/actualites/semi-conducteurs-ia-souverainete-la-france-presente-sa-strategie-electronique-2035"
+            },
+            {
+              "titre": "Achats en ligne, données personnelles… Pourquoi l’arrivée d’agents IA personnels pourrait créer des problèmes de sécurité",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/achats-en-ligne-donnees-personnelles-pourquoi-l-arrivee-d-agents-ia-personnels-pourrait-creer-des-problemes-de-securite-20261202"
+            }
+          ]
         }
       ]
     },
@@ -5166,6 +5291,22 @@
               "titre": "Les ouvriers qualifiés, professions intermédiaires et fonctionnaires, gagnants de la réforme des retraites du RN? Le projet pénaliserait les carrières hachées et notamment les femmes",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/patrimoine/retraite/les-ouvriers-qualifies-professions-intermediaires-et-fonctionnaires-gagnants-de-la-reforme-des-retraites-du-rn-le-projet-sanctionnerait-les-carrieres-hachees-et-notamment-les-femmes_AD-202611200611.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "resume": "En Allemagne, le Bundestag a adopté le budget 2027 après un compromis sur la réforme des retraites concernant la décote.",
+          "liens": [
+            {
+              "titre": "En Allemagne, la coalition fait adopter le budget… et progresse sur l’épineux sujet des retraites",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/economie/en-allemagne-la-coalition-fait-adopter-le-budget-et-progresse-sur-l-epineux-sujet-des-retraites-20261202"
+            },
+            {
+              "titre": "Couper dans les retraites, l’éternelle potion du camp libéral pour alléger la dette",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/couper-dans-les-retraites-l-eternelle-potion-du-camp-liberal-pour-alleger-la-dette_02-12-2026"
             }
           ]
         }

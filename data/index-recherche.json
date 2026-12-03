@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-02T06:52:59+01:00",
+  "mis_a_jour_le": "2026-12-03T04:41:27+01:00",
   "entrees": [
+    {
+      "d": "2026-12-03",
+      "i": "2dbdf75743ee",
+      "t": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
+      "r": "Emmanuel Macron a confirmé son intention d'ajouter huit réacteurs EPR2 aux six déjà programmés, une décision qui doit être validée lors d'un Conseil de politique nucléaire le 8 décembre.",
+      "c": "croissance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "b88992def96b",
+      "t": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
+      "r": "Sébastien Lecornu n'exclut pas de recourir à l'article 49.3 ou aux ordonnances pour faire adopter le budget 2027, tout en poursuivant ses consultations pour tenter d'éviter une censure.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "c8ebaf15e479",
+      "t": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
+      "r": "Huit grands groupes industriels européens, dont Airbus et Siemens, s'engagent dans une coopération sur des projets d'intelligence artificielle susceptibles de générer jusqu'à 150 milliards d'euros de PIB européen annuel d'ici 2030-2035 selon l'Élysée.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "a48388869c73",
+      "t": "Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages",
+      "r": "Le taux d'emprunt souverain français à dix ans a reculé à 4,59 %, enregistrant une baisse de 0,11 point de pourcentage en une journée pour atteindre son plus bas niveau depuis début septembre.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "5a18d0478587",
+      "t": "Performance, capitalisation… Les chiffres vertigineux du conglomérat Berkshire Hathaway, véritable mine d’or de Warren Buffett",
+      "r": "Suite au décès de Warren Buffett, l'avenir de sa société d'investissement Berkshire Hathaway, valorisée à environ 1250 milliards de dollars, soulève des interrogations.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "3e7753710f6e",
+      "t": "Sommet Tech Creators : le plan de l'Europe pour rattraper les États-Unis dans l'IA",
+      "r": "Des dirigeants européens et industriels se sont réunis à l'Élysée pour lancer un plan visant à rattraper les États-Unis dans l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Capital",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "f82e2143076c",
+      "t": "L’Elysée promeut une « équipe d’Europe » de l’IA industrielle, face à la domination sino-américaine",
+      "r": "L'Elysée promeut une équipe d'Europe de l'IA industrielle avec des investissements devant générer jusqu'à 150 milliards d'euros de PIB européen supplémentaire.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "bb3cb3ba72c8",
+      "t": "Semi-conducteurs, IA, souveraineté : la France présente sa stratégie électronique 2035",
+      "r": "Le gouvernement a présenté sa stratégie électronique 2035 pour faire face à l'essor de l'intelligence artificielle et sécuriser les chaînes d'approvisionnement.",
+      "c": "croissance",
+      "s": "Ministère de l'Économie",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "631a69923788",
+      "t": "Industrie : \"Le système est complètement fou\", dénonce David Lisnard",
+      "r": "Face aux acteurs de l'industrie, le candidat à la présidentielle David Lisnard a exprimé sa volonté de refaire de la France une grande puissance industrielle.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "9394cc631340",
+      "t": "Automobile : les constructeurs européens fixent leurs exigences à Bruxelles",
+      "r": "Le patron de Stellantis prend la tête de l'Acea pour porter les exigences des constructeurs automobiles européens auprès de la Commission européenne.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "7959f8faf38f",
+      "t": "Afrique, Amérique, golfe Persique… Les États ne sont pas près de lâcher la manne du pétrole et du gaz",
+      "r": "Malgré la COP31, les États continuent de forer dans le pétrole et le gaz pour des raisons géostratégiques et économiques.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "b8fb2b404ba7",
+      "t": "De la Russie aux États-Unis : comment l’Europe est passée d’une dépendance à une autre sur le pétrole et le gaz",
+      "r": "L'UE a réduit ses importations russes de pétrole et de gaz mais les États-Unis pourraient peser jusqu'à 80 % du GNL européen d'ici 2030.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "a432e3f095b6",
+      "t": "Sous la pression de l’administration Trump, « la décarbonation du transport maritime reste en cale sèche »",
+      "r": "La décarbonation du transport maritime reste ralentie malgré la flambée des prix du pétrole, notamment sous la pression de l'administration américaine.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "dd6ba017dfeb",
+      "t": "Un \"effet Lisnard\" plus fort que la récession? La France empruntait à 5% il y a un mois, aujourd'hui c'est à 4,59%: pourquoi les marchés se détendent",
+      "r": "Malgré l'entrée en récession de la France et la dégradation de perspective de sa note, le taux d'emprunt à dix ans de l'État reflue à 4,59%.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "0669f1366d96",
+      "t": "Mort de Warren Buffett : la méthode qui a transformé 1 000 dollars en 61 millions",
+      "r": "L'investisseur Warren Buffett est mort à l'âge de 95 ans, après avoir bâti une fortune colossale en misant sur le temps long.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "ba1752024a55",
+      "t": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+      "r": "La raffinerie de Lagos est entrée en Bourse au Nigéria avec une hausse de son titre et d'importants dividendes versés dès le premier jour.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "d229445d227d",
+      "t": "World Liberty Financial, la société de cryptomonnaies soutenue par le clan Trump, dans la tourmente",
+      "r": "La valeur du jeton de la structure de finance décentralisée World Liberty Financial a chuté de moitié en un week-end.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "892af4fc0b05",
+      "t": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
+      "r": "Les députés ont rejeté en commission le projet de budget de la Sécurité sociale, qui sera examiné en séance à l'Assemblée.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "073960e8616f",
+      "t": "Le Conseil des ministres ouvre la porte à une possible utilisation du 49.3 pour faire adopter le budget 2027",
+      "r": "Le Conseil des ministres ouvre la possibilité d'utiliser l'article 49.3 pour l'adoption du budget 2027, sans que le choix définitif soit arrêté.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "437a541ccecd",
+      "t": "Une alerte de Bercy le 7 décembre, des prévisions inchangées le 14: Bruno Le Maire visé par une plainte l'accusant d'avoir dissimulé l'ampleur du dérapage des comptes publics",
+      "r": "L'association Transparence citoyenne dépose une plainte contre l'ancien ministre Bruno Le Maire pour avoir prétendument dissimulé l'ampleur du déficit public entre 2023 et 2024.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "685db76e7574",
+      "t": "Budget : Lecornu consulte, mais garde encore son jeu secret pour la dernière ligne droite",
+      "r": "Le Premier ministre consulte les représentants politiques pour tenter d'obtenir une non-censure tout en ramenant le déficit public à 5 %.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "34c9d7a9d9ea",
+      "t": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
+      "r": "La Commission européenne présente une proposition de règlement pour réviser la stratégie de sécurité énergétique face aux cybermenaces et attaques physiques.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "4ea2dc4ba326",
+      "t": "Face aux crises énergétiques et aux menaces multiples, l’Union européenne veut revoir sa politique de stockage",
+      "r": "La Commission européenne a proposé de réviser sa politique de stockage en abandonnant les objectifs impératifs de réserves de gaz.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "e70a5a134512",
+      "t": "Chypre est prête à rejoindre l'espace Schengen, estime la Commission européenne",
+      "r": "La Commission européenne estime que Chypre remplit toutes les conditions pour rejoindre l'espace Schengen, zone de libre circulation européenne.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "6a4888c1fa0e",
+      "t": "« Les infrastructures énergétiques sont désormais en première ligne » : face aux sabotages et aux cyberattaques, Bruxelles sort l'artillerie lourde",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "91c6d92af496",
+      "t": "«Naïveté» envers la Chine, don à la salle de bal de Trump… Ce qu’il faut retenir de l’audition de Jensen Huang au Congrès américain",
+      "r": "Le patron de Nvidia, Jensen Huang, a été auditionné au Congrès américain concernant ses relations et les ventes de puces électroniques à destination de la Chine.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "be5538dea720",
+      "t": "Moins de logiciels, plus d'IA, du post-quantique... les cinq priorités des grands groupes français d'ici 2030",
+      "r": "Selon le Campus Cyber, les grands groupes français prévoient de prioriser l'intelligence artificielle et de plafonner leurs achats de logiciels d'ici 2030.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "61e17c5cf319",
+      "t": "Aliments ultratransformés : la science alerte sur leurs dangers, l’industrie freine leur encadrement",
+      "r": "Malgré les risques documentés des aliments ultratransformés pour la santé, l'industrie agroalimentaire freine leur encadrement réglementaire.",
+      "c": "entreprises",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "79aaf98e75a1",
+      "t": "Data centers dans l'espace : Thales Alenia Space et Cisco s'unissent dans le calcul orbital sans copier le projet de Musk",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
+      "i": "d90bf5c34367",
+      "t": "Taux immobilier décembre 2026 : la barre des 4% est franchie sur 25 ans",
+      "r": "Les taux de crédit immobilier dépassent 4% sur 25 ans en décembre, entraînant des banques plus sélectives.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "3ac9e1a29cc3",
+      "t": "Immobilier : \"Le problème, c'est moins les taux que le niveau des prix\", estime Corinne Jolly, présidente de PAP",
+      "r": "Sur le marché immobilier, les difficultés des primo-accédants relèvent davantage du niveau élevé des prix que du taux des crédits.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "2c2ab2c4f1e0",
+      "t": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "r": "",
+      "c": "epargne",
+      "s": "BCE",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "f5bf93d6c7d2",
+      "t": "Dans le Bas-Rhin, un village installe son propre distributeur de billets",
+      "r": "Face à la suppression de milliers de distributeurs automatiques de billets en France, certaines communes mobilisent des solutions locales pour maintenir l'accès au cash.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": null
+    },
     {
       "d": "2026-12-02",
       "i": "5757af58ee26",
