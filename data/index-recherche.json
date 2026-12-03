@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-03T04:41:27+01:00",
+  "mis_a_jour_le": "2026-12-03T11:22:30+01:00",
   "entrees": [
     {
       "d": "2026-12-03",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-03",
+      "i": "bea1370bca64",
+      "t": "Comment STMicroelectronics et l’Europe ont été relégués en seconde division dans les puces pour IA",
+      "r": "STMicroelectronics fournit les centres de données sur des segments périphériques, n'étant pas présent sur le marché des processeurs de pointe pour l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-03",
       "i": "9394cc631340",
       "t": "Automobile : les constructeurs européens fixent leurs exigences à Bruxelles",
       "r": "Le patron de Stellantis prend la tête de l'Acea pour porter les exigences des constructeurs automobiles européens auprès de la Commission européenne.",
@@ -117,6 +126,15 @@
       "r": "La décarbonation du transport maritime reste ralentie malgré la flambée des prix du pétrole, notamment sous la pression de l'administration américaine.",
       "c": "mondialisation",
       "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "e2b04b55486d",
+      "t": "L'accord avec le Mercosur avait provoqué la colère des Français: sept mois plus tard, ce sont les Sud-Américains qui déchantent et le bloc menace de se fissurer",
+      "r": "L'accord commercial entre l'Union européenne et le Mercosur fait l'objet d'un premier bilan mitigé entre des dynamiques contrastées selon les pays.",
+      "c": "mondialisation",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-03",
+      "i": "71b85a008c24",
+      "t": "Après le cas Nvidia, « l'investisseur dans la tech pourrait bien voir l'éclosion des risques tapis dans l'ombre en 2027",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
       "i": "892af4fc0b05",
       "t": "Les députés rejettent à nouveau le projet de budget de la Sécurité sociale en commission",
       "r": "Les députés ont rejeté en commission le projet de budget de la Sécurité sociale, qui sera examiné en séance à l'Assemblée.",
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-03",
+      "i": "ad7a9c84121a",
+      "t": "« Le texte n'est pas mort » : quel avenir pour le projet de loi sur le logement ?",
+      "r": "Les parlementaires ont échoué à trouver un accord en commission mixte paritaire sur le projet de loi logement, repoussant le texte sine die.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-03",
       "i": "34c9d7a9d9ea",
       "t": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
       "r": "La Commission européenne présente une proposition de règlement pour réviser la stratégie de sécurité énergétique face aux cybermenaces et attaques physiques.",
@@ -222,6 +258,15 @@
       "d": "2026-12-03",
       "i": "6a4888c1fa0e",
       "t": "« Les infrastructures énergétiques sont désormais en première ligne » : face aux sabotages et aux cyberattaques, Bruxelles sort l'artillerie lourde",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "c6d3d5314244",
+      "t": "Dette européenne : Emmanuel Moulin plaide pour la création d'un « véritable Trésor européen",
       "r": "",
       "c": "ue",
       "s": "Les Echos",
@@ -265,6 +310,15 @@
     },
     {
       "d": "2026-12-03",
+      "i": "4d65749e0753",
+      "t": "Stellantis prêt à partager une usine allemande en difficulté avec un constructeur chinois",
+      "r": "Le groupe Stellantis étudie la possibilité de partager son usine allemande d'Eisenach avec des constructeurs automobiles chinois, dont GAC.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-03",
       "i": "d90bf5c34367",
       "t": "Taux immobilier décembre 2026 : la barre des 4% est franchie sur 25 ans",
       "r": "Les taux de crédit immobilier dépassent 4% sur 25 ans en décembre, entraînant des banques plus sélectives.",
@@ -298,6 +352,15 @@
       "c": "epargne",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-03",
+      "i": "2af9a0919843",
+      "t": "DOCUMENT. Comment certains des plus hauts patrimoines de France ont échappé à l'impôt sur le revenu il y a dix ans",
+      "r": "Un document de Bercy montre comment certains hauts patrimoines ont pu échapper à l'impôt sur le revenu il y a dix ans.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-02",

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-03T04:44:58+01:00",
+  "mis_a_jour_le": "2026-12-03T11:23:11+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 conduit le Premier ministre Sébastien Lecornu à préparer le recours potentiel à l'article 49.3 ou aux ordonnances, après des consultations avec les groupes parlementaires. Parallèlement, le projet de budget de la Sécurité sociale a de nouveau été rejeté en commission, et le Sénat a adopté une mesure rendant l'APL étudiante dégressive selon les revenus des parents. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure du gouvernement.",
+      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le gouvernement appelant à la responsabilité collective pour trouver un compromis. Le patron du Medef critique vivement un budget qu'il juge récessif et source de suppressions d'emplois. Le Premier ministre Sébastien Lecornu prépare quant à lui le recours potentiel à l'article 49.3 ou aux ordonnances. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure.",
       "ou_en_est_on_maj_le": "2026-12-03",
       "evenements": [
         {
@@ -922,7 +922,7 @@
         },
         {
           "date": "2026-12-03",
-          "resume": "Le Premier ministre Sébastien Lecornu envisage le recours à l'article 49.3 ou aux ordonnances pour faire adopter le budget 2027, tandis que le Sénat a voté une aide au logement étudiante dégressive selon les revenus des parents.",
+          "resume": "Le gouvernement appelle à la responsabilité collective pour trouver un compromis indispensable sur le budget, tandis que le patron du Medef critique un projet jugé récessif et générateur de suppressions d'emplois.",
           "liens": [
             {
               "titre": "Budget 2027 : Sébastien Lecornu n'exclut pas le recours au 49.3 ou aux ordonnances",
@@ -5125,7 +5125,7 @@
         },
         {
           "date": "2026-12-03",
-          "resume": "Emmanuel Macron a annoncé une alliance de huit géants industriels européens pour coopérer dans l'intelligence artificielle et stimuler le PIB européen.",
+          "resume": "STMicroelectronics fournit les centres de données sur des segments périphériques, n'étant pas présent sur le marché des processeurs de pointe pour l'intelligence artificielle.",
           "liens": [
             {
               "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
