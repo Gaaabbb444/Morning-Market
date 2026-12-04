@@ -1,7 +1,286 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-03T11:22:30+01:00",
+  "mis_a_jour_le": "2026-12-04T06:08:59+01:00",
   "entrees": [
+    {
+      "d": "2026-12-04",
+      "i": "2447ba246151",
+      "t": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
+      "r": "Selon une étude parue dans la revue Communications Earth and Environment, les aléas climatiques extrêmes de l'été 2026 coûteront près de 112 milliards d'euros à l'économie européenne. Avec 29 milliards d'euros de pertes projetées principalement dues à la sécheresse, la France représente le pays le plus touché parmi les Vingt-Sept.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "0bafcf6fe5dd",
+      "t": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+      "r": "Le PDG de Nvidia, Jensen Huang, a reconnu devant la commission bancaire du Sénat américain que des puces graphiques de l'entreprise avaient fait l'objet d'une contrebande vers la Chine, tout en affirmant n'avoir pas été informé au préalable d'un tel risque.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "7d5aae4db7fb",
+      "t": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+      "r": "Emmanuel Macron a annoncé le lancement de trois nouveaux projets de petits réacteurs nucléaires modulaires (SMR). Ces projets viennent s'ajouter à deux investissements déjà validés au sein du plan public France 2030.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "34eb93d179a7",
+      "t": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
+      "r": "Huit grandes entreprises industrielles, dont ASML, Mistral, Airbus et BMW, ont constitué une coalition pour coopérer dans le domaine de l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "fb60c5eb8dd2",
+      "t": "Coup de froid quantique sur la crypto : pourquoi le bitcoin a lâché 15 % après l’alerte de la NSA",
+      "r": "Une mise en garde de la NSA appelant à engager sans attendre la transition vers la cryptographie post-quantique a provoqué une baisse de 15 % du cours du bitcoin et des ventes massives sur les actifs numériques.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "eb14ee1c17ff",
+      "t": "Toute la sécurité d’Internet est-elle en jeu ? Une alerte de la NSA sème un vent de panique chez les entreprises",
+      "r": "L'Agence nationale de sécurité américaine avertit que la cryptographie assurant la sécurité de l'économie numérique est menacée par les progrès de l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "58cf9eba0e0c",
+      "t": "Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »",
+      "r": "Les économistes Jean Tirole et Karine Van der Straeten plaident pour une politique industrielle européenne recentrée sur les innovations de rupture plutôt que sur la réindustrialisation seule.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "eed1876027bb",
+      "t": "Un vaisseau spatial européen pour 2036 : le projet à 9 milliards d’euros qui pourrait changer la donne",
+      "r": "Les Européens sont prêts à développer un projet de vaisseau spatial pour 2036 afin de réduire leur dépendance envers les États-Unis.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "650609a3801e",
+      "t": "Cybersécurité : « Américaine, chinoise ou française, une IA risque toujours d’être imprévisible », prévient Hayete Gallot (Microsoft)",
+      "r": "Face à la hausse des cyberattaques, Microsoft lance un nouvel outil d'intelligence artificielle pour la détection des vulnérabilités.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "b90e0e8d73e3",
+      "t": "« Vous êtes à ce point naïf ? » : Jensen Huang, sur le gril des sénateurs, abandonne son image de patron omniscient",
+      "r": "Le patron de Nvidia a été auditionné par des sénateurs américains au sujet du trafic de puces vers la Chine, invoquant la complexité de la chaîne d'approvisionnement.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "91357d3317b1",
+      "t": "Jensen Huang déclare que des puces d'IA ont été introduites clandestinement en Chine lors d'une audition houleuse au Sénat",
+      "r": "",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "6c0b641c6f01",
+      "t": "BYD arrive dans le Grand Est",
+      "r": "L'arrivée du constructeur chinois BYD dans le Grand Est suscite des demandes de garanties pour des contrats d'équipement au sein de l'écosystème européen.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "20a76d23f0ec",
+      "t": "Pourquoi l’accord sur le diesel russe entre Vladimir Poutine et Donald Trump est un échec",
+      "r": "Deux mois après son annonce, l'accord sur le diesel russe entre Vladimir Poutine et Donald Trump se solde par un échec sans livraison.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "9fa232742219",
+      "t": "Le bitcoin plonge à son plus bas niveau depuis août 2024, sur fond de craintes liées à des attaques informatiques par IA",
+      "r": "Le bitcoin plonge à son plus bas niveau depuis août 2024, pénalisé par des craintes d'attaques informatiques liées à l'intelligence artificielle sur les cryptomonnaies.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "4979de2f8537",
+      "t": "En France, la finance vit désormais à l'heure des cyberattaques",
+      "r": "Le secteur financier français fait face à une recrudescence d'attaques informatiques sophistiquées, incluant des intrusions menées par intelligence artificielle.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "436042d15670",
+      "t": "Le Bitcoin touche un plus bas de deux ans sur fond de craintes liées au chiffrement par l'IA",
+      "r": "",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "85b72dc5abd7",
+      "t": "David Lisnard est il responsable de la détente des taux français ?",
+      "r": "Le plateau de BFM Bourse analyse la corrélation éventuelle entre la progression d'un candidat politique et la détente sur le taux français à 10 ans.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "10d7614ada96",
+      "t": "Comment maîtriser la dette publique ? 10 solutions au banc d'essai",
+      "r": "Le débat sur la maîtrise de la dette publique explore différentes alternatives aux politiques d'austérité et de coupes budgétaires.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "74c5ce66fda5",
+      "t": "119 milliards d'économies, 100 000 fonctionnaires en moins par an : le programme libéral de CroissancePlus pour 2027",
+      "r": "L'association CroissancePlus a présenté un programme libéral pour 2027 prévoyant d'importantes baisses de dépenses publiques, de fiscalité et d'aides aux entreprises.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "2fd50f3241b0",
+      "t": "Dans les métiers les plus exposés, l’IA fait déjà nettement baisser les embauches",
+      "r": "Deux études montrent que l'adoption de l'intelligence artificielle entraîne une baisse mesurable des embauches, en particulier pour les jeunes dans les métiers exposés.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "59a13d31b3cf",
+      "t": "Jusqu'à cinq milliards d'euros et non imposables, ou presque : de grandes fortunes françaises qui ont échappé à l'impôt en 2017 listées dans un document de Bercy",
+      "r": "Un document inédit de Bercy révèle qu'en 2017, certaines des plus grandes fortunes françaises possédant jusqu'à cinq milliards d'euros n'auraient quasiment pas payé d'impôt.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "d63c190c3a2d",
+      "t": "L'agenda européen : les principaux événements prévus du 7 au 13 décembre 2026",
+      "r": "Les ministres européens de l'Emploi et des Affaires sociales doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "6566843e108b",
+      "t": "Pourquoi certains pays de l'Union européenne n'utilisent-ils pas l'euro ?",
+      "r": "Six pays membres de l'Union européenne ne font pas partie de la zone euro, tandis qu'un partenariat migratoire prévoit des expulsions vers le Rwanda.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "5bc3e619729a",
+      "t": "Cotisations, impôts de production... quatre recettes des candidats à l'élection présidentielle pour relancer l'industrie",
+      "r": "Les candidats à l'élection présidentielle de 2027 ont exposé devant France Industrie leurs propositions pour relancer le secteur.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "47f44eb86f2e",
+      "t": "« L’introduction en Bourse d’Anthropic accroît la pression sur son image »",
+      "r": "L'introduction en Bourse de la start-up Anthropic accentue la pression sur son image et les critiques concernant les risques de l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "cb32e0305ffa",
+      "t": "Méga-contrat : Amazon Leo commande 120 vols New Glenn à Blue Origin",
+      "r": "Amazon Leo a commandé 120 vols New Glenn à Blue Origin pour déployer sa constellation de satellites de communication.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "883c5f0f397d",
+      "t": "Airbus, Dassault, Safran, Thales : pourquoi ces entreprises sont en train de choisir la stabilité pour la période complexe 2027-2030",
+      "r": "Le secteur aéronautique et de défense français privilégie la stabilité et l'expérience pour le renouvellement de ses dirigeants face à la période complexe 2027-2030.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "edb4fba159a8",
+      "t": "Il pèse plus de 165 milliards d'euros: la Cour des comptes propose de mieux flécher les fonds du LDDS",
+      "r": "La Cour des comptes préconise de mieux flécher les fonds du livret de développement durable et solidaire vers la transition écologique et l'économie sociale et solidaire.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "a20f91e7c096",
+      "t": "« Aucun contrôle n’est exercé par les régulateurs » : la moitié des banques ne respectent pas les obligations du LDDS",
+      "r": "La Cour des comptes pointe que la moitié des banques ne respectent pas les obligations du LDDS et qu'aucun contrôle n'est exercé par les régulateurs.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "47877fd4faaa",
+      "t": "Elle permet déjà aux fonctionnaires de toucher un complément de retraite qui augmente plus vite que l'inflation: pourquoi rendre la capitalisation obligatoire pour tous serait alors si compliqué",
+      "r": "La généralisation de la retraite par capitalisation nécessiterait de mobiliser des dizaines de milliards d'euros chaque année, malgré son rendement potentiel.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "8d2c23e5598c",
+      "t": "Placement : 5 conseils pour mieux choisir vos ETF",
+      "r": "Des conseils sont proposés pour guider les investisseurs dans le choix des ETF parmi plus de 17 000 produits disponibles.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
     {
       "d": "2026-12-03",
       "i": "2dbdf75743ee",

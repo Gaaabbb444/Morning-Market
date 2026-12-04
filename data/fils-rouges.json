@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-03T11:23:11+01:00",
+  "mis_a_jour_le": "2026-12-04T06:10:57+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -948,6 +948,17 @@
               "titre": "« Un carnage » : 34 organisations accusent l'Etat de casser la transition énergétique",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/un-carnage-34-organisations-accusent-letat-de-casser-la-transition-energetique"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "Le patronat réitère ses vives critiques contre le projet de budget pour 2027, le président du Medef affirmant que les entreprises françaises sont les plus taxées au monde.",
+          "liens": [
+            {
+              "titre": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2276,8 +2287,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l’approche du premier tour, l’emploi et les inégalités restent les thèmes centraux des programmes économiques. Les candidats sont également sollicités sur des questions de politique alimentaire, avec plus de 300 scientifiques et 141 associations proposant douze mesures pour une alimentation saine et durable. Ces propositions portent notamment sur l’encadrement des marges des distributeurs, l’obligation du Nutri‑Score et d’autres actions visant à améliorer la santé publique. Le débat s’enrichit ainsi d’enjeux environnementaux et sanitaires intégrés aux programmes électoraux.",
-      "ou_en_est_on_maj_le": "2026-12-02",
+      "ou_en_est_on": "Les programmes économiques des candidats et les attentes du secteur privé se précisent autour de la compétitivité et des finances publiques. Devant les représentants de l'industrie, les prétendants à l'Élysée ont débattu de dérégulation et d'allègement de la fiscalité de production. Parallèlement, des organisations patronales comme CroissancePlus avancent des plans d'économies massives dans la dépense publique et de baisse d'impôts pour stimuler l'activité. Les questions de régulation de l'offre et du soutien à l'appareil productif demeurent ainsi au centre des débats de campagne.",
+      "ou_en_est_on_maj_le": "2026-12-04",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2704,6 +2715,22 @@
               "url": "https://www.bfmtv.com/economie/entreprises/industries/video-industrie-le-systeme-est-completement-fou-denonce-david-lisnard_VN-202612020918.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "Les candidats à l'élection présidentielle ont présenté leurs propositions pour relancer l'industrie devant France Industrie, tandis que l'association patronale CroissancePlus a dévoilé un programme d'économies budgétaires et de baisses d'impôts.",
+          "liens": [
+            {
+              "titre": "Cotisations, impôts de production... quatre recettes des candidats à l'élection présidentielle pour relancer l'industrie",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/entreprises-finance/industrie/16257319893030/cotisations-impots-de-production-quatre-recettes-des-candidats-a-lelection-presidentielle-pour-relancer-lindustrie"
+            },
+            {
+              "titre": "119 milliards d'économies, 100 000 fonctionnaires en moins par an : le programme libéral de CroissancePlus pour 2027",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/119-milliards-deconomies-100-000-fonctionnaires-en-moins-par-an-le-programme-liberal-de-croissanceplus-pour-2027"
+            }
+          ]
         }
       ]
     },
@@ -2959,8 +2986,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "Les débats sur la fiscalité de l'épargne s'articulent autour de l'évolution des comportements des ménages, dont les retraits sur certains livrets dépassent les dépôts face aux incertitudes économiques. Des propositions émergent pour orienter l'épargne vers le financement des entreprises, à l'image de la création suggérée d'un plan épargne dépendance, alors que se discute l'utilisation de l'épargne réglementée.",
-      "ou_en_est_on_maj_le": "2026-11-29",
+      "ou_en_est_on": "La gestion de l'épargne réglementée fait l'objet de critiques institutionnelles, la Cour des comptes appelant à un contrôle plus rigoureux du fléchage des 165 milliards d'euros du LDDS vers la transition écologique face aux manquements d'une partie des banques. Parallèlement, le débat sur l'équité fiscale ressurgit avec les révélations sur le niveau d'imposition quasi nul de certaines très grandes fortunes françaises. Les discussions restent ainsi partagées entre exigences d'optimisation de l'épargne des ménages et impératifs de justice fiscale.",
+      "ou_en_est_on_maj_le": "2026-12-04",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3151,6 +3178,22 @@
               "url": "https://www.bfmtv.com/economie/video-epargne-les-francais-sont-ils-en-train-de-delaisser-leurs-livrets-et-de-puiser-dans-leurs-economies_VN-202611290109.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "La Cour des comptes préconise de mieux orienter les 165 milliards d'euros du livret de développement durable et solidaire (LDDS) vers la transition écologique et déplore un manque de respect des obligations par la moitié des banques.",
+          "liens": [
+            {
+              "titre": "Il pèse plus de 165 milliards d'euros: la Cour des comptes propose de mieux flécher les fonds du LDDS",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/patrimoine/il-pese-plus-de-165-milliards-d-euros-la-cour-des-comptes-propose-de-mieux-flecher-les-fonds-du-ldds_AD-202612030837.html"
+            },
+            {
+              "titre": "« Aucun contrôle n’est exercé par les régulateurs » : la moitié des banques ne respectent pas les obligations du LDDS",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/economie/aucun-controle-n-est-exerce-par-les-regulateurs-la-moitie-des-banques-ne-respectent-pas-les-obligations-du-ldds-20261203"
+            }
+          ]
         }
       ]
     },
@@ -3165,8 +3208,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "La consommation reste en berne et le secteur immobilier fait face à des perspectives sombres pour 2027. Le Smic a été revalorisé à 1 501,94 euros nets le 1er décembre, mais les syndicats ont organisé une mobilisation interprofessionnelle pour réclamer de meilleurs salaires. Parallèlement, les négociations salariales s’inscrivent dans un climat social tendu, avec des salariés en rue et une pression du gouvernement sur les entreprises. Ces tensions renforcent la pression sociale sur l’exécutif et compliquent la dynamique de relance de la demande intérieure.",
-      "ou_en_est_on_maj_le": "2026-12-02",
+      "ou_en_est_on": "L'activité économique française témoigne de fragilités sectorielles marquées par les redressements et liquidations de commerces historiques (BHV, Gibert) et d'acteurs industriels (Fibre Excellence). Sur le front salarial, les négociations obligatoires s'ouvrent sur une modération des hausses moyennes à 1,9 %, reflétant la prudence des entreprises dans un contexte de demande atone. Ces éléments illustrent une conjoncture freinée par la baisse de la consommation et les difficultés de trésorerie du tissu productif.",
+      "ou_en_est_on_maj_le": "2026-12-04",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4218,6 +4261,32 @@
               "url": "https://www.lefigaro.fr/societes/ce-n-est-ni-la-honte-ni-la-mort-le-fabricant-de-jeans-francais-1083-place-en-redressement-judiciaire-20261202"
             }
           ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "Les premiers accords de négociations salariales annuelles indiquent une progression moyenne de 1,9 %, alors que les difficultés financières touchent le commerce de détail comme le BHV Marais et Gibert, ou l'industrie avec la liquidation de Fibre Excellence.",
+          "liens": [
+            {
+              "titre": "Pouvoir d’achat : la saison des négociations de salaires démarre avec de légères augmentations",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/pouvoir-dachat-la-saison-des-negociations-de-salaires-demarre-avec-de-legeres-augmentations"
+            },
+            {
+              "titre": "À trois semaines de Noël, le BHV Marais reste désespérément fermé: les syndicats redoutent désormais une liquidation avant les fêtes",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/a-trois-semaines-de-noel-le-bhv-marais-reste-desesperement-ferme-les-syndicats-redoutent-desormais-une-liquidation-avant-les-fetes_AD-202612030782.html"
+            },
+            {
+              "titre": "Fibre Excellence : un dernier espoir possible ?",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-fibre-excellence-un-dernier-espoir-possible_VN-202612030785.html"
+            },
+            {
+              "titre": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours avant la décision du tribunal",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-groupe-de-librairies-gibert-se-resout-a-ouvrir-son-capital-quelques-jours-avant-la-decision-du-tribunal_6817931_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -5151,6 +5220,22 @@
               "titre": "Achats en ligne, données personnelles… Pourquoi l’arrivée d’agents IA personnels pourrait créer des problèmes de sécurité",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/achats-en-ligne-donnees-personnelles-pourquoi-l-arrivee-d-agents-ia-personnels-pourrait-creer-des-problemes-de-securite-20261202"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "L'Agence nationale de sécurité américaine (NSA) alerte sur les menaces que l'intelligence artificielle fait peser sur la cryptographie, ce qui suscite de vives inquiétudes chez les entreprises et pèse sur les cryptomonnaies.",
+          "liens": [
+            {
+              "titre": "Toute la sécurité d’Internet est-elle en jeu ? Une alerte de la NSA sème un vent de panique chez les entreprises",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/toute-la-securite-d-internet-est-elle-en-jeu-une-alerte-de-la-nsa-seme-un-vent-de-panique-chez-les-entreprises-20261203"
+            },
+            {
+              "titre": "Le bitcoin plonge à son plus bas niveau depuis août 2024, sur fond de craintes liées à des attaques informatiques par IA",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-aout-2024-sur-fond-de-craintes-liees-a-des-attaques-informatiques-par-ia_8312949.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
