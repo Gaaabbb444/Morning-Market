@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-04T06:10:57+01:00",
+  "mis_a_jour_le": "2026-12-04T18:08:16+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le gouvernement appelant à la responsabilité collective pour trouver un compromis. Le patron du Medef critique vivement un budget qu'il juge récessif et source de suppressions d'emplois. Le Premier ministre Sébastien Lecornu prépare quant à lui le recours potentiel à l'article 49.3 ou aux ordonnances. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure.",
-      "ou_en_est_on_maj_le": "2026-12-03",
+      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le Premier ministre Sébastien Lecornu multipliant les consultations avec le PS et le RN pour éviter une motion de censure. Le gouvernement évoque de nouvelles pistes d'économies, jugeant notamment indispensable une réforme de l'abattement fiscal de 10 % pour les retraités, tout en préparant un recours potentiel à l'article 49.3. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure.",
+      "ou_en_est_on_maj_le": "2026-12-04",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -953,12 +953,22 @@
         },
         {
           "date": "2026-12-04",
-          "resume": "Le patronat réitère ses vives critiques contre le projet de budget pour 2027, le président du Medef affirmant que les entreprises françaises sont les plus taxées au monde.",
+          "resume": "Le Premier ministre multiplie les consultations pour éviter la censure sur le budget 2027, tandis que le gouvernement juge indispensable une réforme de l'abattement fiscal de 10 % pour les retraités.",
           "liens": [
             {
               "titre": "Les entreprises françaises sont-elles les plus taxées au monde, comme l'affirme le président du Medef ?",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/vrai-ou-fake/les-entreprises-francaises-sont-elles-les-plus-taxees-au-monde-comme-l-affirme-le-president-du-medef_8313231.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Budget 2027 : le PS et le RN posent leurs conditions à Sébastien Lecornu pour éviter la censure",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/budget-2027-le-ps-et-le-rn-posent-leurs-conditions-a-lecornu-pour-eviter-la-censure-1532417"
+            },
+            {
+              "titre": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2069,6 +2079,22 @@
               "titre": "Le cocktail infernal d'une inflation alimentaire « inévitable » en 2027",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/le-cocktail-infernal-dune-inflation-alimentaire-inevitable-en-2027"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "resume": "L'emploi aux États-Unis subit un repli inattendu de 6 000 postes en novembre, plaçant la Réserve fédérale face à un dilemme sur ses taux directeurs.",
+          "liens": [
+            {
+              "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/etats-unis-lemploi-subit-un-repli-inattendu-et-place-la-fed-face-a-un-dilemme"
+            },
+            {
+              "titre": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
@@ -3208,7 +3234,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française témoigne de fragilités sectorielles marquées par les redressements et liquidations de commerces historiques (BHV, Gibert) et d'acteurs industriels (Fibre Excellence). Sur le front salarial, les négociations obligatoires s'ouvrent sur une modération des hausses moyennes à 1,9 %, reflétant la prudence des entreprises dans un contexte de demande atone. Ces éléments illustrent une conjoncture freinée par la baisse de la consommation et les difficultés de trésorerie du tissu productif.",
+      "ou_en_est_on": "L'activité économique française témoigne de fragilités persistantes, l'OCDE ayant abaissé ses prévisions de croissance à 0,2 % pour 2026 et 0,5 % pour 2027. Parallèlement, la production de l'industrie manufacturière a connu un rebond de 2,2 % en octobre selon l'Insee, contrastant avec les difficultés persistantes dans le commerce de détail et les négociations salariales qui s'ouvrent sur une base modérée.",
       "ou_en_est_on_maj_le": "2026-12-04",
       "evenements": [
         {
@@ -4264,7 +4290,7 @@
         },
         {
           "date": "2026-12-04",
-          "resume": "Les premiers accords de négociations salariales annuelles indiquent une progression moyenne de 1,9 %, alors que les difficultés financières touchent le commerce de détail comme le BHV Marais et Gibert, ou l'industrie avec la liquidation de Fibre Excellence.",
+          "resume": "L'OCDE a abaissé ses prévisions de croissance pour la France à 0,2 % en 2026 et 0,5 % en 2027, tandis que l'Insee note un rebond de la production manufacturière en octobre.",
           "liens": [
             {
               "titre": "Pouvoir d’achat : la saison des négociations de salaires démarre avec de légères augmentations",
@@ -4285,6 +4311,11 @@
               "titre": "Le groupe de librairies Gibert se résout à ouvrir son capital quelques jours avant la décision du tribunal",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-groupe-de-librairies-gibert-se-resout-a-ouvrir-son-capital-quelques-jours-avant-la-decision-du-tribunal_6817931_3234.html"
+            },
+            {
+              "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/croissance-chomage-dette-le-tableau-noir-de-leconomie-francaise-dresse-par-locde"
             }
           ]
         }

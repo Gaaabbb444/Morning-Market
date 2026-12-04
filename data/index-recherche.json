@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-04T06:08:59+01:00",
+  "mis_a_jour_le": "2026-12-04T18:07:57+01:00",
   "entrees": [
     {
       "d": "2026-12-04",
@@ -13,12 +13,30 @@
     },
     {
       "d": "2026-12-04",
-      "i": "0bafcf6fe5dd",
-      "t": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
-      "r": "Le PDG de Nvidia, Jensen Huang, a reconnu devant la commission bancaire du Sénat américain que des puces graphiques de l'entreprise avaient fait l'objet d'une contrebande vers la Chine, tout en affirmant n'avoir pas été informé au préalable d'un tel risque.",
-      "c": "mondialisation",
-      "s": "Le Monde",
-      "f": null
+      "i": "8a8c94ba4410",
+      "t": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
+      "r": "Le marché de l’emploi aux États‑Unis subit un repli inattendu, alors que la Réserve fédérale envisage de relever ses taux directeurs la semaine prochaine, dans un contexte d’inflation persistante.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "7d2558e8332c",
+      "t": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+      "r": "L’OCDE a revu à la baisse ses prévisions de croissance pour la France à 0,2 % en 2026 et 0,5 % en 2027, alors que la zone euro devrait croître à 1 % en 2026 et 1,1 % en 2027.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-04",
+      "i": "4e178f656d64",
+      "t": "Budget 2027 : le PS et le RN posent leurs conditions à Sébastien Lecornu pour éviter la censure",
+      "r": "Le Premier ministre consulte pour sortir de l’impasse budgétaire ; le Parti socialiste et le Rassemblement national sont prêts à discuter de mesures précises, mais aucun accord n’est encore conclu.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
     },
     {
       "d": "2026-12-04",
@@ -27,24 +45,6 @@
       "r": "Emmanuel Macron a annoncé le lancement de trois nouveaux projets de petits réacteurs nucléaires modulaires (SMR). Ces projets viennent s'ajouter à deux investissements déjà validés au sein du plan public France 2030.",
       "c": "croissance",
       "s": "BFM Business",
-      "f": null
-    },
-    {
-      "d": "2026-12-04",
-      "i": "34eb93d179a7",
-      "t": "ASML, Mistral, Airbus, BMW… Que vaut la grande alliance d’industriels pour développer l’IA en Europe ?",
-      "r": "Huit grandes entreprises industrielles, dont ASML, Mistral, Airbus et BMW, ont constitué une coalition pour coopérer dans le domaine de l'intelligence artificielle.",
-      "c": "croissance",
-      "s": "Le Figaro",
-      "f": "intelligence-artificielle"
-    },
-    {
-      "d": "2026-12-04",
-      "i": "fb60c5eb8dd2",
-      "t": "Coup de froid quantique sur la crypto : pourquoi le bitcoin a lâché 15 % après l’alerte de la NSA",
-      "r": "Une mise en garde de la NSA appelant à engager sans attendre la transition vers la cryptographie post-quantique a provoqué une baisse de 15 % du cours du bitcoin et des ventes massives sur les actifs numériques.",
-      "c": "finance",
-      "s": "La Tribune",
       "f": null
     },
     {
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-04",
+      "i": "cf2781aac3f5",
+      "t": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
+      "r": "L'OCDE relève sa prévision de croissance mondiale pour 2026 à 3,2 %, tout en l'abaissant s'agissant de la France.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
       "i": "b90e0e8d73e3",
       "t": "« Vous êtes à ce point naïf ? » : Jensen Huang, sur le gril des sénateurs, abandonne son image de patron omniscient",
       "r": "Le patron de Nvidia a été auditionné par des sénateurs américains au sujet du trafic de puces vers la Chine, invoquant la complexité de la chaîne d'approvisionnement.",
@@ -117,6 +126,15 @@
       "r": "Deux mois après son annonce, l'accord sur le diesel russe entre Vladimir Poutine et Donald Trump se solde par un échec sans livraison.",
       "c": "mondialisation",
       "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "1307bb5690ce",
+      "t": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+      "r": "L'aéroport de Vatry va cesser son activité de fret en raison d'un effondrement de son trafic provoqué par la taxe sur les petits colis.",
+      "c": "mondialisation",
+      "s": "franceinfo",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-04",
+      "i": "30e89647b2de",
+      "t": "Baisse surprise de 6 000 emplois aux États-Unis en novembre avant la décision de la Fed sur les taux",
+      "r": "L'économie américaine a enregistré une baisse de 6 000 emplois en novembre, alors que les économistes anticipaient des créations.",
+      "c": "finance",
+      "s": "BBC",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-04",
       "i": "10d7614ada96",
       "t": "Comment maîtriser la dette publique ? 10 solutions au banc d'essai",
       "r": "Le débat sur la maîtrise de la dette publique explore différentes alternatives aux politiques d'austérité et de coupes budgétaires.",
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-04",
+      "i": "4ce6f3571be1",
+      "t": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
+      "r": "La gestion de la dette publique et l'ampleur du dérapage budgétaire sous les gouvernements successifs suscitent des tensions politiques et judiciaires.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-04",
       "i": "d63c190c3a2d",
       "t": "L'agenda européen : les principaux événements prévus du 7 au 13 décembre 2026",
       "r": "Les ministres européens de l'Emploi et des Affaires sociales doivent tenter d'adopter une position commune sur le passeport européen de sécurité sociale.",
@@ -207,6 +243,33 @@
       "r": "Six pays membres de l'Union européenne ne font pas partie de la zone euro, tandis qu'un partenariat migratoire prévoit des expulsions vers le Rwanda.",
       "c": "ue",
       "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "f379ab0cf038",
+      "t": "La Commission européenne doit devenir le secrétariat des chefs d'Etat de l'UE",
+      "r": "L'économiste Christian Saint-Etienne propose de redonner le pouvoir au Conseil européen et de limiter les missions de la Commission européenne.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "44991a1ee8b2",
+      "t": "Le Japon ou la Corée du Sud dans le «Made in Europe» : tout comprendre à cette proposition qui fait débat à Bruxelles",
+      "r": "La Commission européenne discute d'une proposition de règlement dans le cadre de l'accélérateur industriel européen concernant la défense des intérêts de l'UE.",
+      "c": "ue",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "fa38482a991e",
+      "t": "Les Suédois sont majoritairement contre mais le nouveau gouvernement va étudier l'opportunité de rejoindre l'euro",
+      "r": "Le Premier ministre suédois Ulf Kristersson a annoncé la création d'une commission pour examiner l'opportunité d'adopter l'euro, malgré l'opposition d'une majorité de la population.",
+      "c": "ue",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -247,6 +310,15 @@
     },
     {
       "d": "2026-12-04",
+      "i": "ecb5383fcb6d",
+      "t": "Industrial Accelerator Act : explications de texte à venir entre le gouvernement et Renault",
+      "r": "Le gouvernement français convoque le patron de Renault après des critiques formulées à l'encontre de l'Industrial Accelerator Act.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-04",
       "i": "edb4fba159a8",
       "t": "Il pèse plus de 165 milliards d'euros: la Cour des comptes propose de mieux flécher les fonds du LDDS",
       "r": "La Cour des comptes préconise de mieux flécher les fonds du livret de développement durable et solidaire vers la transition écologique et l'économie sociale et solidaire.",
@@ -280,6 +352,15 @@
       "c": "epargne",
       "s": "Le Figaro",
       "f": null
+    },
+    {
+      "d": "2026-12-04",
+      "i": "ed9d578d5744",
+      "t": "La Banque de France n'est pas d'accord avec le relèvement du plafond du Livret A",
+      "r": "Des divergences opposent la Banque de France et le gouvernement concernant le relèvement du plafond et les modifications du Livret A.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-03",
