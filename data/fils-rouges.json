@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-05T14:14:59+01:00",
+  "mis_a_jour_le": "2026-12-05T18:17:54+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -2153,8 +2153,8 @@
         "mondialisation",
         "ue"
       ],
-      "ou_en_est_on": "Les discussions sur le soutien financier et la reconstruction de l'Ukraine se poursuivent, marquées par le refus de la Slovaquie, de la Hongrie et de la République tchèque de contribuer au prêt de 45 milliards d'euros proposé par l'Union européenne, ce qui suscite les critiques de Berlin. Washington et Kiev assurent par ailleurs que les Européens seront intégrés aux futures négociations de paix, tandis que des entreprises européennes se préparent pour la reconstruction.",
-      "ou_en_est_on_maj_le": "2026-11-26",
+      "ou_en_est_on": "Au-delà des débats financiers sur l'aide à Kiev et la reconstruction, les pays européens poursuivent le durcissement des restrictions directes à l'encontre de la Russie. La France a ainsi annoncé la réduction de moitié des visas touristiques accordés aux citoyens russes et un contrôle accru de leurs diplomates dans Schengen. Ces mesures répondent aux craintes exprimées par plusieurs partenaires européens concernant les risques d'ingérence et d'actes hybrides.",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2342,6 +2342,17 @@
               "titre": "Trois pays européens qui disent non à l'aide à l'Ukraine, Berlin brandit la menace budgétaire",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/trois-pays-europeens-qui-disent-non-a-laide-a-lukraine-berlin-brandit-la-menace-budgetaire"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "La France décide de diviser par deux l'octroi de visas touristiques aux ressortissants russes et de renforcer le contrôle des diplomates russes dans l'espace Schengen.",
+          "liens": [
+            {
+              "titre": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205"
             }
           ]
         }

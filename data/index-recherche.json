@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-05T14:12:45+01:00",
+  "mis_a_jour_le": "2026-12-05T18:16:52+01:00",
   "entrees": [
     {
       "d": "2026-12-05",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-05",
+      "i": "9ea47eed4915",
+      "t": "Marie Christine Saragosse, PDG de France 24 : « Je suis indignée de voir que l'IA “avale” le travail des journalistes en zone de guerre »",
+      "r": "La PDG de France 24 dénonce l'utilisation par l'intelligence artificielle du travail des journalistes en zone de guerre.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
       "i": "e28044e714d7",
       "t": "Conflit au Moyen-Orient: trois pétroliers attaqués au large des Émirats",
       "r": "Trois pétroliers ont été attaqués au large des Émirats dans le golfe d'Oman, maintenant les tensions sur le transit énergétique.",
@@ -100,6 +109,33 @@
       "c": "mondialisation",
       "s": "L'Opinion",
       "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "aa9fbd599a6d",
+      "t": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+      "r": "La grève des marins remorqueurs se poursuit dans les grands ports français pour défendre leur affiliation au pavillon français face à la Commission européenne.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "4531ccaf113d",
+      "t": "\"Une ligne rouge est en train d'être franchie\": le bras de fer entre Lula et Milei sur les accords commerciaux laisse planer le risque d'un éclatement du Mercosur",
+      "r": "Le sommet du Mercosur est marqué par un affrontement entre Lula et Javier Milei sur les modalités des accords commerciaux, faisant planer un risque d'éclatement.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "b47c76f20c63",
+      "t": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+      "r": "En réponse à la guerre en Ukraine, la France prévoit de réduire de moitié les visas touristiques délivrés aux ressortissants russes en 2026.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "ukraine-sanctions"
     },
     {
       "d": "2026-12-05",
@@ -175,6 +211,15 @@
     },
     {
       "d": "2026-12-05",
+      "i": "035dc2b041ff",
+      "t": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ?",
+      "r": "Deux économistes débattent des défis liés à la réindustrialisation et à l'emploi des jeunes à l'horizon 2050.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-05",
       "i": "9d8aced0bb0f",
       "t": "Images intimes truquées par l’IA : ce que change la nouvelle interdiction européenne",
       "r": "Une nouvelle interdiction européenne cible les applications de \"nudification\" et les deepfakes intimes générés par intelligence artificielle.",
@@ -229,6 +274,15 @@
     },
     {
       "d": "2026-12-05",
+      "i": "350c685463e2",
+      "t": "«Le redémarrage, je n’y crois pas» : après un mois de fermeture, le BHV Marais rouvre ses portes mais reste désespérément vide",
+      "r": "Le BHV Marais rouvre ses portes à Paris après un mois de fermeture, mais l'affluence des clients reste très faible.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-05",
       "i": "d8a82192bacb",
       "t": "Assurance vie : le Sénat va-t-il raboter l’héritage des enfants ? La chronique de Jean-Jacques Manceau",
       "r": "Le Sénat envisage de raboter l'abattement sur la transmission concernant l'assurance vie.",
@@ -261,6 +315,15 @@
       "r": "",
       "c": "epargne",
       "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "586a9b6c9de3",
+      "t": "Salaire détourné par un faux RIB : l'employeur doit en principe payer deux fois",
+      "r": "Les fraudes aux faux RIB ont fortement augmenté en 2025 selon la Banque de France, l'employeur devant en principe payer une seconde fois le salarié.",
+      "c": "epargne",
+      "s": "Capital",
       "f": null
     },
     {

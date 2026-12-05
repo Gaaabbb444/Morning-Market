@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
   "date": "2026-12-05",
-  "genere_le": "2026-12-05T14:12:45+01:00",
+  "genere_le": "2026-12-05T18:16:52+01:00",
   "mode_ia": "ia",
   "passages": [
     {
@@ -10,6 +10,14 @@
       "mode_ia": "ia",
       "articles_collectes": 237,
       "nouvelles_infos": 104,
+      "top5_modifie": false
+    },
+    {
+      "heure": "2026-12-05T18:16:52+01:00",
+      "type": "fin-de-matinee",
+      "mode_ia": "ia",
+      "articles_collectes": 200,
+      "nouvelles_infos": 19,
       "top5_modifie": false
     }
   ],
@@ -249,6 +257,21 @@
         "documente": true,
         "importance": 5,
         "fil_rouge": "intelligence-artificielle"
+      },
+      {
+        "id": "9ea47eed4915",
+        "titre": "Marie Christine Saragosse, PDG de France 24 : « Je suis indignée de voir que l'IA “avale” le travail des journalistes en zone de guerre »",
+        "titre_fr": null,
+        "source": "La Tribune",
+        "url": "https://www.latribune.fr/article/la-tribune-dimanche/societe/49538779191638/marie-christine-saragosse-pdg-de-france-24-je-suis-indignee-de-voir-que-lia-avale-le-travail-des-journalistes-en-zone-de-guerre",
+        "publie_le": "2026-12-05T18:00:04+01:00",
+        "categorie": "croissance",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "La PDG de France 24 dénonce l'utilisation par l'intelligence artificielle du travail des journalistes en zone de guerre.",
+        "documente": true,
+        "importance": 4,
+        "fil_rouge": "intelligence-artificielle"
       }
     ],
     "mondialisation": [
@@ -281,6 +304,73 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": "automobile-europe-chine"
+      },
+      {
+        "id": "aa9fbd599a6d",
+        "titre": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+        "titre_fr": null,
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+        "publie_le": "2026-12-05T18:10:42+01:00",
+        "categorie": "mondialisation",
+        "nb_sources": 3,
+        "autres_sources": [
+          {
+            "source": "La Tribune",
+            "titre": "Grève des remorqueurs reconduite dans les ports français: le trafic des navires commerciaux toujours bloqué",
+            "url": "https://www.latribune.fr/article/transports/17440772157403/greve-des-remorqueurs-reconduite-dans-les-ports-francais-le-trafic-des-navires-commerciaux-toujours-bloque"
+          },
+          {
+            "source": "Le Figaro",
+            "titre": "Ports : les dockers votent la reconduction de la grève, les grands navires incapables de décharger",
+            "url": "https://www.lefigaro.fr/social/ports-les-dockers-votent-la-reconduction-de-la-greve-les-grands-navires-incapables-de-decharger-20261205"
+          }
+        ],
+        "resume": "La grève des marins remorqueurs se poursuit dans les grands ports français pour défendre leur affiliation au pavillon français face à la Commission européenne.",
+        "documente": true,
+        "importance": 7,
+        "fil_rouge": null
+      },
+      {
+        "id": "4531ccaf113d",
+        "titre": "\"Une ligne rouge est en train d'être franchie\": le bras de fer entre Lula et Milei sur les accords commerciaux laisse planer le risque d'un éclatement du Mercosur",
+        "titre_fr": null,
+        "source": "BFM Business",
+        "url": "https://www.bfmtv.com/economie/international/une-ligne-rouge-est-en-train-d-etre-franchie-le-bras-de-fer-entre-lula-et-milei-sur-les-accords-commerciaux-laisse-planer-le-risque-d-un-eclatement-du-mercosur_AD-202612050291.html",
+        "publie_le": "2026-12-05T14:55:21+01:00",
+        "categorie": "mondialisation",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Le sommet du Mercosur est marqué par un affrontement entre Lula et Javier Milei sur les modalités des accords commerciaux, faisant planer un risque d'éclatement.",
+        "documente": true,
+        "importance": 7,
+        "fil_rouge": null
+      },
+      {
+        "id": "b47c76f20c63",
+        "titre": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
+        "titre_fr": null,
+        "source": "Le Figaro",
+        "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205",
+        "publie_le": "2026-12-05T15:25:22+01:00",
+        "categorie": "mondialisation",
+        "nb_sources": 3,
+        "autres_sources": [
+          {
+            "source": "L'Opinion",
+            "titre": "Guerre en Ukraine : la France décide d'un tour de vis sur les visas touristiques octroyés aux ressortissants russes",
+            "url": "https://www.lopinion.fr/international/guerre-en-ukraine-la-france-decide-dun-tour-de-vis-sur-les-visas-touristiques-octroyes-aux-ressortissants-russes"
+          },
+          {
+            "source": "BFM Business",
+            "titre": "Déjà deux fois moins nombreux qu’avant le Covid à Paris et sur la Côte d’Azur, les touristes russes devraient encore se raréfier en France",
+            "url": "https://www.bfmtv.com/economie/deja-deux-fois-moins-nombreux-qu-avant-le-covid-a-paris-et-sur-la-cote-d-azur-les-touristes-russes-devraient-encore-se-rarefier-en-france_AD-202612050320.html"
+          }
+        ],
+        "resume": "En réponse à la guerre en Ukraine, la France prévoit de réduire de moitié les visas touristiques délivrés aux ressortissants russes en 2026.",
+        "documente": true,
+        "importance": 6,
+        "fil_rouge": "ukraine-sanctions"
       }
     ],
     "finance": [
@@ -405,6 +495,21 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": null
+      },
+      {
+        "id": "035dc2b041ff",
+        "titre": "France 2050, réindustrialisation : quel combat pour l’emploi des jeunes ?",
+        "titre_fr": null,
+        "source": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/france-2050-reindustrialisation-quel-combat-pour-l-emploi-des-jeunes_8293205.html#xtor=RSS-3-%5Beconomie%5D",
+        "publie_le": "2026-12-05T15:44:57+01:00",
+        "categorie": "desequilibres",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Deux économistes débattent des défis liés à la réindustrialisation et à l'emploi des jeunes à l'horizon 2050.",
+        "documente": true,
+        "importance": 5,
+        "fil_rouge": "conjoncture-france"
       }
     ],
     "ue": [
@@ -505,6 +610,21 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": "intelligence-artificielle"
+      },
+      {
+        "id": "350c685463e2",
+        "titre": "«Le redémarrage, je n’y crois pas» : après un mois de fermeture, le BHV Marais rouvre ses portes mais reste désespérément vide",
+        "titre_fr": null,
+        "source": "Le Figaro",
+        "url": "https://www.lefigaro.fr/conso/le-redemarrage-je-n-y-crois-pas-apres-un-mois-de-fermeture-le-bhv-marais-rouvre-ses-portes-mais-reste-desesperement-vide-20261205",
+        "publie_le": "2026-12-05T17:35:26+01:00",
+        "categorie": "entreprises",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Le BHV Marais rouvre ses portes à Paris après un mois de fermeture, mais l'affluence des clients reste très faible.",
+        "documente": true,
+        "importance": 5,
+        "fil_rouge": "conjoncture-france"
       }
     ],
     "epargne": [
@@ -567,6 +687,21 @@
         "documente": false,
         "importance": 5,
         "fil_rouge": null
+      },
+      {
+        "id": "586a9b6c9de3",
+        "titre": "Salaire détourné par un faux RIB : l'employeur doit en principe payer deux fois",
+        "titre_fr": null,
+        "source": "Capital",
+        "url": "https://www.capital.fr/votre-carriere/salaire-detourne-par-un-faux-rib-l-employeur-doit-en-principe-payer-deux-fois-1532415",
+        "publie_le": "2026-12-05T16:00:00+01:00",
+        "categorie": "epargne",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Les fraudes aux faux RIB ont fortement augmenté en 2025 selon la Banque de France, l'employeur devant en principe payer une seconde fois le salarié.",
+        "documente": true,
+        "importance": 6,
+        "fil_rouge": null
       }
     ]
   },
@@ -594,6 +729,8 @@
     "01a64292d55c",
     "0280cbddbec9",
     "02c52e21b0c0",
+    "02f75d971681",
+    "035dc2b041ff",
     "056bd101c536",
     "0578c54a4b0f",
     "087712597284",
@@ -629,6 +766,7 @@
     "223865e5709b",
     "242404df02d7",
     "25e45f94c182",
+    "287740feb4a5",
     "288428f56b74",
     "29a9a87d0763",
     "2a1a13feafc3",
@@ -641,15 +779,22 @@
     "31a2fedc4dc9",
     "32831b949037",
     "33f94c6ec0ab",
+    "350c685463e2",
     "3571f87d636e",
+    "36f04fdc54c6",
     "388a6d5f1ecb",
+    "38f1b60720ea",
     "397154470490",
     "3af3f7182054",
+    "3b601ddccdf1",
+    "3c6516f8b380",
     "3c85b88b7542",
     "3e6b46a78629",
     "42e3a74397e2",
     "436042d15670",
+    "4445d0f2a0d7",
     "44991a1ee8b2",
+    "4531ccaf113d",
     "49598cebec50",
     "4a27a0e6e9c7",
     "4bd4c1211df9",
@@ -666,6 +811,7 @@
     "556ca98ef80d",
     "57bb9cf7fb57",
     "584243c04f81",
+    "586a9b6c9de3",
     "5cede48d5ee6",
     "5da6f647b769",
     "5e7fa6140ad7",
@@ -688,6 +834,7 @@
     "72ffba2e73d3",
     "742008787960",
     "7442b3124e9c",
+    "761daa6568ee",
     "7806dd45c9c2",
     "7877d9268df4",
     "788a6ec82394",
@@ -709,8 +856,10 @@
     "85a1ef01a835",
     "865d8115f5f2",
     "8893d392cfd0",
+    "88d60f50c6ac",
     "89157661d52a",
     "89eca3f115e8",
+    "8a42b046a7a1",
     "8a87b5f5ead8",
     "8a8c94ba4410",
     "8bf20f007ed3",
@@ -719,10 +868,12 @@
     "8ebb97959794",
     "91357d3317b1",
     "91c42c785c6a",
+    "9211e89f0486",
     "9258767a0126",
     "926aaa7c00be",
     "92fbde9aa216",
     "933e7e8668d8",
+    "93740a7a55f0",
     "94e2757faa73",
     "96661f1d8bd9",
     "9700c90f45a8",
@@ -732,12 +883,14 @@
     "9a69876f8986",
     "9a72d579673d",
     "9d8aced0bb0f",
+    "9ea47eed4915",
     "9eaa1d3e26ff",
     "a16b987c5996",
     "a348d9dac022",
     "a381486cb296",
     "a42733c0114d",
     "a49c98ff9295",
+    "a5c0b7f0e363",
     "a633b1db6134",
     "a657b928e386",
     "a7a6138474b1",
@@ -746,6 +899,7 @@
     "a8e27e2d4914",
     "a90d390f747b",
     "a9ce3d6e475f",
+    "aa9fbd599a6d",
     "ac22024b042a",
     "ad1c1e1c2f99",
     "ad2ad5bfe389",
@@ -755,6 +909,8 @@
     "af6b1c376093",
     "b1ba227f104c",
     "b43160d56f3a",
+    "b47c76f20c63",
+    "b4f93a61df3e",
     "b64d0a5cb311",
     "b6d5ed7d85b4",
     "b8802055b55d",
@@ -789,6 +945,7 @@
     "d934a99a055e",
     "d9f4a93dbd0a",
     "da1ed3ad0c1c",
+    "dacc023f259d",
     "dcff27a9d496",
     "dd341bf12161",
     "dd71eb9c630d",
@@ -797,6 +954,7 @@
     "dfc07545060c",
     "dfe69008c70f",
     "e12c27ff70c2",
+    "e247f2fa20f4",
     "e28044e714d7",
     "e28aa5f807ef",
     "e2ce4534ce81",
@@ -812,6 +970,7 @@
     "ebb615a73be3",
     "ec7624a9f82e",
     "ecb5383fcb6d",
+    "ee34b1c496ad",
     "f051dbabf387",
     "f0551e58dc8d",
     "f0ab6836670a",
