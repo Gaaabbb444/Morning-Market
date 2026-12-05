@@ -1,111 +1,123 @@
 {
   "version_schema": 1,
   "notions": {
-    "developpement-durable": [
+    "chaine-de-valeur-mondiale": [
       {
-        "date": "2026-12-04",
-        "id": "2447ba246151",
-        "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "taux-directeurs": [
-      {
-        "date": "2026-12-04",
-        "id": "8a8c94ba4410",
-        "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "650bce487d22",
-        "titre": "Une inflation qui grimpe à 3,8% et une croissance qui bondit à 4,3%: l'économie américaine tourne à plein régime et pourrait contraindre la Fed à relever encore ses taux",
+        "date": "2026-12-05",
+        "id": "ec7624a9f82e",
+        "titre": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-15",
-        "id": "759845822a92",
-        "titre": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
-        "source": "The Guardian",
+        "date": "2026-12-02",
+        "id": "7fd8cd07c24d",
+        "titre": "Les émissions importées, l'angle mort des politiques climatiques",
+        "source": "Alternatives Économiques",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-30",
-        "id": "7bd3c0d5e104",
-        "titre": "La BCE maintient son principal taux directeur inchangé, à 2,5%",
+        "date": "2026-12-02",
+        "id": "27fdf20dea63",
+        "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-01",
+        "id": "a18d9908fa42",
+        "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "bb3a036fea06",
+        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "e09dc443d765",
+        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "ef52bb66c60c",
+        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-09",
+        "id": "eb07f8a2974c",
+        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-01",
+        "id": "274d3e22af88",
+        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "independance-de-la-banque-centrale": [
+      {
+        "date": "2026-12-05",
+        "id": "b8802055b55d",
+        "titre": "Christine Lagarde à la tête du Forum de Davos : les coulisses d’une lutte d’influence pour un poste très convoité",
         "source": "Le Figaro",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-29",
-        "id": "8130eddc625c",
-        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "croissance-economique": [
-      {
-        "date": "2026-12-04",
-        "id": "7d2558e8332c",
-        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "d2440c21253d",
-        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "5e9b39d83381",
-        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
-        "source": "INSEE",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "0bc9ad3e079d",
-        "titre": "L’économie française en panne dans une Europe qui tient le choc",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "3b6b643ddb19",
-        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "date": "2026-11-26",
+        "id": "ea8619c5b980",
+        "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
         "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-15",
-        "id": "f9a756ec99e2",
-        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
+        "date": "2026-11-20",
+        "id": "d8feb2cc9d10",
+        "titre": "BCE : après Christine Lagarde, un probable trio pour affronter les tempêtes",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-10",
+        "id": "d1d0e7a0952b",
+        "titre": "Succession de Christine Lagarde à la tête de la BCE : Paris pourrait soutenir Pablo Hernandez de Cos face à Klaas Knot dans la course à la présidence",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-12",
-        "id": "6ba2e3320848",
-        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+        "date": "2026-11-09",
+        "id": "f34ac07902e7",
+        "titre": "BCE : qui sont les deux candidats en lice pour remplacer Christine Lagarde ?",
         "source": "La Tribune",
-        "contexte": "Concept du jour"
+        "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-19",
-        "id": "beb98fa83f9b",
-        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
-        "source": "La Tribune",
+        "date": "2026-10-30",
+        "id": "bcc18e705802",
+        "titre": "Christine Lagarde quittera la présidence de la Banque centrale européenne le 7 février 2027",
+        "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       }
     ],
     "politique-budgetaire": [
+      {
+        "date": "2026-12-05",
+        "id": "d222181959a9",
+        "titre": "Budget 2027 : le gouvernement n'exclut ni le 49.3, ni l'ordonnance budgétaire, mais s'inquiète fortement d'une loi spéciale",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-04",
         "id": "4e178f656d64",
@@ -265,6 +277,179 @@
         "id": "6825d2c17a9c",
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "risque-systemique": [
+      {
+        "date": "2026-12-05",
+        "id": "f682e4ec1f88",
+        "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "8b6c27fdadf7",
+        "titre": "Rachat de Commerzbank : « UniCredit est en passe de réussir son OPA à 45 milliards d’euros en Allemagne et de transformer l’Europe bancaire »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-06",
+        "id": "9506874a2445",
+        "titre": "Crise au Paraguay : démission du président, Santiago Peña, après le gel des avoirs de près de la moitié de la population dans la principale banque du pays",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "desintermediation": [
+      {
+        "date": "2026-12-05",
+        "id": "3c85b88b7542",
+        "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "5a18d0478587",
+        "titre": "Performance, capitalisation… Les chiffres vertigineux du conglomérat Berkshire Hathaway, véritable mine d’or de Warren Buffett",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "26d782674265",
+        "titre": "Les 6 000 salariés de l’enseigne à petits prix GiFi s’inquiètent pour leur sort",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "retraite-par-capitalisation": [
+      {
+        "date": "2026-12-05",
+        "id": "3c85b88b7542",
+        "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "edcb3aeaf575",
+        "titre": "Partir à 62 ans, ne pas cotiser davantage et économiser 140 milliards d’euros: comment Jordan Bardella compte-t-il financer ses promesses qui coûteraient près de 15 milliards d’euros de plus par an?",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-01",
+        "id": "29955208af0b",
+        "titre": "\"Ça a été une bombe pour moi, je me suis senti volé\": l'effondrement des fonds de pension après un pari financier raté inflige de lourdes pertes à des milliers de retraités chiliens qui pensaient avoir choisi le placement le moins risqué",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "developpement-durable": [
+      {
+        "date": "2026-12-04",
+        "id": "2447ba246151",
+        "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "taux-directeurs": [
+      {
+        "date": "2026-12-04",
+        "id": "8a8c94ba4410",
+        "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "650bce487d22",
+        "titre": "Une inflation qui grimpe à 3,8% et une croissance qui bondit à 4,3%: l'économie américaine tourne à plein régime et pourrait contraindre la Fed à relever encore ses taux",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "759845822a92",
+        "titre": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-30",
+        "id": "7bd3c0d5e104",
+        "titre": "La BCE maintient son principal taux directeur inchangé, à 2,5%",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "8130eddc625c",
+        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "croissance-economique": [
+      {
+        "date": "2026-12-04",
+        "id": "7d2558e8332c",
+        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "d2440c21253d",
+        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "5e9b39d83381",
+        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
+        "source": "INSEE",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "0bc9ad3e079d",
+        "titre": "L’économie française en panne dans une Europe qui tient le choc",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "3b6b643ddb19",
+        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "f9a756ec99e2",
+        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "6ba2e3320848",
+        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "beb98fa83f9b",
+        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -443,22 +628,6 @@
         "id": "7ad64ee54b92",
         "titre": "Amélie de Montchalin, première présidente de la Cour des comptes : « Nous menons la bataille de la vérité »",
         "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "desintermediation": [
-      {
-        "date": "2026-12-03",
-        "id": "5a18d0478587",
-        "titre": "Performance, capitalisation… Les chiffres vertigineux du conglomérat Berkshire Hathaway, véritable mine d’or de Warren Buffett",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "26d782674265",
-        "titre": "Les 6 000 salariés de l’enseigne à petits prix GiFi s’inquiètent pour leur sort",
-        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -661,64 +830,6 @@
         "id": "aefc29f5f987",
         "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
         "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "chaine-de-valeur-mondiale": [
-      {
-        "date": "2026-12-02",
-        "id": "7fd8cd07c24d",
-        "titre": "Les émissions importées, l'angle mort des politiques climatiques",
-        "source": "Alternatives Économiques",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-02",
-        "id": "27fdf20dea63",
-        "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-01",
-        "id": "a18d9908fa42",
-        "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-29",
-        "id": "bb3a036fea06",
-        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "e09dc443d765",
-        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "ef52bb66c60c",
-        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "eb07f8a2974c",
-        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "274d3e22af88",
-        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
-        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1120,43 +1231,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "independance-de-la-banque-centrale": [
-      {
-        "date": "2026-11-26",
-        "id": "ea8619c5b980",
-        "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "d8feb2cc9d10",
-        "titre": "BCE : après Christine Lagarde, un probable trio pour affronter les tempêtes",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-10",
-        "id": "d1d0e7a0952b",
-        "titre": "Succession de Christine Lagarde à la tête de la BCE : Paris pourrait soutenir Pablo Hernandez de Cos face à Klaas Knot dans la course à la présidence",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "f34ac07902e7",
-        "titre": "BCE : qui sont les deux candidats en lice pour remplacer Christine Lagarde ?",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-30",
-        "id": "bcc18e705802",
-        "titre": "Christine Lagarde quittera la présidence de la Banque centrale européenne le 7 février 2027",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "creation-monetaire": [
       {
         "date": "2026-11-26",
@@ -1491,22 +1565,6 @@
         "contexte": "Concept du jour"
       }
     ],
-    "risque-systemique": [
-      {
-        "date": "2026-11-17",
-        "id": "8b6c27fdadf7",
-        "titre": "Rachat de Commerzbank : « UniCredit est en passe de réussir son OPA à 45 milliards d’euros en Allemagne et de transformer l’Europe bancaire »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-06",
-        "id": "9506874a2445",
-        "titre": "Crise au Paraguay : démission du président, Santiago Peña, après le gel des avoirs de près de la moitié de la population dans la principale banque du pays",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "union-bancaire": [
       {
         "date": "2026-11-17",
@@ -1639,22 +1697,6 @@
         "id": "f20fe6245a2b",
         "titre": "1 400 milliards de dollars de valorisation : l'ambition folle d'Anthropic pour son entrée en Bourse",
         "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "retraite-par-capitalisation": [
-      {
-        "date": "2026-11-11",
-        "id": "edcb3aeaf575",
-        "titre": "Partir à 62 ans, ne pas cotiser davantage et économiser 140 milliards d’euros: comment Jordan Bardella compte-t-il financer ses promesses qui coûteraient près de 15 milliards d’euros de plus par an?",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "29955208af0b",
-        "titre": "\"Ça a été une bombe pour moi, je me suis senti volé\": l'effondrement des fonds de pension après un pari financier raté inflige de lourdes pertes à des milliers de retraités chiliens qui pensaient avoir choisi le placement le moins risqué",
-        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
     ],

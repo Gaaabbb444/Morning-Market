@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-04T18:08:16+01:00",
+  "mis_a_jour_le": "2026-12-05T14:14:59+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le Premier ministre Sébastien Lecornu multipliant les consultations avec le PS et le RN pour éviter une motion de censure. Le gouvernement évoque de nouvelles pistes d'économies, jugeant notamment indispensable une réforme de l'abattement fiscal de 10 % pour les retraités, tout en préparant un recours potentiel à l'article 49.3. Les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses et le risque de censure.",
-      "ou_en_est_on_maj_le": "2026-12-04",
+      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le gouvernement privilégiant le recours potentiel à l'article 49.3 de la Constitution pour éviter l'absence de budget tout en redoutant une telle situation. Parallèlement, l'exécutif envisage d'inscrire une « règle d'or » budgétaire pour encadrer les dépenses publiques, tandis que les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses.",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -971,6 +971,22 @@
               "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "Le gouvernement privilégie l'utilisation de l'article 49.3 pour le budget 2027 et redoute l'absence de texte, qualifiée de catastrophe.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : le gouvernement n'exclut ni le 49.3, ni l'ordonnance budgétaire, mais s'inquiète fortement d'une loi spéciale",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/2378064514105914/budget-2027-le-gouvernement-nexclut-ni-le-49-3-ni-lordonnance-budgetaire-mais-sinquiete-fortement-dune-loi-speciale"
+            },
+            {
+              "titre": "Règle d'or budgétaire : ce que le pacte européen impose déjà à la France (et ce que changerait la réforme)",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/economie-et-social/regle-d-or-budgetaire-ce-que-le-pacte-europeen-impose-deja-a-la-france-et-ce-que-changerait-la-reforme/"
+            }
+          ]
         }
       ]
     },
@@ -984,8 +1000,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "S&P a maintenu la note souveraine de la France à A+ tout en abaissant sa perspective de stable à négative, maintenant la pression sur les taux à long terme et la Bourse de Paris. Cette situation relance les débats sur la gestion des finances publiques, entre l'option d'un gel de la dette suggérée par Jean-Luc Mélenchon et l'hypothèse de son annulation défendue par certains économistes. La BCE écarte quant à elle un scénario à la grecque, alors que persistent les incertitudes politiques et économiques.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "null",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1391,6 +1407,22 @@
               "url": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/complement-d-enquete-dette-qui-a-coule-la-france_8280212.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "En Bourse, les banques françaises sont pénalisées par le risque France et affichent des performances inférieures à leurs concurrentes européennes.",
+          "liens": [
+            {
+              "titre": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/en-bourse-les-banques-francaises-sont-penalisees-par-le-risque-france-20261204"
+            },
+            {
+              "titre": "CAC 40, Airbus, Dassault Aviation, Bouygues, Vinci… les actions en Bourse au programme de Momentum",
+              "source": "Capital",
+              "url": "https://www.capital.fr/entreprises-marches/cac-40-airbus-dassault-aviation-bouygues-vinci-les-actions-en-bourse-au-programme-de-momentum-1532426"
+            }
+          ]
         }
       ]
     },
@@ -1404,8 +1436,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "La crise dans le détroit d'Ormuz franchit un nouveau palier : Téhéran ne s'en prend plus seulement aux navires marchands, mais vise directement l'infrastructure de remorquage essentielle au trafic maritime. Cette menace accrue sur la navigabilité fait peser un risque supplémentaire sur l'approvisionnement énergétique mondial. Sur le front des carburants en France, les prix à la pompe bénéficient encore des baisses récentes, mais l'incertitude géopolitique demeure très forte.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "La crise dans le détroit d'Ormuz persiste avec de nouvelles attaques de pétroliers au large des Émirats dans le golfe d'Oman, faisant peser un risque continu sur le transit et l'approvisionnement énergétique mondial. Sur le front des carburants en France, les prix à la pompe bénéficient encore des baisses récentes, mais l'incertitude géopolitique demeure très forte.",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1869,6 +1901,17 @@
               "url": "https://www.lopinion.fr/international/liran-sen-prend-desormais-a-la-flotte-de-remorqueurs-qui-permettent-de-maintenir-la-navigabilite-du-detroit-dormuz"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "Trois pétroliers ont été attaqués au large des Émirats dans le golfe d'Oman, maintenant les tensions sur le transit énergétique dans la zone.",
+          "liens": [
+            {
+              "titre": "Conflit au Moyen-Orient: trois pétroliers attaqués au large des Émirats",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/123572849186114/conflit-au-moyen-orient-trois-petroliers-attaques-au-large-des-emirats"
+            }
+          ]
         }
       ]
     },
@@ -2313,8 +2356,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les programmes économiques des candidats et les attentes du secteur privé se précisent autour de la compétitivité et des finances publiques. Devant les représentants de l'industrie, les prétendants à l'Élysée ont débattu de dérégulation et d'allègement de la fiscalité de production. Parallèlement, des organisations patronales comme CroissancePlus avancent des plans d'économies massives dans la dépense publique et de baisse d'impôts pour stimuler l'activité. Les questions de régulation de l'offre et du soutien à l'appareil productif demeurent ainsi au centre des débats de campagne.",
-      "ou_en_est_on_maj_le": "2026-12-04",
+      "ou_en_est_on": "null",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2755,6 +2798,32 @@
               "titre": "119 milliards d'économies, 100 000 fonctionnaires en moins par an : le programme libéral de CroissancePlus pour 2027",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/119-milliards-deconomies-100-000-fonctionnaires-en-moins-par-an-le-programme-liberal-de-croissanceplus-pour-2027"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "Les candidats à l'élection présidentielle ont débattu de leurs propositions sur l'intelligence artificielle lors d'un sommet dédié.",
+          "liens": [
+            {
+              "titre": "Intelligence artificielle : ce que les candidats à la présidentielle proposent",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/intelligence-artificielle-ce-que-les-candidats-a-la-presidentielle-proposent"
+            },
+            {
+              "titre": "Présidentielle 2027 : la discrète campagne des lobbys auprès des candidats",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-la-discrete-campagne-des-lobbys-aupres-des-candidats_8293157.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Le Financial Times en fait l'un de ses articles les plus lus, Bloomberg multiplie les sujets: comment \"l'effet Lisnard\" en France intrigue et fascine la presse étrangère et les marchés",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/le-financial-times-en-fait-l-un-de-ses-articles-les-plus-lus-bloomberg-multiplie-les-sujets-comment-l-effet-lisnard-en-france-intrigue-et-fascine-la-presse-etrangere-et-les-marches_AV-202612050067.html"
+            },
+            {
+              "titre": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431"
             }
           ]
         }
@@ -3234,8 +3303,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française témoigne de fragilités persistantes, l'OCDE ayant abaissé ses prévisions de croissance à 0,2 % pour 2026 et 0,5 % pour 2027. Parallèlement, la production de l'industrie manufacturière a connu un rebond de 2,2 % en octobre selon l'Insee, contrastant avec les difficultés persistantes dans le commerce de détail et les négociations salariales qui s'ouvrent sur une base modérée.",
-      "ou_en_est_on_maj_le": "2026-12-04",
+      "ou_en_est_on": "null",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4318,6 +4387,32 @@
               "url": "https://www.lopinion.fr/economie/croissance-chomage-dette-le-tableau-noir-de-leconomie-francaise-dresse-par-locde"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "Le groupe Lactalis annonce une revalorisation du prix d'achat du lait versé aux éleveurs français à partir de mars 2027 pour soutenir les exploitations face aux charges.",
+          "liens": [
+            {
+              "titre": "Les milliers de naufragés du dispositif de démission-reconversion",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-milliers-de-naufrages-du-dispositif-de-demission-reconversion_8293175.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Pourquoi la France est la lanterne rouge de l’Europe pour le taux de marge de ses entreprises ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/pourquoi-la-france-est-la-lanterne-rouge-de-l-europe-pour-le-taux-de-marge-de-ses-entreprises-20261204"
+            },
+            {
+              "titre": "« On ne voit pas la lumière au bout du tunnel » : face à l’instabilité, les dirigeants d’entreprises freinent leurs investissements",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/on-ne-voit-pas-la-lumiere-au-bout-du-tunnel-face-a-l-instabilite-les-dirigeants-d-entreprises-freinent-leurs-investissements-20261204"
+            },
+            {
+              "titre": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -4332,8 +4427,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "La question de la souveraineté technologique en Europe connaît une avancée majeure avec l'annonce par Emmanuel Macron d'une alliance de huit géants industriels européens pour coopérer dans l'intelligence artificielle. Ce partenariat vise à faire émerger des champions capables de rivaliser avec les États-Unis et à générer d'importants gains de PIB d'ici 2030-2035. Parallèlement, le gouvernement français a présenté sa stratégie électronique 2035 pour sécuriser les chaînes d'approvisionnement et intégrer l'IA dans l'industrie.",
-      "ou_en_est_on_maj_le": "2026-12-03",
+      "ou_en_est_on": "La question de l'intelligence artificielle combine essor des applications industrielles, partenariats stratégiques en Europe et interrogations financières. Tandis que des acteurs comme OpenAI cherchent à accroître leurs revenus face d'importantes pertes et que les marchés réagissent aux incertitudes technologiques, des avertissements sont émis sur les risques d'une surchauffe des investissements. Parallèlement, de nouveaux déploiements de maintenance critique et des recrutements massifs illustrent la forte dynamique du secteur.",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5269,6 +5364,37 @@
               "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/le-bitcoin-plonge-a-son-plus-bas-niveau-depuis-aout-2024-sur-fond-de-craintes-liees-a-des-attaques-informatiques-par-ia_8312949.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "L'économiste Patrick Artus met en garde contre le risque d'une double crise financière liée à l'emballement des investissements dans l'intelligence artificielle.",
+          "liens": [
+            {
+              "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html"
+            },
+            {
+              "titre": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/open-ai-va-bruler-45-milliards-de-dollars-de-tresorerie-en-2026-depasse-par-anthropic-le-createur-de-chat-gpt-presse-ses-salaries-de-faire-grossir-les-revenus_AD-202612050218.html"
+            },
+            {
+              "titre": "Images intimes truquées par l’IA : ce que change la nouvelle interdiction européenne",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/societe/images-intimes-truquees-par-l-ia-ce-que-change-la-nouvelle-interdiction-europeenne/"
+            },
+            {
+              "titre": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titre": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ]
     },
@@ -5282,8 +5408,8 @@
         "desequilibres",
         "epargne"
       ],
-      "ou_en_est_on": "Le débat sur le système de retraites oppose différentes visions, de la proposition du Rassemblement national de fixer l'âge de départ entre 60 et 62 ans aux arguments sur les gains de productivité ou sur la comparaison des âges de départ avec les voisins européens selon l'OCDE. Les syndicats expriment des réserves face aux projets présentés, tandis que le Parlement examine parallèlement les conditions de cumul emploi-retraite et les paramètres financiers du budget de la Sécurité sociale.",
-      "ou_en_est_on_maj_le": "2026-11-17",
+      "ou_en_est_on": "null",
+      "ou_en_est_on_maj_le": "2026-12-05",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5423,6 +5549,17 @@
               "titre": "Couper dans les retraites, l’éternelle potion du camp libéral pour alléger la dette",
               "source": "Alternatives Économiques",
               "url": "https://www.alternatives-economiques.fr/couper-dans-les-retraites-l-eternelle-potion-du-camp-liberal-pour-alleger-la-dette_02-12-2026"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "resume": "En Allemagne, le gouvernement de Friedrich Merz soutient l'instauration de dispositifs de capitalisation pour faire face au vieillissement de la population.",
+          "liens": [
+            {
+              "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/international/les-enfants-allemands-vont-recevoir-10-euros-par-mois-et-les-adultes-vont-placer-une-partie-de-leur-salaire-sur-les-marches-le-pays-opte-pour-la-capitalisation-pour-sauver-son-systeme-de-retraites_AN-202612050180.html"
             }
           ]
         }

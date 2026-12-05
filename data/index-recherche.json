@@ -1,7 +1,268 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-04T18:07:57+01:00",
+  "mis_a_jour_le": "2026-12-05T14:12:45+01:00",
   "entrees": [
+    {
+      "d": "2026-12-05",
+      "i": "ec7624a9f82e",
+      "t": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
+      "r": "Le géant taïwanais des semi-conducteurs TSMC a annoncé un investissement supplémentaire de 100 milliards de dollars pour son campus en Arizona, portant son investissement total à 265 milliards de dollars.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "b8802055b55d",
+      "t": "Christine Lagarde à la tête du Forum de Davos : les coulisses d’une lutte d’influence pour un poste très convoité",
+      "r": "Christine Lagarde a été élue à l'unanimité par le conseil d'administration pour diriger le Forum économique mondial de Davos, et quittera la présidence de la Banque centrale européenne le 7 février 2027.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "d222181959a9",
+      "t": "Budget 2027 : le gouvernement n'exclut ni le 49.3, ni l'ordonnance budgétaire, mais s'inquiète fortement d'une loi spéciale",
+      "r": "L'exécutif se prépare à plusieurs scénarios pour le budget 2027, en privilégiant l'article 49.3 tout en qualifiant l'absence de budget de « catastrophe ».",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "f682e4ec1f88",
+      "t": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+      "r": "L'économiste Patrick Artus met en garde contre une double crise financière menaçant les pays de l'OCDE, nourrie par l'emballement des investissements dans l'intelligence artificielle et la situation des dettes publiques.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "3c85b88b7542",
+      "t": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
+      "r": "Le gouvernement allemand de Friedrich Merz introduit des dispositifs de capitalisation dans le cadre de sa réforme des retraites pour faire face au vieillissement de la population.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "72ffba2e73d3",
+      "t": "Intelligence artificielle : ce que les candidats à la présidentielle proposent",
+      "r": "Plusieurs personnalités politiques se sont confrontées lors d'un sommet sur l'intelligence artificielle pour débattre de leurs propositions sur cette technologie.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "9eaa1d3e26ff",
+      "t": "Présidentielle 2027 : la discrète campagne des lobbys auprès des candidats",
+      "r": "Les organisations professionnelles et les grandes entreprises multiplient les actions de lobbying auprès des candidats en vue de la présidentielle de 2027.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "397154470490",
+      "t": "Réforme des contrats solaires : EDF, TotalEnergies et le Medef demandent à Emmanuel Macron de faire plier Matignon",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "7c10a721235e",
+      "t": "Un ouvrier non qualifié peut gagner 100.000 dollars par an: aux États-Unis, ce job méconnu mais prisé par les géants de l'IA ne nécessite que deux jours de formation",
+      "r": "L'industrie de l'intelligence artificielle propose des salaires élevés à des ouvriers non qualifiés après une formation accélérée pour soutenir ses investissements.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "e28044e714d7",
+      "t": "Conflit au Moyen-Orient: trois pétroliers attaqués au large des Émirats",
+      "r": "Trois pétroliers ont été attaqués au large des Émirats dans le golfe d'Oman, maintenant les tensions sur le transit énergétique.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "556ca98ef80d",
+      "t": "Les Etats-Unis s’apprêtent à interdire les voitures chinoises sur leur territoire jusqu’en 2042",
+      "r": "Les États-Unis s'apprêtent à interdire l'importation, la fabrication et la vente de véhicules chinois sur leur territoire.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "8893d392cfd0",
+      "t": "En Bourse, les banques françaises sont pénalisées par le « risque France »",
+      "r": "Les banques françaises sont pénalisées en Bourse par le risque France et font moins bien que leurs concurrentes européennes.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "dfe69008c70f",
+      "t": "Chute des actions de Nvidia et repli des marchés américains en raison de craintes persistantes sur l'IA",
+      "r": "Plusieurs problèmes dans le secteur technologique et de l'intelligence artificielle ont pesé sur les investisseurs, entraînant la baisse des valeurs et des marchés américains.",
+      "c": "finance",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "32831b949037",
+      "t": "Cryptomonnaies : en forte baisse, le bitcoin repasse sous les 50.000 dollars pour la première fois depuis 2024",
+      "r": "Le bitcoin enregistre une forte baisse et repasse sous les 50 000 dollars, atteignant son plus bas niveau depuis août 2024.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "80b5a7de5b8d",
+      "t": "«J’ai tout vendu» : les progrès de l’IA et les craintes sur la sécurité sèment la panique chez les détenteurs de cryptos",
+      "r": "Les progrès de l'intelligence artificielle et la demande de modernisation des chiffrements sèment la panique chez les investisseurs en cryptomonnaies.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "f051dbabf387",
+      "t": "Les milliers de naufragés du dispositif de démission-reconversion",
+      "r": "Des milliers de salariés se retrouvent piégés et dans l'impossibilité de toucher une allocation-chômage après avoir utilisé le dispositif de démission-reconversion.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "e28aa5f807ef",
+      "t": "Règle d'or budgétaire : ce que le pacte européen impose déjà à la France (et ce que changerait la réforme)",
+      "r": "Le président français envisage d'inscrire une règle d'or budgétaire dans la Constitution, encadrant ainsi les dépenses publiques.",
+      "c": "desequilibres",
+      "s": "Toute l'Europe",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "6a5b6cb2282f",
+      "t": "Le Financial Times en fait l'un de ses articles les plus lus, Bloomberg multiplie les sujets: comment \"l'effet Lisnard\" en France intrigue et fascine la presse étrangère et les marchés",
+      "r": "La presse internationale et les marchés s'intéressent à la percée dans les sondages du candidat David Lisnard et à son programme libéral.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "8a87b5f5ead8",
+      "t": "Mettre à bas le « clientélisme » français et augmenter les salaires de 10 % : le big bang de l’économiste David Spector dans « Le Choc libéral-égalitaire »",
+      "r": "Dans son essai, l'économiste David Spector propose un plan pour simplifier le cadre administratif, redistribuer les richesses et taxer le sol pour financer l'État.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "9d8aced0bb0f",
+      "t": "Images intimes truquées par l’IA : ce que change la nouvelle interdiction européenne",
+      "r": "Une nouvelle interdiction européenne cible les applications de \"nudification\" et les deepfakes intimes générés par intelligence artificielle.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "c38c5cc1a08d",
+      "t": "« Il faudrait réhabiliter un demi-millier d'infrastructures clés à travers l'Union européenne »",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "dd71eb9c630d",
+      "t": "Pourquoi la France est la lanterne rouge de l’Europe pour le taux de marge de ses entreprises ?",
+      "r": "Les entreprises françaises affichent un taux de marge de 32,2 %, le plus faible des vingt-sept pays de l'Union européenne.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "c59cab37b354",
+      "t": "« On ne voit pas la lumière au bout du tunnel » : face à l’instabilité, les dirigeants d’entreprises freinent leurs investissements",
+      "r": "Face à l'instabilité, les dirigeants d'entreprises freinent leurs investissements, en particulier dans les PME qui envisagent de reporter ou d'annuler leurs projets.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "d819d9801e34",
+      "t": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+      "r": "Le groupe Nvidia reconnaît des faiblesses dans ses contrôles internes alors que son dirigeant doit être auditionné par des parlementaires américains.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "dfac6300c7ec",
+      "t": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus",
+      "r": "Avant sa possible introduction en Bourse, OpenAI incite ses salariés à augmenter les revenus pour faire face à d'importantes pertes financières.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "d8a82192bacb",
+      "t": "Assurance vie : le Sénat va-t-il raboter l’héritage des enfants ? La chronique de Jean-Jacques Manceau",
+      "r": "Le Sénat envisage de raboter l'abattement sur la transmission concernant l'assurance vie.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-05",
+      "i": "8379a67d7a64",
+      "t": "Acheter ou louer : combien d'années pour rentabiliser un achat immobilier dans 32 villes",
+      "r": "Il faut désormais compter plus de 14 ans en moyenne pour rentabiliser l'achat d'une résidence principale par rapport à la location, selon l'étude de Meilleurtaux.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "5019bf16e2de",
+      "t": "Livret A, LEP, PEL... Vers une hausse des taux de l'épargne réglementée en 2027",
+      "r": "Le taux du Livret A devrait augmenter au 1er février pour s'adapter au rebond de l'inflation, malgré une baisse de la collecte.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-05",
+      "i": "60d4bcb106a4",
+      "t": "Ce que votre banquier ne vous dit pas sur les fonds d'investissement",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
     {
       "d": "2026-12-04",
       "i": "2447ba246151",
