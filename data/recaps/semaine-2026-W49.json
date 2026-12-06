@@ -1,0 +1,90 @@
+{
+  "version_schema": 1,
+  "type": "semaine",
+  "periode": "2026-W49",
+  "libelle": "Semaine du 30 novembre au 6 décembre 2026",
+  "du": "2026-11-30",
+  "au": "2026-12-06",
+  "genere_le": "2026-12-06T14:19:36+01:00",
+  "accroche": "Déficit budget 2027, 49.3, hausse du SMIC, nouveaux réacteurs nucléaires, investissement TSMC",
+  "synthese": "La semaine a été dominée par le débat budgétaire autour du budget 2027, avec le Sénat qui a validé la partie recettes et le gouvernement qui prépare le recours au 49.3. Le déficit prévu de 4,8 % hors défense alimente les tensions entre le pouvoir exécutif et l’opposition. Sur le plan social, le SMIC augmente de 1,6 %, reflétant les pressions salariales en France. Le secteur énergétique voit l’annonce de huit réacteurs EPR2 supplémentaires, renforçant la stratégie de souveraineté énergétique. Enfin, l’investissement de TSMC aux États‑Unis souligne l’intensification de la rivalité technologique entre les États‑Unis et la Chine, avec des implications pour l’industrie européenne.",
+  "faits_marquants": [
+    {
+      "date": "2026-11-30",
+      "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+      "categorie": "desequilibres",
+      "fil_rouge": "presidentielle-2027",
+      "article_id": "af7207861f0c",
+      "a_retenir": "Le ministère du Travail estime un déficit de 18,5 milliards d’euros net en 2032 si la réforme des retraites du RN était appliquée, illustrant l’impact fiscal des propositions électorales."
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+      "titre_fr": null,
+      "source": "Capital",
+      "url": "https://www.capital.fr/economie-politique/budget-2027-sebastien-lecornu-evoquera-le-493-mercredi-en-conseil-des-ministres-1532314",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "2c1e25d45df0",
+      "a_retenir": "Le gouvernement envisage le 49.3 pour faire adopter le budget 2027, montrant le recours aux procédures d’urgence en cas de blocage parlementaire."
+    },
+    {
+      "date": "2026-12-01",
+      "titre": "Hausse du Smic : que font nos voisins européens en matière de salaire minimum ?",
+      "titre_fr": null,
+      "source": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/hausse-du-smic-que-font-nos-voisins-europeens-en-matiere-de-salaire-minimum_8310108.html#xtor=RSS-3-%5Beconomie%5D",
+      "categorie": "desequilibres",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "680d5cac5455",
+      "a_retenir": "Le SMIC augmente de 1,6 % à 1 501,94 €, illustrant la dynamique salariale et son poids sur le coût du travail."
+    },
+    {
+      "date": "2026-12-03",
+      "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
+      "titre_fr": null,
+      "source": "Capital",
+      "url": "https://www.capital.fr/economie-politique/nucleaire-emmanuel-macron-va-annoncer-huit-nouveaux-reacteurs-epr-ce-que-l-on-sait-1532328",
+      "categorie": "croissance",
+      "fil_rouge": null,
+      "article_id": "2dbdf75743ee",
+      "a_retenir": "Le président annonce huit nouveaux réacteurs nucléaires EPR2, renforçant la politique énergétique et les investissements d’infrastructure."
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/international/le-plus-important-investissement-industriel-de-l-histoire-americaine-tsmc-annonce-100-milliards-de-dollars-d-investissements-supplementaires-dans-un-immense-campus-de-800-hectares_AV-202612050216.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "ec7624a9f82e",
+      "a_retenir": "TSMC investit 100 milliards de dollars supplémentaires en Arizona, soulignant la compétition technologique et les enjeux de souveraineté industrielle."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le budget 2027 reste central, avec le Sénat qui adopte la partie recettes et le gouvernement qui prépare le 49.3 pour le faire passer."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "Le taux d’emprunt français à dix ans baisse à 4,59 %, indiquant une amélioration de la confiance des marchés."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "Des études montrent que presque tous les Français seront concernés par le chômage, et l’OCDE dresse un tableau noir de la croissance et de la dette."
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "Une alliance de huit géants industriels européens est annoncée pour développer l’IA, avec un potentiel de 150 milliards d’euros de PIB annuel d’ici 2030‑2035."
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "Le ministère du Travail critique la réforme des retraites du RN, fournissant des chiffres et scénarios dans le cadre de la campagne présidentielle."
+    }
+  ]
+}

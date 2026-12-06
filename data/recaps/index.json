@@ -2,6 +2,14 @@
   "version_schema": 1,
   "recaps": [
     {
+      "fichier": "recaps/semaine-2026-W49.json",
+      "type": "semaine",
+      "periode": "2026-W49",
+      "libelle": "Semaine du 30 novembre au 6 décembre 2026",
+      "du": "2026-11-30",
+      "au": "2026-12-06"
+    },
+    {
       "fichier": "recaps/mois-2026-11.json",
       "type": "mois",
       "periode": "2026-11",

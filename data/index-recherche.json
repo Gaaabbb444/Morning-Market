@@ -1,7 +1,277 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-05T18:16:52+01:00",
+  "mis_a_jour_le": "2026-12-06T14:15:12+01:00",
   "entrees": [
+    {
+      "d": "2026-12-06",
+      "i": "f4f2193b8352",
+      "t": "Budget : pour Sébastien Lecornu, l'heure des choix fatidiques",
+      "r": "Le Premier ministre Sébastien Lecornu prépare l'utilisation potentielle du 49.3 pour faire adopter les textes budgétaires de l'État, tandis que le Rassemblement national pose ses conditions sur une éventuelle motion de censure.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "852e30a83b9d",
+      "t": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+      "r": "Mercedes-Benz et les syndicats ont conclu un accord prévoyant 2,5 heures de travail hebdomadaires supplémentaires sans rémunération additionnelle afin de garantir l'absence de fermetures d'usines en Allemagne.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "b5e6bc483a41",
+      "t": "Ce n'était pas arrivé depuis 1929: les travailleurs américains captent désormais moins de la moitié de la richesse produite aux États-Unis",
+      "r": "Selon des chiffres relayés par le Wall Street Journal, les salariés américains captent désormais 49,6 % de la richesse produite aux États-Unis, une baisse expliquée notamment par les progrès technologiques et les gains de productivité.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "063ca325b94b",
+      "t": "\"Ils n'auront plus aucun revenu pétrolier fin décembre\": comme Donald Trump, le patron de la CIA parie sur l'asphyxie économique de l'Iran",
+      "r": "Les États-Unis misent sur un blocus total des revenus pétroliers iraniens d'ici fin décembre pour asphyxier l'économie du pays, marquée par une forte inflation et une chute de sa monnaie.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "6bbf4313097e",
+      "t": "Bourse : Wall Street élargit ses horaires pour proposer des négociations presque 24h sur 24",
+      "r": "La Bourse de New York étend ses horaires pour permettre des négociations presque 24 heures sur 24 afin de capter l'intérêt des investisseurs asiatiques.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "816a20d7a810",
+      "t": "Le secrétaire aux Entreprises met en garde contre des lois ralentissant le développement de l'IA",
+      "r": "Jonathan Reynolds estime que bloquer les progrès dans le secteur de l'intelligence artificielle priverait le Royaume-Uni d'accès aux nouveaux modèles.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "9873643da804",
+      "t": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+      "r": "Le marché de l'emploi lié à la responsabilité sociétale des entreprises se retourne, fragilisé par un regain de discours climatosceptiques.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "015b76a64ee3",
+      "t": "Maintenir l'IA sous contrôle humain ou risquer l'extinction, prévient un investisseur d'Anthropic",
+      "r": "Selon un investisseur d'Anthropic, l'absence de régulation gouvernementale de l'intelligence artificielle pourrait mener à l'extinction de l'humanité.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "9daa205d1e94",
+      "t": "Affouage : dans ces communes, les habitants achètent du bois jusqu'à deux fois moins cher en forêt",
+      "r": "La pratique de l'affouage permet à des habitants d'acheter du bois de chauffage directement en forêt à des tarifs très inférieurs à ceux du marché.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "f8212eee0be1",
+      "t": "« Nous ne sommes pas des invités en Europe » : trente-cinq ans après, un nouveau bras de fer entre Bruxelles et le Japon sur les importations de voitures nippones",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "33187287746e",
+      "t": "« Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt",
+      "r": "Face à l'inflation et aux tensions énergétiques, la Réserve fédérale américaine est appelée à relever ses taux d'intérêt entre 4 % et 4,25 %.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "49861c27e388",
+      "t": "Euro numérique : comment la France cherche à sauver le soldat CB",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "ca6908cbff2b",
+      "t": "Témoignage : les AG délirantes de Warren Buffett",
+      "r": "Un conseiller en gestion de patrimoine partage son expérience des assemblées générales de Berkshire Hathaway après la mort de Warren Buffett.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "56a4a62ebf54",
+      "t": "Euro numérique : l'épineuse question de la mutualisation des coûts d'investissement",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "a164f4530abc",
+      "t": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
+      "r": "Selon l'économiste Mariana Mazzucato, la fiscalité sur les milliardaires ne suffit pas à corriger les inégalités et nécessite une politique de pré-distribution des richesses.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "788f53b291e9",
+      "t": "Slovénie : référendum décisif sur une réforme controversée de la protection sociale",
+      "r": "Les électeurs slovènes votent lors d'un référendum sur une loi prévoyant notamment des allégements fiscaux pour les hauts revenus, défendue pour la compétitivité.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "31d40b6967d7",
+      "t": "Sébastien Chenu : « Nous ne voterons pas ce budget, mais selon ce que le gouvernement y insérera, nous prendrons nos responsabilités pour la censure »",
+      "r": "Le Rassemblement national expose ses conditions et sa position concernant le projet de budget 2027 et une éventuelle motion de censure.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "e1e29491c8cc",
+      "t": "Désindexation des pensions ou suppression de l'abattement? Voici les efforts auxquels doivent s'attendre les retraités en cas de recours du gouvernement au 49-3 ou aux ordonnances pour le budget",
+      "r": "En cas de recours au 49-3 ou aux ordonnances pour le budget, les efforts demandés aux retraités pourraient varier selon les scénarios.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "5be928994b14",
+      "t": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+      "r": "L'économiste Michaël Lainé estime dans une tribune que l'architecture monétaire de la zone euro asphyxie les finances publiques et nuit à la compétitivité.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "fed70de6014c",
+      "t": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+      "r": "L'économiste Jean-Paul Pollin plaide pour le développement de fonds d'investissement communs et la création d'une union des marchés de capitaux pour corriger les failles de la zone euro.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "d47d890f8086",
+      "t": "Drones, sabotages, cyberattaques... L'Estonie en première ligne face aux Russes",
+      "r": "Face aux tensions avec la Russie, l'Estonie a fermé sa frontière et reçu le soutien de la France, qui a annoncé de nouvelles sanctions.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "fcabe6ab8409",
+      "t": "\"Daphné\" : quels projets finance ce dispositif européen ?",
+      "r": "L'Union européenne a prévu une enveloppe de 208 millions d'euros entre 2021 et 2027 pour le volet « Daphné » destiné à lutter contre les violences.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "cd750856da0d",
+      "t": "«Je n’ai pas dormi pendant 48 heures» : immersion dans le cauchemar des petites entreprises victimes de cyberattaques",
+      "r": "Une étude de l'Ifop indique que 11% des PME ont été victimes d'une cyberattaque, pesant lourdement sur ces structures.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "8323ebb25c1a",
+      "t": "L'audition de Jensen Huang au Sénat n'est peut-être qu'un aperçu de ce qui attend la tech",
+      "r": "Alors que les républicains ont bénéficié du soutien de la Big Tech, le contrôle à venir du Congrès par les démocrates pousse les dirigeants à repenser leur stratégie.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "1db84de64ed3",
+      "t": "En Angleterre, la crise financière de l'enseignement supérieur",
+      "r": "Les établissements d'enseignement supérieur en Angleterre font face à une baisse globale de leurs revenus s'élevant à 1,4 milliard de livres.",
+      "c": "entreprises",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "967d7deb774e",
+      "t": "Les ventes de smartphones et de PC prévues au plus bas depuis 15 et 20 ans en 2027",
+      "r": "Les ventes mondiales de smartphones et d'ordinateurs personnels devraient atteindre d'ici 2027 leurs plus bas niveaux depuis respectivement 15 et 20 ans.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "8f6902656b5f",
+      "t": "« La retraite par répartition ne sera bientôt plus suffisante » : comment le PER obligatoire peut venir compléter un système jugé à bout de souffle",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "13fd5b4dc47c",
+      "t": "« Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "ccdea65ae4f7",
+      "t": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
+      "r": "Les héritiers disposent d'un délai de six mois après un décès pour déclarer la succession et régler les droits auprès d'un notaire.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "5c79ce09e0b1",
+      "t": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+      "r": "Les offres de gestion déléguée en assurance-vie se multiplient, mais leur pertinence réelle pour les épargnants reste variable.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2026-12-05",
       "i": "ec7624a9f82e",

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-05T18:17:54+01:00",
+  "mis_a_jour_le": "2026-12-06T14:19:23+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de loi de finances pour 2027 persiste, le gouvernement privilégiant le recours potentiel à l'article 49.3 de la Constitution pour éviter l'absence de budget tout en redoutant une telle situation. Parallèlement, l'exécutif envisage d'inscrire une « règle d'or » budgétaire pour encadrer les dépenses publiques, tandis que les discussions se poursuivent dans un climat de forte tension sur la maîtrise des dépenses.",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "L'impasse politique autour du projet de budget persiste, le gouvernement envisageant un recours répété à l'article 49.3 de la Constitution pour faire adopter les textes budgétaires et de Sécurité sociale. Face à cette stratégie, l'opposition, notamment le Rassemblement national, pose ses conditions et brandit la menace d'une motion de censure. Parallèlement, le débat se focalise sur la nature des efforts qui pourraient être demandés, notamment aux retraités à travers une éventuelle désindexation des pensions ou la suppression de l'abattement fiscal.",
+      "ou_en_est_on_maj_le": "2026-12-06",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -985,6 +985,27 @@
               "titre": "Règle d'or budgétaire : ce que le pacte européen impose déjà à la France (et ce que changerait la réforme)",
               "source": "Toute l'Europe",
               "url": "https://www.touteleurope.eu/economie-et-social/regle-d-or-budgetaire-ce-que-le-pacte-europeen-impose-deja-a-la-france-et-ce-que-changerait-la-reforme/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "resume": "Le Premier ministre prépare l'adoption des textes budgétaires et envisage l'utilisation de l'article 49.3, tandis que le Rassemblement national pose ses conditions et évoque une possible motion de censure.",
+          "liens": [
+            {
+              "titre": "Budget : pour Sébastien Lecornu, l'heure des choix fatidiques",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/budget-pour-sebastien-lecornu-lheure-des-choix-fatidiques"
+            },
+            {
+              "titre": "Sébastien Chenu : « Nous ne voterons pas ce budget, mais selon ce que le gouvernement y insérera, nous prendrons nos responsabilités pour la censure »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3328831160454314/sebastien-chenu-nous-ne-voterons-pas-ce-budget-mais-selon-ce-que-le-gouvernement-y-inserera-nous-prendrons-nos-responsabilites-pour-la-censure"
+            },
+            {
+              "titre": "Désindexation des pensions ou suppression de l'abattement? Voici les efforts auxquels doivent s'attendre les retraités en cas de recours du gouvernement au 49-3 ou aux ordonnances pour le budget",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html"
             }
           ]
         }
