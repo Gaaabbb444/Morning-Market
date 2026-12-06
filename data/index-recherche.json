@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-06T14:15:12+01:00",
+  "mis_a_jour_le": "2026-12-06T18:14:10+01:00",
   "entrees": [
     {
       "d": "2026-12-06",
@@ -85,12 +85,48 @@
     },
     {
       "d": "2026-12-06",
+      "i": "d0e8d77e6518",
+      "t": "La cryptographie sur un fil : est-elle menacée par l'IA ?",
+      "r": "L'intelligence artificielle fait naître des inquiétudes quant à sa capacité potentielle à menacer la sécurité des échanges et de la cryptographie sur Internet.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-06",
       "i": "f8212eee0be1",
       "t": "« Nous ne sommes pas des invités en Europe » : trente-cinq ans après, un nouveau bras de fer entre Bruxelles et le Japon sur les importations de voitures nippones",
       "r": "",
       "c": "mondialisation",
       "s": "Les Echos",
       "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-06",
+      "i": "f7cd392a6167",
+      "t": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
+      "r": "La rivalité technologique et l'espionnage s'accentuent entre les États-Unis et la Chine, sur fond d'enjeux autour de l'intelligence artificielle.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "3f6caa3206d5",
+      "t": "Plan anti-dumping de l'Europe : défendre c'est bien, attaquer c'est mieux",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "b408dbdd3b18",
+      "t": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
+      "r": "Un nouvel accord sanitaire conclu entre Londres et Bruxelles supprime les obstacles douaniers liés au Brexit, bénéficiant au marché du foie gras.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
     },
     {
       "d": "2026-12-06",
@@ -166,6 +202,15 @@
     },
     {
       "d": "2026-12-06",
+      "i": "0809d9e90835",
+      "t": "La Roumanie va demander l'aide de la Grèce pour ses finances publiques: avec son déficit proche des 8%, le pire élève de l'UE veut s'inspirer du spectaculaire redressement grec",
+      "r": "Face à un déficit public proche de 8% du PIB, la Roumanie s'apprête à signer un accord avec la Grèce pour s'inspirer de son redressement budgétaire.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
       "i": "5be928994b14",
       "t": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
       "r": "L'économiste Michaël Lainé estime dans une tribune que l'architecture monétaire de la zone euro asphyxie les finances publiques et nuit à la compétitivité.",
@@ -202,6 +247,15 @@
     },
     {
       "d": "2026-12-06",
+      "i": "b2141c8b29b2",
+      "t": "OPINION. « L’Europe ne peut pas financer son avenir avec les moyens du passé », par Sandro Gozi, député européen Renew Europe",
+      "r": "Sandro Gozi plaide pour un budget européen ambitieux et des réformes afin de renforcer la cohésion de l'UE face aux propositions de réduction de la contribution française.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-06",
       "i": "cd750856da0d",
       "t": "«Je n’ai pas dormi pendant 48 heures» : immersion dans le cauchemar des petites entreprises victimes de cyberattaques",
       "r": "Une étude de l'Ifop indique que 11% des PME ont été victimes d'une cyberattaque, pesant lourdement sur ces structures.",
@@ -234,6 +288,15 @@
       "r": "Les ventes mondiales de smartphones et d'ordinateurs personnels devraient atteindre d'ici 2027 leurs plus bas niveaux depuis respectivement 15 et 20 ans.",
       "c": "entreprises",
       "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-06",
+      "i": "e8d2775ab19c",
+      "t": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+      "r": "La justice renvoie le groupe Bolloré devant le tribunal pour des soupçons de corruption d'agent public étranger au Togo et en Guinée.",
+      "c": "entreprises",
+      "s": "Le Monde",
       "f": null
     },
     {
