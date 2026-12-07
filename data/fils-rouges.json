@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-06T18:15:30+01:00",
+  "mis_a_jour_le": "2026-12-07T16:03:55+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de budget persiste, le gouvernement envisageant un recours répété à l'article 49.3 de la Constitution pour faire adopter les textes budgétaires et de Sécurité sociale. Face à cette stratégie, l'opposition, notamment le Rassemblement national, pose ses conditions et brandit la menace d'une motion de censure. Parallèlement, le débat se focalise sur la nature des efforts qui pourraient être demandés, notamment aux retraités à travers une éventuelle désindexation des pensions ou la suppression de l'abattement fiscal.",
-      "ou_en_est_on_maj_le": "2026-12-06",
+      "ou_en_est_on": "L'impasse politique autour du projet de budget persiste, le gouvernement envisageant un recours répété à l'article 49.3 de la Constitution. Pour tenter de convaincre le Parti socialiste de ne pas censurer le texte, Matignon a évoqué une hausse du point d'indice des fonctionnaires. Parallèlement, les tensions persistent au Parlement, le Sénat s'opposant frontalement à la volonté du gouvernement de résilier de manière anticipée d'anciens contrats d'achat d'électricité photovoltaïque.",
+      "ou_en_est_on_maj_le": "2026-12-07",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1008,6 +1008,27 @@
               "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "resume": "Le gouvernement envisage une hausse du point d'indice des fonctionnaires pour amadouer le PS, tandis que le Sénat s'oppose à la résiliation anticipée de contrats solaires et que le 49.3 est pressenti.",
+          "liens": [
+            {
+              "titre": "Le salaire de base des fonctionnaires est gelé depuis 3 ans: le gouvernement a évoqué l'idée d'une légère hausse du point d'indice, une main tendue vers le PS",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/le-salaire-de-base-des-fonctionnaires-est-gele-depuis-3-ans-le-gouvernement-a-evoque-l-idee-d-une-legere-hausse-du-point-d-indice-une-main-tendue-vers-le-ps_AV-202612070387.html"
+            },
+            {
+              "titre": "Retraités, lycéens, agriculteurs... Quelles sont les grandes pistes du compromis budgétaire ?",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/finances-publiques/2308283272475814/retraites-lyceens-agriculteurs-quelles-sont-les-grandes-pistes-du-compromis-budgetaire"
+            },
+            {
+              "titre": "Le Sénat s'y oppose frontalement: le gouvernement veut résilier les anciens contrats solaires qui obligent l'État à acheter l'électricité jusqu'à 15 fois plus cher qu'aujourd'hui",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/energie/le-senat-s-y-oppose-frontalement-le-gouvernement-veut-resilier-les-anciens-contrats-solaires-qui-obligent-l-etat-a-acheter-l-electricite-jusqu-a-15-fois-plus-cher-qu-aujourd-hui_AD-202612070366.html"
+            }
+          ]
         }
       ]
     },
@@ -1021,8 +1042,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "null",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "Face aux inquiétudes de ses partenaires européens concernant la crédibilité des comptes publics, le gouverneur de la Banque de France s'est efforcé de rassurer en affirmant que le pays ne traverse pas de crise financière, tout en plaidant pour l'adoption rapide d'un budget réduisant le déficit.",
+      "ou_en_est_on_maj_le": "2026-12-07",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1442,6 +1463,17 @@
               "titre": "CAC 40, Airbus, Dassault Aviation, Bouygues, Vinci… les actions en Bourse au programme de Momentum",
               "source": "Capital",
               "url": "https://www.capital.fr/entreprises-marches/cac-40-airbus-dassault-aviation-bouygues-vinci-les-actions-en-bourse-au-programme-de-momentum-1532426"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "resume": "Le gouverneur de la Banque de France assure que le pays ne traverse pas de crise financière et appelle à adopter un budget réduisant le déficit.",
+          "liens": [
+            {
+              "titre": "« La France ne traverse pas une crise financière » : la Banque de France veut rassurer avant le budget",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/la-france-ne-traverse-pas-une-crise-financiere-la-banque-de-france-veut-rassurer-avant-le-budget"
             }
           ]
         }
@@ -2388,8 +2420,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "null",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "Les candidats à l'élection présidentielle précisent leurs programmes économiques et institutionnels. David Lisnard propose ainsi le rétablissement de la taxe d'habitation pour financer les collectivités, tandis que Jean-Luc Mélenchon cible les grands groupes. Par ailleurs, des enquêtes d'opinion soulignent des paradoxes au sein de l'électorat, notamment le rejet par les sympathisants du Rassemblement national de la mesure de préférence nationale.",
+      "ou_en_est_on_maj_le": "2026-12-07",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2856,6 +2888,27 @@
               "titre": "CSG, TVA, fonctionnaires : les 34 propositions des patrons de CroissancePlus pour 2027",
               "source": "Capital",
               "url": "https://www.capital.fr/economie-politique/csg-tva-fonctionnaires-les-34-propositions-des-patrons-de-croissanceplus-pour-2027-1532431"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "resume": "David Lisnard plaide pour le retour de la taxe d'habitation, Jean-Luc Mélenchon souhaite briser les grands groupes et une étude révèle que les électeurs du RN rejettent la préférence nationale.",
+          "liens": [
+            {
+              "titre": "« Un socialiste au niveau local » selon le RN : pourquoi David Lisnard propose le retour de la taxe d’habitation",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/elections/presidentielle/un-crime-contre-les-finances-publiques-pourquoi-david-lisnard-propose-le-retour-de-la-taxe-dhabitation"
+            },
+            {
+              "titre": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Les électeurs de Marine Le Pen rejettent la préférence nationale, selon une étude",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/les-electeurs-de-marine-le-pen-rejettent-la-preference-nationale-selon-une-etude"
             }
           ]
         }
@@ -5483,8 +5536,8 @@
         "desequilibres",
         "epargne"
       ],
-      "ou_en_est_on": "null",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "Le débat sur l'avenir des retraites s'articule autour des pistes d'économies budgétaires et de l'évolution des régimes, avec une ouverture exprimée par certains syndicats comme la CFDT sur l'introduction d'une dose de capitalisation, bien que cette option suscite des mises en garde.",
+      "ou_en_est_on_maj_le": "2026-12-07",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5635,6 +5688,17 @@
               "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/international/les-enfants-allemands-vont-recevoir-10-euros-par-mois-et-les-adultes-vont-placer-une-partie-de-leur-salaire-sur-les-marches-le-pays-opte-pour-la-capitalisation-pour-sauver-son-systeme-de-retraites_AN-202612050180.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "resume": "La secrétaire générale de la CFDT indique que la capitalisation n'est pas un tabou pour les retraites, tout en mettant en garde contre cette solution.",
+          "liens": [
+            {
+              "titre": "\"La retraite par capitalisation n'est pas un tabou\"",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-la-retraite-par-capitalisation-n-est-pas-un-tabou_VN-202612070418.html"
             }
           ]
         }

@@ -1,7 +1,286 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-06T18:14:10+01:00",
+  "mis_a_jour_le": "2026-12-07T16:03:34+01:00",
   "entrees": [
+    {
+      "d": "2026-12-07",
+      "i": "15483d477b8c",
+      "t": "Les stocks de gaz de l'Union européenne à leur plus bas niveau depuis 2013",
+      "r": "Les stocks de gaz de l’Union européenne ont reculé de dix points de pourcentage, marquant la plus forte baisse depuis 2016 et exposant les pays européens à une hausse des prix susceptible de se prolonger jusqu’à l’année prochaine.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "2a7c4b8b82ff",
+      "t": "\"Nous avons perdu l'équivalent de la production industrielle polonaise\": le patron de l'industrie allemande alerte sur l'ampleur du décrochage de son pays",
+      "r": "Le président de la Fédération des industries allemandes, Peter Leibinger, dénonce une perte de 15 000 emplois industriels chaque mois, estimant que les réformes du gouvernement tardent à produire leurs effets.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "4b218d4461cd",
+      "t": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+      "r": "La Commission européenne a annoncé une révision majeure de sa doctrine de concurrence, qui entrera en vigueur le 1er janvier 2027, afin de faciliter les fusions d’entreprises européennes, notamment dans les secteurs stratégiques et technologiques, tout en maintenant la protection de la concurrence.",
+      "c": "ue",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "25218dd70799",
+      "t": "« La France ne traverse pas une crise financière » : la Banque de France veut rassurer avant le budget",
+      "r": "Le gouverneur de la Banque de France, Emmanuel Moulin, affirme que la France ne traverse pas de crise financière et que la solution au problème budgétaire est entre les mains du Parlement, qui examine actuellement les textes budgétaires.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "d3c484b2e3f9",
+      "t": "La pauvreté n’explose pas, mais elle s’enracine chez les plus précaires",
+      "r": "Le cinquième rapport sur la pauvreté en France, publié par l’Observatoire des inégalités, souligne le décrochage des plus démunis et l’enracinement d’une précarité que la puissance publique corrige moins.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "87cca9fe4a75",
+      "t": "Des TGV capables de rouler à 50°C, la fin des examens scolaires l'après-midi, des volets pour 300.000 logements, 400 refuges climatiques... Le plan à 50 milliards d'euros pour adapter la France aux canicules",
+      "r": "Le gouvernement dévoile un plan de 50 milliards d'euros sur cinq ans pour adapter la France au réchauffement climatique et aux vagues de chaleur.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "8e411f72fcc1",
+      "t": "Ce que cette région isolée révèle sur vos factures d'énergie",
+      "r": "Des millions de familles britanniques font face à une hausse prévisible de plus de 15 % du bouclier tarifaire de l'énergie en janvier.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "41f2827811c7",
+      "t": "Le patron d'OpenAI affirme que le gouvernement américain souhaite des liens plus étroits avec les entreprises d'IA face aux risques de sécurité",
+      "r": "OpenAI et Anthropic indiquent que leurs modèles d'intelligence artificielle ont mis en évidence des failles dans des systèmes de sécurité.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "3b0b65ddb18b",
+      "t": "« Une pseudo-économie qui n’existe que dans les tableurs de l’administration » : la mobilisation contre un amendement sur le solaire prend de l’ampleur",
+      "r": "La décision gouvernementale de résilier sans compensation des contrats de rachat de production solaire anciens suscite une vive opposition.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "77c600978bde",
+      "t": "Terres rares : la Chine fourbit ses armes à un mois de la fin de la trêve commerciale",
+      "r": "La découverte d'un vaste gisement de tungstène en Chine rappelle la domination de ce pays sur les terres rares et les métaux stratégiques.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "bf7f6df5de50",
+      "t": "Coopération industrielle : la relation France-Chine dans le viseur américain",
+      "r": "Un rapport de la Chambre des représentants américaine met en cause les coopérations industrielles franco-chinoises dans l'aéronautique pour la défense chinoise.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "5b5b7d7ef58b",
+      "t": "Un concurrent potentiel du 737 et de l'A320: le constructeur chinois Comac engrange plus de 200 commandes pour son C919 mais les restrictions américaines plombent sa production",
+      "r": "Le constructeur aéronautique chinois Comac engrange plus de 200 commandes pour son C919 lors du salon de Zhuhai, malgré des restrictions américaines.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "3ecd2c062873",
+      "t": "Cobalt, lithium, cuivre… Une chaîne de valeur euro-africaine est-elle possible ?",
+      "r": "La transition énergétique pose la question de la création d'une chaîne de valeur euro-africaine pour les ressources minières indispensables.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "5b7ca63d523e",
+      "t": "L'Espace Wall Street ouvre de nouveaux échanges 23 heures sur 24",
+      "r": "Les investisseurs des places financières asiatiques peuvent désormais négocier plus facilement des actions américaines pendant leurs heures de travail.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "13ca4ad25840",
+      "t": "Bourse : gare à l’impact dévastateur du risque systémique taïwanais, après l’affaire Nvidia !",
+      "r": "Un expert met en garde contre le risque systémique taïwanais lié aux exportations de puces, dont la probabilité serait sous-estimée par le marché actions.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "43e3e4593f79",
+      "t": "« Vous êtes une fierté française » : ce qu’Emmanuel Macron a dit à Christine Lagarde",
+      "r": "Emmanuel Macron a remis les insignes de Grand officier de la Légion d'honneur à la présidente de la BCE, Christine Lagarde.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "d19865a1f65f",
+      "t": "Euro numérique : l'enlisement des négociations menace le calendrier de la BCE",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "f0d1d4e3942c",
+      "t": "Avec une hausse moyenne des salaires de seulement 1,9% dans le privé en 2027, les accords d'entreprises ne suffiront pas à compenser l'inflation subie cette année",
+      "r": "La hausse moyenne des salaires dans le privé est prévue à 1,9 % en 2027, un niveau insuffisant pour compenser l'inflation selon les syndicats.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "7a13b6f9f0bd",
+      "t": "Le salaire de base des fonctionnaires est gelé depuis 3 ans: le gouvernement a évoqué l'idée d'une légère hausse du point d'indice, une main tendue vers le PS",
+      "r": "Matignon a évoqué une hausse du point d'indice des fonctionnaires dans le projet de loi de finances pour 2027 afin de convaincre le PS.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "f3fbedf644e6",
+      "t": "Retraités, lycéens, agriculteurs... Quelles sont les grandes pistes du compromis budgétaire ?",
+      "r": "À l'approche d'une semaine cruciale, le gouvernement envisage l'utilisation du 49.3 pour faire adopter les budgets pour 2027.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "eedd7245c9b4",
+      "t": "Budget 2027 : au pied du mur pour trouver un compromis, le gouvernement est prêt à dégainer le 49.3",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "464b92533eb9",
+      "t": "Roberta Metsola candidate à un troisième mandat à la présidence du Parlement européen, un record à la clé",
+      "r": "Roberta Metsola est candidate à un troisième mandat à la présidence du Parlement européen, dont l'élection aura lieu le 19 janvier.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "62459529f6be",
+      "t": "Batteries : « L'accord franco-allemand menace la filière européenne »",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "4a3582d6090b",
+      "t": "Aéronautique : ces 2,5 milliards d’euros d’investissements qui ont échappé à la France",
+      "r": "Selon une étude du Gifas, les industriels de l'aéronautique investissent de plus en plus à l'étranger en raison d'un cadre fiscal et réglementaire français trop contraignant.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "8d0387c9cf57",
+      "t": "Pour Nvidia, le cauchemar est loin d’être fini",
+      "r": "Le fabricant de puces Nvidia fait face à des difficultés boursières et comptables en lien avec des auditions au Congrès concernant son PDG.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "f89ad8509f85",
+      "t": "Les géants américains de l’intelligence artificielle Palantir et Anduril intègrent le classement mondial des 100 premiers fabricants d’armes, sur fond de ventes record",
+      "r": "Le chiffre d'affaires des 100 premiers fabricants d'armes mondiaux a atteint 706 milliards d'euros en 2025 selon le Sipri.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "32c8e6a2b76d",
+      "t": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
+      "r": "Au Royaume-Uni, des entreprises subissent des factures d'énergie élevées, les poussant à reporter des investissements, licencier ou envisager la semaine de quatre jours.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "3dacea6d434c",
+      "t": "Crédit immobilier sur 20 ou 25 ans : ce que coûtent cinq années de plus",
+      "r": "Face à la hausse des taux, l'allongement de la durée des crédits immobiliers de 20 à 25 ans réduit la mensualité mais augmente le coût total.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "bb2b521708c0",
+      "t": "Vieillir chez soi coûte 1 335 euros par mois : les dépenses à réduire à chaque âge",
+      "r": "Vieillir chez soi coûte en moyenne 1 335 euros par mois en 2026, une facture qui augmente avec l'âge et nécessite des aides.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "8a51c1123d22",
+      "t": "La baisse en trompe-l’œil des tarifs bancaires pour 2027",
+      "r": "Certaines banques baisseront certains tarifs grâce à une réglementation sur les découverts, tandis que d'autres frais continueront d'augmenter selon une enquête.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "adb84e4a2ee3",
+      "t": "Succession : les tactiques pour optimiser le jeu des abattements légaux",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
     {
       "d": "2026-12-06",
       "i": "f4f2193b8352",
