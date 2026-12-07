@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-07T16:03:55+01:00",
+  "mis_a_jour_le": "2026-12-07T23:02:25+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'impasse politique autour du projet de budget persiste, le gouvernement envisageant un recours répété à l'article 49.3 de la Constitution. Pour tenter de convaincre le Parti socialiste de ne pas censurer le texte, Matignon a évoqué une hausse du point d'indice des fonctionnaires. Parallèlement, les tensions persistent au Parlement, le Sénat s'opposant frontalement à la volonté du gouvernement de résilier de manière anticipée d'anciens contrats d'achat d'électricité photovoltaïque.",
+      "ou_en_est_on": "Le gouvernement s'oriente vers un recours à l'article 49.3 de la Constitution pour faire adopter le projet de loi de financement de la Sécurité sociale, qui intègre notamment une réindexation des pensions de retraite et des efforts accrus pour la jeunesse. Face à cette perspective, le Rassemblement national annonce qu'il votera contre le texte tout en écartant, par pragmatisme, l'adoption immédiate d'une motion de censure. Les débats restent par ailleurs marqués par des divergences sur les recettes fiscales et la trajectoire de réduction de la dette sociale.",
       "ou_en_est_on_maj_le": "2026-12-07",
       "evenements": [
         {
@@ -1011,7 +1011,7 @@
         },
         {
           "date": "2026-12-07",
-          "resume": "Le gouvernement envisage une hausse du point d'indice des fonctionnaires pour amadouer le PS, tandis que le Sénat s'oppose à la résiliation anticipée de contrats solaires et que le 49.3 est pressenti.",
+          "resume": "Le Premier ministre s'apprête à engager la responsabilité du gouvernement via l'article 49.3 sur le budget de la Sécurité sociale, tandis que le RN indique qu'il votera contre le texte sans pour autant chercher à censurer le gouvernement.",
           "liens": [
             {
               "titre": "Le salaire de base des fonctionnaires est gelé depuis 3 ans: le gouvernement a évoqué l'idée d'une légère hausse du point d'indice, une main tendue vers le PS",
@@ -1027,6 +1027,16 @@
               "titre": "Le Sénat s'y oppose frontalement: le gouvernement veut résilier les anciens contrats solaires qui obligent l'État à acheter l'électricité jusqu'à 15 fois plus cher qu'aujourd'hui",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/entreprises/energie/le-senat-s-y-oppose-frontalement-le-gouvernement-veut-resilier-les-anciens-contrats-solaires-qui-obligent-l-etat-a-acheter-l-electricite-jusqu-a-15-fois-plus-cher-qu-aujourd-hui_AD-202612070366.html"
+            },
+            {
+              "titre": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/budget-le-gouvernement-aurait-tranche-en-faveur-d-une-reindexation-totale-des-pensions-de-retraite-20261207"
+            },
+            {
+              "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

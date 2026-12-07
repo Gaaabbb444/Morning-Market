@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-07T16:03:34+01:00",
+  "mis_a_jour_le": "2026-12-07T23:02:09+01:00",
   "entrees": [
     {
       "d": "2026-12-07",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-07",
+      "i": "0e8609f00284",
+      "t": "Adaptation au changement climatique : un plan en sursis",
+      "r": "Le plan d'accélération du changement climatique a été présenté par Monique Barbut, mais son financement reste incertain.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
       "i": "77c600978bde",
       "t": "Terres rares : la Chine fourbit ses armes à un mois de la fin de la trêve commerciale",
       "r": "La découverte d'un vaste gisement de tungstène en Chine rappelle la domination de ce pays sur les terres rares et les métaux stratégiques.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-07",
+      "i": "902b9c66b9e9",
+      "t": "En cas de paralysie budgétaire, Donald Trump prévient que les États-Unis \"ne seront pas en mesure d'accorder davantage d'aide étrangère, notamment à l'Ukraine\"",
+      "r": "Donald Trump prévient qu'en cas de paralysie budgétaire, les États-Unis ne pourront plus accorder d'aide étrangère, notamment à l'Ukraine.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-07",
       "i": "5b7ca63d523e",
       "t": "L'Espace Wall Street ouvre de nouveaux échanges 23 heures sur 24",
       "r": "Les investisseurs des places financières asiatiques peuvent désormais négocier plus facilement des actions américaines pendant leurs heures de travail.",
@@ -153,6 +171,15 @@
       "r": "",
       "c": "finance",
       "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-07",
+      "i": "da2b0d8a113f",
+      "t": "Futur Président de la BCE : Premier grand oral de Pablo Hernandez de Cos",
+      "r": "Pablo Hernandez de Cos a présenté ses priorités pour la BCE, insistant sur l'importance de garder l'inflation sous contrôle pour absorber les chocs.",
+      "c": "finance",
+      "s": "BFM Business",
       "f": "inflation-bce"
     },
     {
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-07",
+      "i": "cb87ca9ba951",
+      "t": "Budget : le gouvernement aurait tranché en faveur d’une réindexation totale des pensions de retraite",
+      "r": "Le gouvernement prévoit de soumettre le budget de la Sécurité sociale via l'article 49.3, incluant une réindexation des pensions de retraite.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-07",
       "i": "464b92533eb9",
       "t": "Roberta Metsola candidate à un troisième mandat à la présidence du Parlement européen, un record à la clé",
       "r": "Roberta Metsola est candidate à un troisième mandat à la présidence du Parlement européen, dont l'élection aura lieu le 19 janvier.",
@@ -204,6 +240,24 @@
       "d": "2026-12-07",
       "i": "62459529f6be",
       "t": "Batteries : « L'accord franco-allemand menace la filière européenne »",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "d63c190c3a2d",
+      "t": "L'agenda européen : les principaux événements prévus du 7 au 13 décembre 2026",
+      "r": "Les ministres européens de l'Emploi et des Affaires sociales tentent d'adopter une position commune sur le passeport européen de sécurité sociale.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "625c366b0d83",
+      "t": "Une Europe de champions",
       "r": "",
       "c": "ue",
       "s": "Les Echos",
@@ -247,6 +301,15 @@
     },
     {
       "d": "2026-12-07",
+      "i": "a83630b4edf4",
+      "t": "En novembre, Airbus aligne 88 livraisons et en vise au moins 140 en décembre",
+      "r": "Airbus a livré 88 avions en novembre et vise un volume record en décembre pour atteindre sa cible annuelle.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-07",
       "i": "3dacea6d434c",
       "t": "Crédit immobilier sur 20 ou 25 ans : ce que coûtent cinq années de plus",
       "r": "Face à la hausse des taux, l'allongement de la durée des crédits immobiliers de 20 à 25 ans réduit la mensualité mais augmente le coût total.",
@@ -280,6 +343,15 @@
       "c": "epargne",
       "s": "Les Echos",
       "f": null
+    },
+    {
+      "d": "2026-12-07",
+      "i": "c487507b6e6a",
+      "t": "Livret de partage : taux, réduction d'impôt, ce que rapporte vraiment l'épargne solidaire",
+      "r": "Les livrets de partage permettent de reverser des intérêts à des associations tout en ouvrant droit à une réduction d'impôt liée au don.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-06",
