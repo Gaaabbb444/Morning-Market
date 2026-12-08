@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-08T16:26:30+01:00",
+  "mis_a_jour_le": "2026-12-08T21:37:22+01:00",
   "entrees": [
     {
       "d": "2026-12-08",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-08",
+      "i": "e735b23e694e",
+      "t": "Les verrous antinucléaires sont en train de sauter à travers l'Europe",
+      "r": "Emmanuel Macron annonce un accord avec Bruxelles pour financer de nouveaux réacteurs EPR2, illustrant un renouveau du nucléaire en Europe.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
       "i": "f41e26cb30a1",
       "t": "C'est la faute de la flambée des coûts de l'énergie: le déficit commercial de la France se creuse à 7,7 milliards d’euros en octobre",
       "r": "Le déficit commercial de la France s'est creusé en raison des prix de l'énergie, tandis que celui des États-Unis atteint un niveau élevé.",
@@ -118,6 +127,15 @@
       "c": "mondialisation",
       "s": "BBC",
       "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "5c05ecff62a9",
+      "t": "Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux Etats-Unis pour contrebande de puces vers la Chine",
+      "r": "Un intermédiaire de Megaspeed a été inculpé aux États-Unis pour contrebande de puces Nvidia vers la Chine, sans mise en cause directe de l'entreprise.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-12-08",
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-08",
+      "i": "2514ab64e849",
+      "t": "« Nous évitons la France, comme tout le monde »﻿ : pourquoi la dette française est devenu le maillon faible sur les marchés mondiaux",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-08",
       "i": "fecab8bdbf37",
       "t": "Budget 2027 : le gouvernement s'engage à préserver la prise en charge actuelle des cures thermales",
       "r": "Face au risque de censure sur le budget de la Sécurité sociale, le gouvernement reporte la fin du remboursement des cures thermales.",
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-08",
+      "i": "9fcdd9131e15",
+      "t": "Abattement spécial sur les retraites: comment ça marche ?",
+      "r": "Le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouvernement via l'article 49.3 pour l'adoption du PLFSS à l'Assemblée nationale.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-08",
       "i": "19a1dbb74b54",
       "t": "« Made in Europe » automobile : les groupes politiques du Parlement européen trouvent un accord",
       "r": "Les groupes politiques du Parlement européen se sont entendus sur une position commune concernant l'Industrial Accelerator Act.",
@@ -225,6 +261,15 @@
       "r": "Les marins remorqueurs ont suspendu leur grève après des avancées face à la procédure d'infraction européenne concernant l'obligation du pavillon national.",
       "c": "ue",
       "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "78ec224fc47b",
+      "t": "Fusions-acquisitions : la nouvelle doctrine européenne à l’épreuve du réel",
+      "r": "La Commission européenne modifie l'interprétation de ses règles pour faciliter l'émergence de champions européens en matière de fusions-acquisitions.",
+      "c": "ue",
+      "s": "L'Opinion",
       "f": null
     },
     {
@@ -265,6 +310,15 @@
     },
     {
       "d": "2026-12-08",
+      "i": "e0f31a256157",
+      "t": "La construction, grand gagnant des nouveaux EPR ?",
+      "r": "Le lancement de nouveaux réacteurs EPR constitue un relais de croissance important pour les majors de la construction comme Vinci, Bouygues et Eiffage.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
       "i": "330c7a4de6fb",
       "t": "Arnaques financières : une « aggravation inédite » en 2026, alerte l’Autorité des marchés financiers",
       "r": "L'AMF signale une hausse inédite de 31 % des arnaques sur les placements financiers en 2026, touchant 21 % des Français.",
@@ -298,6 +352,15 @@
       "c": "epargne",
       "s": "BFM Business",
       "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "aefa2c5b3137",
+      "t": "Crédit immobilier : vers un assouplissement de la règle des 35% d'endettement ?",
+      "r": "Vincent Jeanbrun envisage d'examiner les règles encadrant l'octroi des crédits immobiliers, notamment le taux d'endettement, en lien avec Bercy et la Banque de France.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
     },
     {
       "d": "2026-12-07",
