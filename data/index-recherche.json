@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-07T23:02:09+01:00",
+  "mis_a_jour_le": "2026-12-08T16:26:30+01:00",
   "entrees": [
+    {
+      "d": "2026-12-08",
+      "i": "252da601e327",
+      "t": "Emmanuel Macron annonce la construction de huit nouveaux réacteurs nucléaires EPR2 en France",
+      "r": "Emmanuel Macron a annoncé la construction de huit nouveaux réacteurs nucléaires EPR2 en France, adossés à une aide publique de l'UE pour EDF.",
+      "c": "croissance",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "808fd2dd9a9d",
+      "t": "Philip Lane, chef économiste de la BCE : « Une intervention de la Banque centrale européenne ne se justifie pas si le problème est une absence de plan budgétaire solide en France »",
+      "r": "Le chef économiste de la BCE, Philip Lane, exclut une intervention pour la dette française sans plan budgétaire solide et critique l'annulation de dette.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "53d05d4650d4",
+      "t": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
+      "r": "L'excédent commercial de la Chine a atteint 117,5 milliards de dollars en novembre grâce à la hausse de ses exportations, malgré les mesures protectionnistes occidentales.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "e1aea19e58f1",
+      "t": "Donald Trump menace de retirer les troupes américaines d'Europe en cas de paralysie budgétaire",
+      "r": "Donald Trump menace de retirer les troupes américaines d'Europe et de réduire l'aide à l'Ukraine en cas de paralysie budgétaire aux États-Unis.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "72d778acbe8e",
+      "t": "Un phénomène rarissime: l'essence coûte désormais moins cher en Europe que le pétrole brut dont elle est issue, les marges des raffineries s'effondrent",
+      "r": "Les marges de raffinage s'effondrent en Europe et l'essence se négocie désormais à un prix inférieur à celui du pétrole brut sur les marchés de gros.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "94e246380865",
+      "t": "Nucléaire, solaire, éolien… Que proposent les candidats à la présidentielle en matière d’énergie ?",
+      "r": "Emmanuel Macron a annoncé la localisation de huit nouveaux réacteurs nucléaires, tandis que les candidats à la présidentielle exposent leur vision du futur mix énergétique.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "420eec1f57ac",
+      "t": "Ils sont passés de 85% à moins de 60% en un mois: les stocks de gaz de la France se vident à vue d'oeil, au risque de faire grimper les prix",
+      "r": "Les stocks de gaz naturel de la France sont passés sous le seuil de 60%, faisant redouter une hausse des prix sur les marchés.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "728333db5649",
+      "t": "La France produit-elle assez d’électricité pour alimenter ses data-centers ?",
+      "r": "La France attire des projets de centres de données pour l'intelligence artificielle, mais leur niveau de consommation d'électricité reste incertain pour 2035.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "e3d968ed60fc",
+      "t": "Investissement : les entreprises européennes résistent aux incertitudes, mais doivent accélérer leur transformation",
+      "r": "Les entreprises de l'Union européenne maintiennent leurs investissements face aux risques géopolitiques, climatiques et technologiques.",
+      "c": "croissance",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "f41e26cb30a1",
+      "t": "C'est la faute de la flambée des coûts de l'énergie: le déficit commercial de la France se creuse à 7,7 milliards d’euros en octobre",
+      "r": "Le déficit commercial de la France s'est creusé en raison des prix de l'énergie, tandis que celui des États-Unis atteint un niveau élevé.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "7d4f4890431e",
+      "t": "Washington prépare un décret pour suspendre l'aide à l'Ukraine et retirer les troupes d'Europe en cas de « shutdown »",
+      "r": "Washington prépare un décret pour suspendre l'aide à l'Ukraine et retirer les troupes d'Europe en cas de shutdown.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "b58a55916306",
+      "t": "Le constructeur automobile Renault et le gouvernement calment le jeu sur le projet « Made in Europe », mais des divergences profondes demeurent",
+      "r": "Le gouvernement et Renault se sont rencontrés pour apaiser les tensions après les critiques de l'industriel sur le projet de défense de l'automobile européenne.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "556a7988fb22",
+      "t": "Nvidia a conclu un accord « non public » avec la Chine, selon un avocat de premier plan devant le Congrès",
+      "r": "Le directeur juridique de Nvidia a été interrogé par le Congrès concernant les termes d'un accord conclu lors de l'acquisition d'une entreprise israélienne.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "e3e0b345b838",
+      "t": "La dette de 1 800 milliards de dollars dans l’immobilier locatif fait sa première victime parmi les banques",
+      "r": "Une banque de l'Indiana a fait faillite en raison de son exposition à des prêts à risque liés à l'immobilier locatif.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "635da17e8575",
+      "t": "Philip R. Lane: Interview with Le Monde",
+      "r": "",
+      "c": "finance",
+      "s": "BCE",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "9917aa15fa57",
+      "t": "Les Tories s'engagent à supprimer le droit de timbre sur les actions pour la plupart des entreprises",
+      "r": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "dca9d58a7697",
+      "t": "« La chute des marchés peut compliquer les perspectives de cotation en Bourse »",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "fecab8bdbf37",
+      "t": "Budget 2027 : le gouvernement s'engage à préserver la prise en charge actuelle des cures thermales",
+      "r": "Face au risque de censure sur le budget de la Sécurité sociale, le gouvernement reporte la fin du remboursement des cures thermales.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "16f4ba90d14e",
+      "t": "Baby-boomers, actifs : ce que chaque génération récupère de ses cotisations retraite",
+      "r": "Une étude montre les écarts de rendement entre générations face aux cotisations retraite, soulignant l'avantage dont ont bénéficié les baby-boomers.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "b45ea5b01ba1",
+      "t": "Encadrement des loyers : Édouard Philippe est contre",
+      "r": "Édouard Philippe se déclare opposé à l'encadrement des loyers et fixe un objectif de production de 4 millions de logements sur 10 ans.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "039a729adeb9",
+      "t": "La stratégie de LFI pour produire 400.000 nouveaux logements",
+      "r": "La députée LFI Aurélie Trouvé souhaite mobiliser le parc de logements vacants pour accroître l'offre immobilière.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "19a1dbb74b54",
+      "t": "« Made in Europe » automobile : les groupes politiques du Parlement européen trouvent un accord",
+      "r": "Les groupes politiques du Parlement européen se sont entendus sur une position commune concernant l'Industrial Accelerator Act.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "dc3c180029e9",
+      "t": "Services de cloud : l’Union européenne impose des obligations renforcées à Amazon et Microsoft pour éviter des abus",
+      "r": "L'Union européenne impose des obligations renforcées aux services de cloud d'Amazon et Microsoft pour limiter la dépendance à leurs écosystèmes.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "f1b1d2545def",
+      "t": "OPINION. « Défense : l’indépendance de la France ou le marché commun vassalisé »",
+      "r": "La Commission européenne, soutenue par l'Allemagne et l'Italie, encadre l'autonomie des États dans les marchés de défense selon le groupe Vauban.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "9648bfd74806",
+      "t": "Les marins remorqueurs suspendent leur grève après \"des avancées décisives\"",
+      "r": "Les marins remorqueurs ont suspendu leur grève après des avancées face à la procédure d'infraction européenne concernant l'obligation du pavillon national.",
+      "c": "ue",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "3f75d9623bdd",
+      "t": "Le lobby du transport aérien alerte sur la « grande compression des marges » en cours dans le secteur",
+      "r": "L'Iata anticipe une baisse de 36 % des bénéfices mondiaux des compagnies aériennes en 2027 en raison du choc énergétique et d'une compression des marges.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "222f23d417b1",
+      "t": "Blue Origin : 10 milliards de dollars pour contrer SpaceX",
+      "r": "Blue Origin a bouclé sa première levée de fonds privés de plus de 10 milliards de dollars pour financer des programmes concurrents à SpaceX.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "f7e1f101ba6f",
+      "t": "Rubis : la fin de la forteresse familiale aiguise l'appétit des acquéreurs pour cette pépite pétrolière",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "401307572b5f",
+      "t": "Les jouets de Noël ne connaissent pas la crise",
+      "r": "Malgré les tensions sur le pouvoir d'achat, le secteur du jouet enregistre des ventes records en décembre, provoquant des ruptures de stock sur certains produits phares.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-08",
+      "i": "330c7a4de6fb",
+      "t": "Arnaques financières : une « aggravation inédite » en 2026, alerte l’Autorité des marchés financiers",
+      "r": "L'AMF signale une hausse inédite de 31 % des arnaques sur les placements financiers en 2026, touchant 21 % des Français.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "71dde674cf88",
+      "t": "Investir en Bourse : pourquoi le plan d’épargne en actions attire de plus en plus de Français",
+      "r": "Le PEA attire de plus en plus d'épargnants grâce à ses avantages fiscaux, tandis qu'un tiers des Français envisage d'investir en actions.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "53d4c6b19771",
+      "t": "Crédit immobilier : les prêts à taux fixe sont-ils menacés par une nouvelle réglementation européenne ?",
+      "r": "Une nouvelle réglementation européenne pourrait contraindre les banques françaises à proposer davantage de crédits immobiliers à taux variable, suscitant des inquiétudes.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-08",
+      "i": "107b2764fd0f",
+      "t": "Face à des gouvernements \"faibles face au lobby\" bancaire, Marine Le Pen veut obliger les banques à rémunérer les comptes courants des Français",
+      "r": "Marine Le Pen souhaite imposer la gratuité des services bancaires essentiels et la rémunération des comptes courants.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "presidentielle-2027"
+    },
     {
       "d": "2026-12-07",
       "i": "15483d477b8c",
