@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-08T21:37:22+01:00",
+  "mis_a_jour_le": "2026-12-09T18:55:36+01:00",
   "entrees": [
+    {
+      "d": "2026-12-09",
+      "i": "729dd34905b7",
+      "t": "Croissance : Bercy baisse ses prévisions pour 2026 et 2027",
+      "r": "Le gouvernement abaisse ses prévisions de croissance à 0,2 % en 2026 et 0,5 % en 2027, invoquant un environnement macroéconomique risqué.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "d5736370879b",
+      "t": "Budget : « 5 % de déficit public en 2027, plus aucun expert n'y croit »",
+      "r": "L'objectif de 5 % de déficit public en 2027 est remis en question par les experts en raison de révisions de croissance à la baisse.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "0353e795b29f",
+      "t": "« Il n'y a pas de véritable inflation » : Donald Trump met la pression sur la Fed",
+      "r": "Donald Trump a exhorté les gouverneurs de la Fed à baisser drastiquement les taux d'intérêt, menaçant ainsi l'indépendance de la banque centrale.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "963c7a615263",
+      "t": "Dépendances stratégiques : la Commission européenne présente un plan pour diversifier les approvisionnements de l'UE et réagir aux menaces commerciales",
+      "r": "La Commission européenne présente le plan DiversifyEU, trois textes visant à diversifier les approvisionnements de l'UE et à réagir rapidement aux menaces commerciales.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "d3b4c34f943f",
+      "t": "L'Union européenne propose un mécanisme \"pour réagir immédiatement\" aux actes hostiles en cas de conflit commercial avec un pays tiers",
+      "r": "Le dispositif ReadyEU permettrait de réagir immédiatement aux actes hostiles d’un pays tiers contre l’Europe sur le plan économique.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "d7add9b3ea99",
+      "t": "IA : comment la CIA brise un tabou historique pour aider les géants américains face à la Chine",
+      "r": "D'après le Washington Post, la CIA transmet des informations classifiées à plusieurs géants américains de l'intelligence artificielle pour contrer la concurrence chinoise.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "2ad6b3361810",
+      "t": "Intelligence artificielle : que fait l'Union européenne ?",
+      "r": "L'Union européenne se positionne face aux développements rapides de l'intelligence artificielle et de ses applications dans divers domaines.",
+      "c": "croissance",
+      "s": "Toute l'Europe",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "d8dfccf3e917",
+      "t": "Nucléaire : l’enjeu incontournable de la maîtrise des coûts et des délais",
+      "r": "L'annonce de la construction de huit nouveaux réacteurs nucléaires par Emmanuel Macron nécessite une maîtrise des coûts et des délais pour assurer la visibilité de la filière.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "746f9786734a",
+      "t": "Caroline Pez-Lefèvre : « S’adapter dans un monde qui change : de l’innovation au passage à l’échelle »",
+      "r": "Les entreprises font face à des mutations rapides liées au climat, à l'intelligence artificielle et aux chaînes de valeur, rendant l'adaptation déterminante.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "7b9fa3911157",
+      "t": "L'attentisme de la Chine face au sursaut européen",
+      "r": "Conscient des faiblesses industrielles européennes, Pékin pourrait faire des concessions pour éviter une guerre commerciale avec l'Union européenne et les États-Unis.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "a726be4be830",
+      "t": "73 millions de km et près de 70.000 heures de vol en plus: comment la guerre au Moyen-Orient force les avions à parcourir 150 km supplémentaires par trajet",
+      "r": "La guerre au Moyen-Orient contraint les compagnies aériennes à allongeant leurs trajets, générant des heures de vol et des émissions de CO2 supplémentaires.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "4c4dee9a9c34",
+      "t": "« Les Européens veulent seulement renforcer leur position vis-à-vis de Pékin » : le rééquilibrage du commerce entre la Chine et l'Europe prendra du temps",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "f8a699f9d1ec",
+      "t": "Connectivité aérienne : Airbus multiplie les contrats en Chine",
+      "r": "Airbus a conclu des contrats avec trois compagnies aériennes chinoises pour installer son dispositif de connectivité à haut débit sur leur flotte.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "434529c6f678",
+      "t": "Budget 2027 : le gouvernement révise sévèrement les objectifs de croissance mais maintient le cap des 5 % de déficit",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "7bd338e59244",
+      "t": "La Fed attendue pour relever ses taux alors que Trump réclame une baisse - voici ce que cela implique",
+      "r": "Les décisions de taux d'intérêt de la Réserve fédérale américaine influencent l'ensemble de l'économie, des prêts immobiliers aux crédits automobiles.",
+      "c": "finance",
+      "s": "BBC",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "21e90f571e16",
+      "t": "Les coûts du pétrole sont si élevés que je fais bouillir une bouilloire pour me laver",
+      "r": "Avec les prix du pétrole élevés, les résidents et les entreprises cherchent de nouvelles façons d'économiser.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "5c08a4fbb885",
+      "t": "Bourse : Safran passe en mode chasseur dans l’optronique de défense, Thales vigilant ! L’oeil du Loup de Zurich",
+      "r": "Safran envisage un rachat de Theon, ce qui pourrait influencer la concurrence avec Thales dans l’optronique de défense.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "be4db2abc4ee",
+      "t": "\"Ce n'est absolument pas du marchandage\", assure le député RN Laurent Jacobelli à propos du vote du budget",
+      "r": "Le Premier ministre a engagé la responsabilité du gouvernement via l'article 49-3 pour le budget, tandis que le RN n'a pas encore décidé d'une censure.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "61d7f4063ee8",
+      "t": "ÉDITO. Quel intérêt pour le RN de ne pas voter la censure ?",
+      "r": "Les choix budgétaires pour 2027 passent au second plan face aux stratégies électorales des partis politiques concernant le vote de la censure.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "365e0a98613e",
+      "t": "« Une très grosse incertitude jusqu'au bout » : budget 2027, l'histoire secrète d'un gouvernement mis au supplice",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "e9a62068cb3f",
+      "t": "Budget 2027 : comment le gouvernement veut tenir coûte que coûte son objectif de déficit",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "b0362b2a23eb",
+      "t": "22% de la production en France, plus de 60% en Pologne: l'Union européenne veut interdire l'élevage en cage des poules pondeuses en 12 ans",
+      "r": "L'UE propose d’interdire l’élevage en cage des poules pondeuses en 12 ans, s’appuyant sur une initiative citoyenne.",
+      "c": "ue",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "2b9d2d7b0ca2",
+      "t": "Numérique : que sont le DMA et le DSA, les règlements européens qui visent à réguler internet ?",
+      "r": "Les règlements DMA et DSA visent à réguler les plateformes en ligne, dont plus de 10 000 opèrent sur le marché européen du numérique.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "84491f020c55",
+      "t": "L'élection présidentielle sera aussi un référendum sur l’Union européenne",
+      "r": "L'élection présidentielle s'annonce comme un référendum sur l'Union européenne, avec la volonté du RN et de LFI de privilégier la norme nationale.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "a5510c9faac7",
+      "t": "Défense européenne : Bruxelles veut passer la seconde",
+      "r": "La Commission européenne multiplie les initiatives pour stimuler l'innovation militaire et rapprocher les industriels des besoins opérationnels des armées.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "d45b209b6a73",
+      "t": "Lanceurs : ArianeGroup s'agrandit à Toulouse pour conforter son leadership mondial d'un composant clé du carburant d'Ariane 6",
+      "r": "ArianeGroup va étendre son site de Toulouse pour augmenter de 60 % la production de perchlorate d’ammonium, composant clé du carburant d’Ariane 6.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "a831f16793ba",
+      "t": "Jeu vidéo : Ubisoft annonce un investissement de 448 millions d’euros du groupe chinois Tencent",
+      "r": "Ubisoft annonce un investissement de 448 millions d’euros de la part de Tencent, malgré des pertes accrues au premier semestre.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "4325ebba16c3",
+      "t": "Des grandes sociétés qui \"disposent d'armées de fiscalistes\" obtenir les aides publiques et des PME perdues: un rapport parlementaire pointe l’opacité des aides aux entreprises",
+      "r": "Un rapport parlementaire appelle à plus de transparence sur les 2 200 dispositifs d’aides publiques, favorisant les grandes entreprises.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "94938d14a0f1",
+      "t": "Ciao Carrefour ! Après s'être débarrassé de ses 1.200 magasins italiens pour un euro symbolique, le géant français voit son enseigne disparaître du pays",
+      "r": "Carrefour achève son retrait du marché italien avec le démontage de ses enseignes, un an après la cession de ses magasins.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "06eacdbed048",
+      "t": "Les tarifs d'assurance habitation devraient grimper de 5% à 7% en 2027: le coût des catastrophes naturelles en France est estimé cette année à 7,3 milliards d'euros, \"deux fois plus que le record\" de 2022",
+      "r": "Les tarifs d'assurance habitation devraient augmenter en raison du coût élevé des catastrophes naturelles, estimé à plusieurs milliards d'euros.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "305d7bef26ee",
+      "t": "Epargne-retraite : des gestions très coûteuses",
+      "r": "Les performances du plan d'épargne retraite sont grevées par de lourds frais de fonctionnement qui pénalisent la capitalisation à long terme.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-09",
+      "i": "a70a1cbaccb9",
+      "t": "Frais bancaires, comptes rémunérés, découvert : Marine Le Pen en croisade contre le « lobby bancaire »",
+      "r": "Marine Le Pen a dévoilé son programme pour cibler les frais bancaires et le secteur bancaire dans le cadre de la campagne présidentielle.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-09",
+      "i": "92e93d950e03",
+      "t": "Succession : que devient le logement au décès de son propriétaire ?",
+      "r": "Au décès d'un propriétaire, la protection du logement de l'époux survivant varie selon le régime matrimonial.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2026-12-08",
       "i": "252da601e327",
