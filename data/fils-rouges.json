@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-07T23:02:25+01:00",
+  "mis_a_jour_le": "2026-12-10T00:31:44+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement s'oriente vers un recours à l'article 49.3 de la Constitution pour faire adopter le projet de loi de financement de la Sécurité sociale, qui intègre notamment une réindexation des pensions de retraite et des efforts accrus pour la jeunesse. Face à cette perspective, le Rassemblement national annonce qu'il votera contre le texte tout en écartant, par pragmatisme, l'adoption immédiate d'une motion de censure. Les débats restent par ailleurs marqués par des divergences sur les recettes fiscales et la trajectoire de réduction de la dette sociale.",
-      "ou_en_est_on_maj_le": "2026-12-07",
+      "ou_en_est_on": "Le Sénat a adopté en première lecture le projet de loi de finances pour 2027, fixant la trajectoire de déficit public à 5,1 % du PIB contre 5 % initialement prévus. Cette étape intervient alors que le gouvernement a fortement révisé à la baisse ses prévisions de croissance économique, compliquant la recherche de nouvelles économies. Le texte doit revenir devant l'Assemblée nationale, où un recours à l'article 49.3 de la Constitution par l'exécutif est envisagé. Les discussions politiques restent intenses face aux risques de dépôt ou de vote d'une motion de censure.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1037,6 +1037,32 @@
               "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "Le Sénat a adopté en première lecture le projet de budget pour 2027 prévoyant un déficit à 5,1 % du PIB, dans un contexte de révision à la baisse des prévisions de croissance et avant un probable recours au 49.3 à l'Assemblée nationale.",
+          "liens": [
+            {
+              "titre": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/budget-2027-le-senat-adopte-le-texte-avec-un-deficit-a-5-1-du-pib-avant-un-probable-49-3_AD-202612090804.html"
+            },
+            {
+              "titre": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/croissance-proche-de-zero-deficit-incontrolable-la-france-en-zone-a-risque-20261209"
+            },
+            {
+              "titre": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/budget-2027-lmnp-jeanbrun-plus-values-immobilieres-ce-que-le-vote-final-du-senat-laisse-en-suspens-1532549"
+            },
+            {
+              "titre": "Budget 2027 : \"Je pense que voter la censure est une erreur\", estime Harold Huwart, maire DVG de Nogent-le-Rotrou (Eure-et-Loir) et ancien député",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/budget-2027-je-pense-que-voter-la-censure-est-une-erreur-estime-harold-huwart-maire-dvg-de-nogent-le-rotrou-eure-et-loir-et-ancien-depute_8322312.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2935,8 +2961,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Le débat sur la protection de l'industrie automobile européenne face à l'Asie se durcit à l'approche du Conseil Compétitivité de l'UE. Paris défend une stricte préférence européenne en excluant les composants d'origine japonaise ou sud-coréenne. Parallèlement, l'implantation accrue de constructeurs chinois comme BYD sur le sol européen alimente les inquiétudes quant à une perte d'autonomie industrielle, dans un secteur déjà fragilisé par les baisses de cadences.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "La Commission européenne a dévoilé un ensemble de mesures destinées à réduire les dépendances stratégiques des Vingt-Sept face aux grandes puissances extérieures. Parallèlement, les inquiétudes de Bruxelles s'étendent aux pays tiers voisins, le commissaire au Commerce ayant pointé les investissements automobiles chinois au Maroc. Les autorités marocaines réfutent pour leur part l'idée de servir de relais commercial ou industriel détourné vers le marché européen.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3082,6 +3108,22 @@
               "titre": "Usine BYD en France : « Faire la courte échelle à la Chine quand on prétend lutter contre sa toute-puissance, c'est un peu bizarre »",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/usine-byd-en-france-faire-la-courte-echelle-a-la-chine-quand-on-pretend-lutter-contre-sa-toute-puissance-cest-un-peu-bizarre"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "La Commission européenne a présenté de nouvelles mesures ciblant ses dépendances extérieures, tandis que le commissaire au Commerce s'inquiète des investissements de l'industrie automobile chinoise au Maroc.",
+          "liens": [
+            {
+              "titre": "Commerce : l’Europe muscle sa riposte face à la Chine",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/commerce-leurope-muscle-sa-riposte-face-a-la-chine"
+            },
+            {
+              "titre": "Un « acte agressif » : le Maroc se défend d'être un cheval de Troie chinois",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/un-acte-agressif-le-maroc-se-defend-detre-un-cheval-de-troie-chinois"
             }
           ]
         }
@@ -5531,6 +5573,22 @@
               "titre": "L’étrange monde où l’IA est notre seul outil de défense contre l’IA",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/letrange-monde-ou-lia-est-notre-seul-outil-de-defense-contre-lia"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "Le patron de Nvidia, Jensen Huang, a fait face aux critiques d'élus américains lors d'une audition parlementaire sur la Chine, tandis que Barack Obama a rappelé les avertissements formulés dès 2015 sur les périls de l'IA.",
+          "liens": [
+            {
+              "titre": "«Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/il-a-perdu-beaucoup-de-credibilite-jensen-huang-le-patron-de-nvidia-pris-au-piege-de-ses-trous-de-memoire-20261209"
+            },
+            {
+              "titre": "«Si nous ne faisons rien dès maintenant, elle va détruire l’humanité» : Obama raconte comment Elon Musk l’avait alerté dès 2015 des dangers de l’IA",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/si-nous-ne-faisons-rien-des-maintenant-elle-va-detruire-l-humanite-obama-raconte-comment-elon-musk-l-avait-alerte-des-2015-des-dangers-de-l-ia-20261209"
             }
           ]
         }

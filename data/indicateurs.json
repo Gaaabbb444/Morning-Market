@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-09T18:47:51+01:00",
+  "mis_a_jour_le": "2026-12-10T00:30:24+01:00",
   "indicateurs": [
     {
       "id": "cac40",
@@ -443,7 +443,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:45+01:00"
+      "dernier_succes": "2026-12-10T00:30:13+01:00"
     },
     {
       "id": "eurostoxx50",
@@ -886,7 +886,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:46+01:00"
+      "dernier_succes": "2026-12-10T00:30:13+01:00"
     },
     {
       "id": "sp500",
@@ -899,10 +899,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/%5EGSPC/",
       "derniere_valeur": {
         "periode": "2026-12-09",
-        "valeur": 7242.16
+        "valeur": 7258.07
       },
       "variation": {
-        "valeur": -0.21,
+        "valeur": 0.01,
         "type": "pourcent",
         "periode_reference": "2026-12-08"
       },
@@ -1313,11 +1313,11 @@
         ],
         [
           "2026-12-09",
-          7242.16
+          7258.07
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:46+01:00"
+      "dernier_succes": "2026-12-10T00:30:13+01:00"
     },
     {
       "id": "brent",
@@ -1330,10 +1330,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/BZ%3DF/",
       "derniere_valeur": {
         "periode": "2026-12-09",
-        "valeur": 87.74
+        "valeur": 88.13
       },
       "variation": {
-        "valeur": -3.32,
+        "valeur": -2.89,
         "type": "pourcent",
         "periode_reference": "2026-12-08"
       },
@@ -1752,11 +1752,11 @@
         ],
         [
           "2026-12-09",
-          87.74
+          88.13
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:46+01:00"
+      "dernier_succes": "2026-12-10T00:30:14+01:00"
     },
     {
       "id": "or",
@@ -1769,10 +1769,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/GC%3DF/",
       "derniere_valeur": {
         "periode": "2026-12-09",
-        "valeur": 3805.9
+        "valeur": 3851.9
       },
       "variation": {
-        "valeur": 0.23,
+        "valeur": 1.44,
         "type": "pourcent",
         "periode_reference": "2026-12-08"
       },
@@ -2191,11 +2191,11 @@
         ],
         [
           "2026-12-09",
-          3805.9
+          3851.9
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:46+01:00"
+      "dernier_succes": "2026-12-10T00:30:14+01:00"
     },
     {
       "id": "eur-usd",
@@ -2730,7 +2730,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:47+01:00"
+      "dernier_succes": "2026-12-10T00:30:17+01:00"
     },
     {
       "id": "taux-depot-bce",
@@ -3325,7 +3325,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:48+01:00"
+      "dernier_succes": "2026-12-10T00:30:21+01:00"
     },
     {
       "id": "taux-10-ans-france",
@@ -3496,7 +3496,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:49+01:00"
+      "dernier_succes": "2026-12-10T00:30:22+01:00"
     },
     {
       "id": "inflation-france",
@@ -3707,7 +3707,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:50+01:00"
+      "dernier_succes": "2026-12-10T00:30:23+01:00"
     },
     {
       "id": "inflation-zone-euro",
@@ -3918,7 +3918,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:50+01:00"
+      "dernier_succes": "2026-12-10T00:30:23+01:00"
     },
     {
       "id": "chomage-france",
@@ -4125,7 +4125,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:50+01:00"
+      "dernier_succes": "2026-12-10T00:30:24+01:00"
     },
     {
       "id": "pib-france",
@@ -4240,7 +4240,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-09T18:47:51+01:00"
+      "dernier_succes": "2026-12-10T00:30:24+01:00"
     }
   ]
 }

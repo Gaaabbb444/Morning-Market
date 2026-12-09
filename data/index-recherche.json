@@ -1,7 +1,205 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-09T18:55:36+01:00",
+  "mis_a_jour_le": "2026-12-10T00:31:25+01:00",
   "entrees": [
+    {
+      "d": "2026-12-10",
+      "i": "8a70da0a3d16",
+      "t": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
+      "r": "La Commission européenne a annoncé le 9 décembre la mise en place de nouveaux instruments de rétorsion rapide face aux pratiques commerciales jugées déloyales. Ces dispositifs prévoient le recours à des droits de douane, des quotas ou des restrictions d'accès au marché communautaire.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "c6554b43141c",
+      "t": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
+      "r": "Le Sénat a adopté le projet de budget pour 2027 par 188 voix contre 123, prévoyant un déficit public fixé à 5,1 % du PIB contre 5 % dans le texte initial. Le gouvernement envisage de recourir à l'article 49.3 lors du retour du texte à l'Assemblée nationale.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "5e547440bbc3",
+      "t": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+      "r": "Le groupe TF1 a ouvert des négociations exclusives en vue de racheter M6 pour créer un opérateur de streaming gratuit d'ici 2028, quatre ans après l'échec d'une précédente tentative. TF1 précise néanmoins qu'il n'existe aucune certitude quant à la conclusion de l'opération.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "c7a54eda9338",
+      "t": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
+      "r": "En France, le coût des catastrophes naturelles a atteint un niveau historique en 2026, avec des dommages liés à la sécheresse estimés entre 5,9 et 6,7 milliards d'euros pour les bâtiments et des dégâts d'inondations évalués à 1,3 milliard d'euros.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "185bac250b2d",
+      "t": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
+      "r": "Le gouvernement français a fortement révisé à la baisse ses prévisions de croissance économique retenues pour l'élaboration du budget 2027. Ce ralentissement contraint l'exécutif à rechercher de nouvelles sources d'économies budgétaires.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "d5675e38fbe4",
+      "t": "«Si nous ne faisons rien dès maintenant, elle va détruire l’humanité» : Obama raconte comment Elon Musk l’avait alerté dès 2015 des dangers de l’IA",
+      "r": "L'ancien président américain Barack Obama est revenu sur les alertes formulées dès 2015 par Elon Musk concernant les dangers de l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "dd2e9c550a39",
+      "t": "Eradiquer le cancer, développer des médicaments… les ambitions des géants de l'IA dans la pharma",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "e31474284168",
+      "t": "Face à leurs dépendances, les entreprises européennes au défi de désapprendre la mondialisation",
+      "r": "Les entreprises européennes peinent à diversifier leurs approvisionnements en raison des coûts et du manque de capacités de substitution.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "62be53d5a10b",
+      "t": "Commerce : l’Europe muscle sa riposte face à la Chine",
+      "r": "La Commission européenne a présenté des mesures pour réduire les dépendances extérieures de l'Union européenne face aux grandes puissances.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "f16ce4340d68",
+      "t": "Un « acte agressif » : le Maroc se défend d'être un cheval de Troie chinois",
+      "r": "Le Maroc se défend des critiques du commissaire européen au Commerce concernant les investissements du secteur automobile chinois dans le pays.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "227d7d786a90",
+      "t": "Or et ETF sur l’or : des fenêtres d’investissement rouvertes pour ces placements plombés par des paris à New York ?",
+      "r": "L'or a connu une baisse notable, influencé par les ventes sur le marché américain des produits dérivés selon des experts.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "f69ab3b45b09",
+      "t": "« Failles bénignes ou susceptibles de faire céder les digues » ? Les banques évaluent la gravité de la menace IA sur la cryptographie",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "6fda6ec6d422",
+      "t": "États-Unis: la Chambre adopte un budget transitoire, le Sénat sous pression pour éviter un \"shutdown\" samedi",
+      "r": "La Chambre des représentants américaine a adopté un budget provisoire pour éviter un shutdown, laissant le Sénat sous pression.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "97de79a29688",
+      "t": "Budget 2027 : \"Je pense que voter la censure est une erreur\", estime Harold Huwart, maire DVG de Nogent-le-Rotrou (Eure-et-Loir) et ancien député",
+      "r": "Le débat sur le projet de budget 2027 et le risque de censure suscite des divisions parmi les acteurs politiques et locaux.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "3fd241d4aa3d",
+      "t": "\"Il faut aussi que les retraites reflètent l’évolution des salaires\" : faut-il desindexer les retraites au nom du \"contrat entre les générations\" ?",
+      "r": "Un économiste aborde la question de la désindexation des retraites au regard de l'évolution des salaires et du pacte intergénérationnel.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "b5d66989a0bc",
+      "t": "Trente-quatre mille dollars peuvent-ils vous acheter un emploi décent en Chine ? Cette famille le pensait",
+      "r": "Des diplômés chinois ont perdu des dizaines de millions de dollars dans des arnaques au recrutement, selon une enquête de la BBC.",
+      "c": "desequilibres",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "5696d957a3ad",
+      "t": "«Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»",
+      "r": "Le PDG de Nvidia, Jensen Huang, a vu sa crédibilité mise en cause lors de son audition devant la commission du renseignement américaine.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "d8ab85d38430",
+      "t": "Accor nomme trois nouveaux directeurs généraux adjoints, sur fond de contestation de son PDG Sébastien Bazin",
+      "r": "Accor nomme trois nouveaux directeurs généraux adjoints dans un contexte de contestation de son PDG Sébastien Bazin par un fonds activiste.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "28161991c0ed",
+      "t": "Maladies rares, vaccins, neurologie… Sanofi fait le tri dans ses investissements en recherche et développement",
+      "r": "Sanofi entreprend une réorganisation de ses investissements en recherche et développement sous la direction de sa directrice générale.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "7b2acc2cbeee",
+      "t": "« Le modèle doit évoluer vers plus d’efficacité » : concernés par le recyclage, les éco-organismes sous le feu des critiques",
+      "r": "Les éco-organismes chargés du recyclage font face à des critiques sur leur modèle et sur l'efficacité des 3,4 milliards d'euros perçus.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "b7d5c8aa045a",
+      "t": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
+      "r": "Le Sénat a adopté en première lecture le projet de loi de finances 2027, laissant en suspens plusieurs mesures d'investissement immobilier.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "c4431d4db290",
+      "t": "« Doit-on se reposer sur la générosité de quelques individus pour financer l’école, l’université, l’hôpital ou la transition énergétique ? »",
+      "r": "Une tribune analyse le rôle des grandes fortunes et de leurs holdings patrimoniales dans le financement de projets d'intérêt général.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2026-12-09",
       "i": "729dd34905b7",
