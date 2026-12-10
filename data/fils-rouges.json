@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-10T00:31:44+01:00",
+  "mis_a_jour_le": "2026-12-10T20:35:41+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le Sénat a adopté en première lecture le projet de loi de finances pour 2027, fixant la trajectoire de déficit public à 5,1 % du PIB contre 5 % initialement prévus. Cette étape intervient alors que le gouvernement a fortement révisé à la baisse ses prévisions de croissance économique, compliquant la recherche de nouvelles économies. Le texte doit revenir devant l'Assemblée nationale, où un recours à l'article 49.3 de la Constitution par l'exécutif est envisagé. Les discussions politiques restent intenses face aux risques de dépôt ou de vote d'une motion de censure.",
+      "ou_en_est_on": "La commission mixte paritaire ayant échoué à bâtir un compromis, le texte revient devant l'Assemblée nationale où le gouvernement prépare un nouveau recours à l'article 49.3. Face à l'abaissement des prévisions de croissance, Sébastien Lecornu demande 4 milliards d'euros d'économies additionnelles pour maintenir la cible de déficit à 5 % en 2027. Parallèlement, le front politique et social se tend avec les pressions patronales contre la réforme de l'apport-cession et les menaces de censure brandies par les oppositions.",
       "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
@@ -1042,7 +1042,7 @@
         },
         {
           "date": "2026-12-10",
-          "resume": "Le Sénat a adopté en première lecture le projet de budget pour 2027 prévoyant un déficit à 5,1 % du PIB, dans un contexte de révision à la baisse des prévisions de croissance et avant un probable recours au 49.3 à l'Assemblée nationale.",
+          "resume": "Après l'échec de la commission mixte paritaire sur le budget 2027, le Premier ministre Sébastien Lecornu prépare un nouveau recours au 49.3 et réclame 4 milliards d'euros d'économies supplémentaires à ses ministres pour viser les 5 % de déficit, dans un contexte de contestation patronale sur l'apport-cession.",
           "liens": [
             {
               "titre": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
@@ -1063,6 +1063,11 @@
               "titre": "Budget 2027 : \"Je pense que voter la censure est une erreur\", estime Harold Huwart, maire DVG de Nogent-le-Rotrou (Eure-et-Loir) et ancien député",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/budget-2027-je-pense-que-voter-la-censure-est-une-erreur-estime-harold-huwart-maire-dvg-de-nogent-le-rotrou-eure-et-loir-et-ancien-depute_8322312.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "INFO BFMTV. 54 milliards d'euros ne suffiront pas: Sébastien Lecornu va réclamer ce vendredi 4 milliards d'économies supplémentaires à ses ministres",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/info-bfmtv-54-milliards-d-euros-ne-suffiront-pas-sebastien-lecornu-va-reclamer-ce-vendredi-4-milliards-d-economies-supplementaires-a-ses-ministres_AV-202612100673.html"
             }
           ]
         }
@@ -2456,8 +2461,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les candidats à l'élection présidentielle précisent leurs programmes économiques et institutionnels. David Lisnard propose ainsi le rétablissement de la taxe d'habitation pour financer les collectivités, tandis que Jean-Luc Mélenchon cible les grands groupes. Par ailleurs, des enquêtes d'opinion soulignent des paradoxes au sein de l'électorat, notamment le rejet par les sympathisants du Rassemblement national de la mesure de préférence nationale.",
-      "ou_en_est_on_maj_le": "2026-12-07",
+      "ou_en_est_on": "L'offre programmatique s'enrichit avec les propositions de Natacha Polony, qui défend l'encadrement des loyers et le fléchage de l'épargne au nom de la souveraineté, tandis que David Lisnard consolide sa ligne libérale et son approche des compétences européennes. Ces positionnements s'ajoutent aux projets déjà présentés pour l'industrie ou la fiscalité locale. Le débat électoral continue d'opposer des visions divergentes du rôle de l'État et de la régulation économique.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -2947,6 +2952,27 @@
               "url": "https://www.lopinion.fr/politique/les-electeurs-de-marine-le-pen-rejettent-la-preference-nationale-selon-une-etude"
             }
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "David Lisnard valorise sa ligne économique libérale et son projet européen alors que des sondages mesurent son potentiel, tandis que Natacha Polony précise un programme axé sur la souveraineté de l'État, l'encadrement des loyers et le fléchage de l'épargne.",
+          "liens": [
+            {
+              "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/"
+            },
+            {
+              "titre": "Le baiser empoisonné de Poutine à Le Pen et Mélenchon",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/le-baiser-empoisonne-de-poutine-a-le-pen-et-melenchon"
+            },
+            {
+              "titre": "Encadrement des loyers, épargne fléchée, suppression du bac... Natacha Polony dévoile son projet présidentiel",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/encadrement-des-loyers-epargne-flechee-suppression-du-bac-natacha-polony-devoile-son-projet-presidentiel"
+            }
+          ]
         }
       ]
     },
@@ -3138,8 +3164,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 s'enlisent, illustrées par le constat de blocage formulé à Rome entre les dirigeants italien et allemand. Après le refus par Paris et Berlin des coupes proposées sur la défense et l'espace, les divergences entre capitales demeurent très marquées. La perspective d'un accord avant l'échéance fixée au 31 décembre apparaît de plus en plus incertaine.",
-      "ou_en_est_on_maj_le": "2026-12-01",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel entrent dans une phase de grande incertitude après l'annulation de réunions qui devaient être décisives à Bruxelles. Déjà fragilisées par de profonds désaccords entre capitales, les discussions achoppent désormais sur les contraintes du calendrier électoral. L'obtention d'un compromis avant la fin de l'année s'éloigne davantage.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -3217,6 +3243,17 @@
               "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/3833403732067514/opinion-l-europe-ne-peut-pas-financer-son-avenir-avec-les-moyens-du-passe-par-sandro-gozi-depute-europeen-renew-europe"
             }
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "Les négociations budgétaires des Vingt-Sept entrent dans une phase de blocage complet après l'annulation de réunions qui devaient être décisives, sous la pression du calendrier électoral.",
+          "liens": [
+            {
+              "titre": "Psychodrame à Bruxelles : le budget européen torpillé par le calendrier électoral",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/psychodrame-a-bruxelles-le-budget-europeen-torpille-par-le-calendrier-electoral"
+            }
+          ]
         }
       ]
     },
@@ -3229,8 +3266,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "La gestion de l'épargne réglementée fait l'objet de critiques institutionnelles, la Cour des comptes appelant à un contrôle plus rigoureux du fléchage des 165 milliards d'euros du LDDS vers la transition écologique face aux manquements d'une partie des banques. Parallèlement, le débat sur l'équité fiscale ressurgit avec les révélations sur le niveau d'imposition quasi nul de certaines très grandes fortunes françaises. Les discussions restent ainsi partagées entre exigences d'optimisation de l'épargne des ménages et impératifs de justice fiscale.",
-      "ou_en_est_on_maj_le": "2026-12-04",
+      "ou_en_est_on": "Les débats sur l'épargne se déplacent sur le terrain fiscal avec l'examen au Sénat d'un alourdissement des prélèvements sur l'assurance-vie, qui suscite des craintes pour les classes moyennes. Cette piste s'ajoute aux tensions sur le ciblage des livrets réglementés et aux controverses sur le niveau d'imposition des grandes fortunes. La recherche de recettes fiscales pèse ainsi de plus en plus sur les arbitrages relatifs au patrimoine des ménages.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3435,6 +3472,17 @@
               "titre": "« Aucun contrôle n’est exercé par les régulateurs » : la moitié des banques ne respectent pas les obligations du LDDS",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/economie/aucun-controle-n-est-exerce-par-les-regulateurs-la-moitie-des-banques-ne-respectent-pas-les-obligations-du-ldds-20261203"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "Le Sénat examine une proposition de taxation de l'assurance-vie dans le cadre des débats budgétaires, suscitant des critiques sur le risque de pénaliser l'épargne des classes moyennes.",
+          "liens": [
+            {
+              "titre": "« Assurance vie : le Sénat veut taxer ceux que nous aimons »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/assurance-vie-le-senat-veut-taxer-ceux-que-nous-aimons"
             }
           ]
         }
@@ -4577,6 +4625,22 @@
               "url": "https://www.lefigaro.fr/societes/on-automatise-au-maximum-pour-etre-competitifs-dans-les-coulisses-de-la-seule-usine-de-fabrication-de-jeux-de-societe-de-france-20261206"
             }
           ]
+        },
+        {
+          "date": "2026-12-10",
+          "resume": "Le ministère de l'Économie poursuit le déploiement du programme ETIncelles pour accompagner 400 PME et résorber le déficit de la France en entreprises de taille intermédiaire.",
+          "liens": [
+            {
+              "titre": "ETIncelles, un programme pour accompagner 400 PME dans leur développement",
+              "source": "Ministère de l'Économie",
+              "url": "https://www.economie.gouv.fr/actualites/etincelles-un-programme-pour-accompagner-400-pme-dans-leur-developpement"
+            },
+            {
+              "titre": "Fonction publique, collectivités, « culture du résultat » : le big-bang libéral de l’Institut Montaigne",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/fonction-publique-collectivites-culture-du-resultat-le-big-bang-liberal-de-linstitut-montaigne"
+            }
+          ]
         }
       ]
     },
@@ -4591,8 +4655,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "La question de l'intelligence artificielle combine essor des applications industrielles, partenariats stratégiques en Europe et interrogations financières. Tandis que des acteurs comme OpenAI cherchent à accroître leurs revenus face d'importantes pertes et que les marchés réagissent aux incertitudes technologiques, des avertissements sont émis sur les risques d'une surchauffe des investissements. Parallèlement, de nouveaux déploiements de maintenance critique et des recrutements massifs illustrent la forte dynamique du secteur.",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "Si l'essor des usages s'illustre par l'investissement de 4 milliards d'euros de Mistral dans les data centers ou des tests militaires français, les inquiétudes sur la rentabilité s'accentuent. Des analyses pointent le risque d'un emballement fondé sur un endettement massif et des circuits de financement croisés entre géants de la tech. Parallèlement, les initiatives de contrôle souverain et de régulation se renforcent tant en France qu'au niveau européen.",
+      "ou_en_est_on_maj_le": "2026-12-10",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5578,7 +5642,7 @@
         },
         {
           "date": "2026-12-10",
-          "resume": "Le patron de Nvidia, Jensen Huang, a fait face aux critiques d'élus américains lors d'une audition parlementaire sur la Chine, tandis que Barack Obama a rappelé les avertissements formulés dès 2015 sur les périls de l'IA.",
+          "resume": "Entre déploiements industriels — comme l'investissement de Mistral dans les data centers ou l'embarquement d'IA sur un Mirage 2000D — et forte croissance du secteur, des alertes émergent sur l'endettement massif et les financements circulaires de la filière.",
           "liens": [
             {
               "titre": "«Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»",
@@ -5589,6 +5653,21 @@
               "titre": "«Si nous ne faisons rien dès maintenant, elle va détruire l’humanité» : Obama raconte comment Elon Musk l’avait alerté dès 2015 des dangers de l’IA",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/si-nous-ne-faisons-rien-des-maintenant-elle-va-detruire-l-humanite-obama-raconte-comment-elon-musk-l-avait-alerte-des-2015-des-dangers-de-l-ia-20261209"
+            },
+            {
+              "titre": "Derrière le craquement de la bulle de l’IA, une montagne de dettes",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/derriere-le-craquement-de-la-bulle-de-l-ia-une-montagne-de-dettes_10-12-2026"
+            },
+            {
+              "titre": "Croissance, marges, emploi : comment l’IA rebat les cartes du numérique français",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/3231071618534614/croissance-marges-emploi-comment-l-ia-rebat-les-cartes-du-numerique-francais"
+            },
+            {
+              "titre": "Vol d’un premier Mirage 2000D avec IA embarquée",
+              "source": "La Tribune",
+              "url": "https://air-cosmos.latribune.fr/article/innovation-technologies/5623701100475/vol-d-un-premier-mirage-200d-avec-ia-embarquee"
             }
           ]
         }

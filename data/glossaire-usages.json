@@ -173,114 +173,35 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "politique-europeenne-de-concurrence": [
+    "politique-monetaire": [
       {
         "date": "2026-12-10",
-        "id": "5e547440bbc3",
-        "titre": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "4b218d4461cd",
-        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "20a2b66b7aa3",
-        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "3bafa49ee210",
-        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "externalite": [
-      {
-        "date": "2026-12-10",
-        "id": "c7a54eda9338",
-        "titre": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "2447ba246151",
-        "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      }
-    ],
-    "croissance-economique": [
-      {
-        "date": "2026-12-10",
-        "id": "185bac250b2d",
-        "titre": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "7d2558e8332c",
-        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "d2440c21253d",
-        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "5e9b39d83381",
-        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
-        "source": "INSEE",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "0bc9ad3e079d",
-        "titre": "L’économie française en panne dans une Europe qui tient le choc",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "3b6b643ddb19",
-        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "id": "b2b087369603",
+        "titre": "Un \"grand jour pour la souveraineté européenne\" : un accord entre le Parlement et le Conseil ouvre la voie à la mise en place de l'euro numérique, alternative européenne à Visa et Mastercard",
         "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-15",
-        "id": "f9a756ec99e2",
-        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
-        "source": "Le Monde",
+        "date": "2026-12-10",
+        "id": "c9d115643c8f",
+        "titre": "La Fed relève ses taux et défie les pressions de Donald Trump",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-12",
-        "id": "6ba2e3320848",
-        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
-        "source": "La Tribune",
+        "date": "2026-10-29",
+        "id": "8130eddc625c",
+        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
+        "source": "Le Monde",
         "contexte": "Concept du jour"
-      },
+      }
+    ],
+    "avantage-comparatif": [
       {
-        "date": "2026-10-19",
-        "id": "beb98fa83f9b",
-        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
-        "source": "La Tribune",
+        "date": "2026-12-10",
+        "id": "0bf7a2273f73",
+        "titre": "Commerce : qu'est-ce que l'accord de libre-échange entre le Mercosur et l'Union européenne ?",
+        "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -430,6 +351,29 @@
         "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
         "source": "BFM Business",
         "contexte": "Concept du jour"
+      }
+    ],
+    "politique-europeenne-de-concurrence": [
+      {
+        "date": "2026-12-07",
+        "id": "4b218d4461cd",
+        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "20a2b66b7aa3",
+        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "3bafa49ee210",
+        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
       }
     ],
     "mesure-des-inegalites": [
@@ -922,6 +866,64 @@
         "contexte": "Top 5 du jour"
       }
     ],
+    "croissance-economique": [
+      {
+        "date": "2026-12-04",
+        "id": "7d2558e8332c",
+        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "d2440c21253d",
+        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "5e9b39d83381",
+        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
+        "source": "INSEE",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "0bc9ad3e079d",
+        "titre": "L’économie française en panne dans une Europe qui tient le choc",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "3b6b643ddb19",
+        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "f9a756ec99e2",
+        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "6ba2e3320848",
+        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "beb98fa83f9b",
+        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "politique-industrielle": [
       {
         "date": "2026-12-04",
@@ -992,6 +994,15 @@
         "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
+      }
+    ],
+    "externalite": [
+      {
+        "date": "2026-12-04",
+        "id": "2447ba246151",
+        "titre": "En Europe, le coût économique de l’été 2026, le plus chaud jamais observé, évalué à près de 112 milliards d’euros, la France est le pays le plus touché",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
       }
     ],
     "transition-energetique": [
@@ -1971,15 +1982,6 @@
         "titre": "Comment l’industrie allemande a changé de position face à la Chine",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-monetaire": [
-      {
-        "date": "2026-10-29",
-        "id": "8130eddc625c",
-        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
       }
     ],
     "bien-public": [

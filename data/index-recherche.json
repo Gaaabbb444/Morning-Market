@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-10T00:31:25+01:00",
+  "mis_a_jour_le": "2026-12-10T20:34:39+01:00",
   "entrees": [
     {
       "d": "2026-12-10",
@@ -22,30 +22,30 @@
     },
     {
       "d": "2026-12-10",
-      "i": "5e547440bbc3",
-      "t": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
-      "r": "Le groupe TF1 a ouvert des négociations exclusives en vue de racheter M6 pour créer un opérateur de streaming gratuit d'ici 2028, quatre ans après l'échec d'une précédente tentative. TF1 précise néanmoins qu'il n'existe aucune certitude quant à la conclusion de l'opération.",
-      "c": "entreprises",
-      "s": "Le Monde",
+      "i": "b2b087369603",
+      "t": "Un \"grand jour pour la souveraineté européenne\" : un accord entre le Parlement et le Conseil ouvre la voie à la mise en place de l'euro numérique, alternative européenne à Visa et Mastercard",
+      "r": "Un accord a été trouvé au sein de l’Union européenne, ouvrant la voie au lancement en 2029 de l’euro numérique, version électronique de la monnaie unique qui offrirait une alternative aux systèmes de paiement privés majoritairement américains.",
+      "c": "ue",
+      "s": "Toute l'Europe",
       "f": null
     },
     {
       "d": "2026-12-10",
-      "i": "c7a54eda9338",
-      "t": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
-      "r": "En France, le coût des catastrophes naturelles a atteint un niveau historique en 2026, avec des dommages liés à la sécheresse estimés entre 5,9 et 6,7 milliards d'euros pour les bâtiments et des dégâts d'inondations évalués à 1,3 milliard d'euros.",
-      "c": "desequilibres",
-      "s": "Le Monde",
+      "i": "0bf7a2273f73",
+      "t": "Commerce : qu'est-ce que l'accord de libre-échange entre le Mercosur et l'Union européenne ?",
+      "r": "Après plus de 25 ans de négociations, l’UE a franchi une étape décisive avec la signature de l’accord commercial avec les pays du Mercosur (Argentine, Brésil, Paraguay, Uruguay) le 17 janvier 2026, couvrant un cinquième de l’économie mondiale et plus de 700 millions de consommateurs.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
       "f": null
     },
     {
       "d": "2026-12-10",
-      "i": "185bac250b2d",
-      "t": "Croissance proche de zéro, déficit incontrôlable : la France en zone à risque",
-      "r": "Le gouvernement français a fortement révisé à la baisse ses prévisions de croissance économique retenues pour l'élaboration du budget 2027. Ce ralentissement contraint l'exécutif à rechercher de nouvelles sources d'économies budgétaires.",
-      "c": "croissance",
-      "s": "Le Figaro",
-      "f": "budget-2027"
+      "i": "c9d115643c8f",
+      "t": "La Fed relève ses taux et défie les pressions de Donald Trump",
+      "r": "La Fed relève ses taux de 0,25 point et annonce un nouveau tour de vis en 2027, à l’encontre des exigences de Donald Trump qui réclame un assouplissement monétaire.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
     },
     {
       "d": "2026-12-10",
@@ -63,6 +63,33 @@
       "r": "",
       "c": "croissance",
       "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "4c603f79badd",
+      "t": "Publication d’un rapport sur les enjeux économiques liés au changement climatique",
+      "r": "La direction générale du Trésor a remis un rapport au ministre de l'Économie détaillant les leviers publics et privés face au changement climatique.",
+      "c": "croissance",
+      "s": "Ministère de l'Économie",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "393763ac1eae",
+      "t": "Croissance, marges, emploi : comment l’IA rebat les cartes du numérique français",
+      "r": "Porté par l'intelligence artificielle, le numérique français prévoit une croissance de 3,5 % en 2026, tout en transformant ses modèles économiques.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "95a067ba9f7c",
+      "t": "Vol d’un premier Mirage 2000D avec IA embarquée",
+      "r": "Un premier vol d'essai d'un Mirage 2000D doté d'une intelligence artificielle a été réalisé dans le cadre du projet HypAIRion.",
+      "c": "croissance",
+      "s": "La Tribune",
       "f": "intelligence-artificielle"
     },
     {
@@ -94,6 +121,24 @@
     },
     {
       "d": "2026-12-10",
+      "i": "415b6b76c66e",
+      "t": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
+      "r": "La Commission européenne propose de renforcer les contrôles des petits colis importés via une nouvelle contribution financière.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "815c6ca5c2fd",
+      "t": "Sanofi, Nexans... Le rêve américain des entreprises françaises",
+      "r": "Des entreprises françaises s'implantent aux États-Unis pour se diversifier hors d'Europe, chercher des sources de croissance et améliorer leur valorisation.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
       "i": "227d7d786a90",
       "t": "Or et ETF sur l’or : des fenêtres d’investissement rouvertes pour ces placements plombés par des paris à New York ?",
       "r": "L'or a connu une baisse notable, influencé par les ventes sur le marché américain des produits dérivés selon des experts.",
@@ -108,6 +153,33 @@
       "r": "",
       "c": "finance",
       "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "7f21191a38a0",
+      "t": "Derrière le craquement de la bulle de l’IA, une montagne de dettes",
+      "r": "La course à l'intelligence artificielle s'appuie sur un endettement massif, des financements circulaires et des montages risqués.",
+      "c": "finance",
+      "s": "Alternatives Économiques",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "39d3d4b6b49e",
+      "t": "Banques : branle-bas de combat face à la menace imminente des IA sur le chiffrement des données",
+      "r": "Plusieurs institutions internationales somment les établissements financiers européens d'accélérer leur transition vers des normes post-quantiques face aux menaces sur le chiffrement.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "761879c29ef2",
+      "t": "Le cyber-risque est un risque pour l’économie démultiplié par l’IA ! En Bourse, la cybersécurité a du potentiel",
+      "r": "L'essor des agents d'intelligence artificielle multiplie les cyber-risques pour les entreprises, offrant des perspectives boursières favorables au secteur de la cybersécurité.",
+      "c": "finance",
+      "s": "Capital",
       "f": "intelligence-artificielle"
     },
     {
@@ -148,6 +220,60 @@
     },
     {
       "d": "2026-12-10",
+      "i": "4f9748675f9f",
+      "t": "INFO BFMTV. 54 milliards d'euros ne suffiront pas: Sébastien Lecornu va réclamer ce vendredi 4 milliards d'économies supplémentaires à ses ministres",
+      "r": "Face à la révision à baisse des prévisions de croissance, le Premier ministre réclame 4 milliards d'euros d'économies supplémentaires pour tenir l'objectif de déficit.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "711fc7ad7562",
+      "t": "Budget européen : après le report du sommet de la « dernière chance », l'inconnue Macron",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "65e8ced5fcf6",
+      "t": "\"Schengen militaire\" : un accord européen pour accélérer la mobilité des armées entre les États membres",
+      "r": "Le Conseil de l'UE et le Parlement européen ont conclu un accord provisoire pour faciliter la mobilité militaire au sein de l'Union.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "5ebd39dd9abf",
+      "t": "OPINION. « France-Allemagne : reconnaître nos différences, miser sur nos convergences », par Doris Birkhofer, présidente de la Chambre franco-allemande de commerce et d'industrie",
+      "r": "Malgré les doutes sur le couple franco-allemand, la présidente de la Chambre franco-allemande souligne la solidité des liens économiques et leur rôle pour la compétitivité européenne.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "90972393f74e",
+      "t": "Psychodrame à Bruxelles : le budget européen torpillé par le calendrier électoral",
+      "r": "Les négociations sur le budget européen se trouvent dans une zone de flou après l'annulation de réunions prévues.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "2d60cccea271",
+      "t": "Sur la concurrence et le commerce, le virage nécessaire de l’UE",
+      "r": "L'Union européenne cherche à placer ses instruments de lutte contre le dumping et les subventions abusives au cœur de sa politique pour prévenir les dépendances.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
       "i": "5696d957a3ad",
       "t": "«Il a perdu beaucoup de crédibilité» : Jensen Huang, le patron de Nvidia, pris au piège de ses «trous de mémoire»",
       "r": "Le PDG de Nvidia, Jensen Huang, a vu sa crédibilité mise en cause lors de son audition devant la commission du renseignement américaine.",
@@ -184,6 +310,15 @@
     },
     {
       "d": "2026-12-10",
+      "i": "45c0936a453f",
+      "t": "Nucléaire : EDF approuve le financement du « chantier industriel du siècle »",
+      "r": "Le conseil d'administration d'EDF a approuvé l'investissement pour les réacteurs EPR2, sous réserve du vote du budget et de l'accord de Bruxelles.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
       "i": "b7d5c8aa045a",
       "t": "Budget 2027 : LMNP, Jeanbrun, plus-values immobilières, ce que le vote final du Sénat laisse en suspens",
       "r": "Le Sénat a adopté en première lecture le projet de loi de finances 2027, laissant en suspens plusieurs mesures d'investissement immobilier.",
@@ -198,6 +333,33 @@
       "r": "Une tribune analyse le rôle des grandes fortunes et de leurs holdings patrimoniales dans le financement de projets d'intérêt général.",
       "c": "epargne",
       "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "1055401067d6",
+      "t": "« Assurance vie : le Sénat veut taxer ceux que nous aimons »",
+      "r": "Le Sénat envisage de taxer l'assurance-vie, soulevant des critiques sur l'impact de ce prélèvement pour les classes moyennes.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-10",
+      "i": "7aeda49aa191",
+      "t": "Héritage limité à cinq logements : ce que prévoit la proposition de loi de LFI",
+      "r": "Une proposition de loi de LFI vise à plafonner à cinq le nombre de logements transmis par héritage pour lutter contre la concentration immobilière.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-10",
+      "i": "c712f90819c1",
+      "t": "Les trois ingrédients de la « secret sauce » de Warren Buffett",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
       "f": null
     },
     {
