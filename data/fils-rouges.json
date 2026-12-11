@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-10T20:35:41+01:00",
+  "mis_a_jour_le": "2026-12-11T02:40:07+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1068,6 +1068,17 @@
               "titre": "INFO BFMTV. 54 milliards d'euros ne suffiront pas: Sébastien Lecornu va réclamer ce vendredi 4 milliards d'économies supplémentaires à ses ministres",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/info-bfmtv-54-milliards-d-euros-ne-suffiront-pas-sebastien-lecornu-va-reclamer-ce-vendredi-4-milliards-d-economies-supplementaires-a-ses-ministres_AV-202612100673.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Sébastien Lecornu confirme un durcissement de la copie budgétaire avec 4 milliards d'euros d'économies supplémentaires sur les dépenses de l'État pour écarter le risque de crise.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : Sébastien Lecornu annonce quatre milliards d’euros d’effort supplémentaire",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/budget-2027-sebastien-lecornu-annonce-quatre-milliards-deuros-deffort-supplementaire"
             }
           ]
         }
