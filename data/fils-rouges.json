@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-11T02:40:07+01:00",
+  "mis_a_jour_le": "2026-12-11T21:43:49+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "La commission mixte paritaire ayant échoué à bâtir un compromis, le texte revient devant l'Assemblée nationale où le gouvernement prépare un nouveau recours à l'article 49.3. Face à l'abaissement des prévisions de croissance, Sébastien Lecornu demande 4 milliards d'euros d'économies additionnelles pour maintenir la cible de déficit à 5 % en 2027. Parallèlement, le front politique et social se tend avec les pressions patronales contre la réforme de l'apport-cession et les menaces de censure brandies par les oppositions.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "Le gouvernement a franchi une étape décisive en recourant à l'article 49.3 sur la partie recettes des projets de loi de finances et de financement de la Sécurité sociale. Pour maintenir l'objectif de déficit à 5 %, la copie intègre un alourdissement de 700 millions d'euros de la surtaxe sur les grandes entreprises et des hausses de cotisations sociales. L'exécutif a surmonté de premières motions de censure et évite le renversement grâce au refus du Rassemblement national de voter la censure après avoir obtenu des concessions. L'examen des textes et de nouvelles motions se poursuivront toutefois la semaine suivante à l'Assemblée nationale.",
+      "ou_en_est_on_maj_le": "2026-12-11",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1073,12 +1073,32 @@
         },
         {
           "date": "2026-12-11",
-          "resume": "Sébastien Lecornu confirme un durcissement de la copie budgétaire avec 4 milliards d'euros d'économies supplémentaires sur les dépenses de l'État pour écarter le risque de crise.",
+          "resume": "Sébastien Lecornu engage la responsabilité du gouvernement via l'article 49.3 sur les volets recettes de l'État et de la Sécurité sociale, intégrant 700 millions d'euros de surtaxe sur les grandes entreprises et une hausse de la CSG sur le chômage, tandis que le RN annonce ne pas voter la censure.",
           "liens": [
             {
               "titre": "Budget 2027 : Sébastien Lecornu annonce quatre milliards d’euros d’effort supplémentaire",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/budget-2027-sebastien-lecornu-annonce-quatre-milliards-deuros-deffort-supplementaire"
+            },
+            {
+              "titre": "Budget 2027 : la valse des 49.3 se poursuit, le gouvernement engage désormais sa responsabilité sur la partie recettes du projet de loi de finances",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
+            },
+            {
+              "titre": "Budget 2027 : les grandes entreprises mises à contribution pour réduire le déficit",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/61154684691349/budget-2027-les-grandes-entreprises-mises-a-contribution-pour-reduire-le-deficit"
+            },
+            {
+              "titre": "Des « victoires importantes » : pourquoi le RN ne censurera pas le gouvernement",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/des-victoires-importantes-pourquoi-le-rn-ne-censurera-pas-le-gouvernement"
+            },
+            {
+              "titre": "Budget de la Sécurité sociale : le gouvernement augmente la CSG sur les allocations chômage",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/budget-de-la-securite-sociale-le-gouvernement-augmente-la-csg-sur-les-allocations-chomage"
             }
           ]
         }
@@ -1541,8 +1561,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "La crise dans le détroit d'Ormuz persiste avec de nouvelles attaques de pétroliers au large des Émirats dans le golfe d'Oman, faisant peser un risque continu sur le transit et l'approvisionnement énergétique mondial. Sur le front des carburants en France, les prix à la pompe bénéficient encore des baisses récentes, mais l'incertitude géopolitique demeure très forte.",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "Après une contraction de 5 millions de barils par jour en 2026 liée aux perturbations géopolitiques au Moyen-Orient, l'Agence internationale de l'énergie anticipe un redressement de la production mondiale pour 2027. Les tensions sécuritaires dans les détroits stratégiques continuent néanmoins de faire peser une incertitude sur la régularité des flux. Sur le marché, l'équilibre entre détente sur les cours et contraintes d'approvisionnement demeure fragile.",
+      "ou_en_est_on_maj_le": "2026-12-11",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2017,6 +2037,17 @@
               "url": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/123572849186114/conflit-au-moyen-orient-trois-petroliers-attaques-au-large-des-emirats"
             }
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Alors que la production mondiale de pétrole a reculé de 5 millions de barils par jour en 2026 sous l'effet des tensions au Moyen-Orient, l'Agence internationale de l'énergie prévoit un rebond de l'offre en 2027.",
+          "liens": [
+            {
+              "titre": "Pétrole : après une baisse en 2026, l’offre mondiale devrait fortement rebondir en 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/petrole-apres-une-baisse-en-2026-l-offre-mondiale-devrait-fortement-rebondir-en-2027-20261211"
+            }
+          ]
         }
       ]
     },
@@ -2258,8 +2289,8 @@
         "mondialisation",
         "ue"
       ],
-      "ou_en_est_on": "Au-delà des débats financiers sur l'aide à Kiev et la reconstruction, les pays européens poursuivent le durcissement des restrictions directes à l'encontre de la Russie. La France a ainsi annoncé la réduction de moitié des visas touristiques accordés aux citoyens russes et un contrôle accru de leurs diplomates dans Schengen. Ces mesures répondent aux craintes exprimées par plusieurs partenaires européens concernant les risques d'ingérence et d'actes hybrides.",
-      "ou_en_est_on_maj_le": "2026-12-05",
+      "ou_en_est_on": "L'Union européenne a approuvé un 22e paquet de sanctions visant Moscou, qui accentue les contraintes dans les domaines de l'énergie, de la finance et les conditions de déplacement, tout en prorogeant pour trois ans les mesures en vigueur. Cette initiative consolide le cadre restrictif communautaire, en complément des décisions bilatérales comme la réduction des visas par la France. Les tensions persistent toutefois entre partenaires européens quant aux modalités du financement à long terme de l'aide à Kiev.",
+      "ou_en_est_on_maj_le": "2026-12-11",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2458,6 +2489,17 @@
               "titre": "Tourisme : Jean-Noël Barrot annonce baisser de moitié le nombre de visas touristiques octroyés aux Russes",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Les pays de l'Union européenne ont adopté un 22e paquet de sanctions contre la Russie, renforçant les restrictions dans l'énergie, la finance et les voyages tout en prolongeant de trois ans les sanctions existantes.",
+          "liens": [
+            {
+              "titre": "L’Union européenne adopte un 22e paquet de sanctions contre la Russie et prolonge de trois ans celles existantes",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-union-europeenne-adopte-un-22e-paquet-de-sanctions-contre-la-russie-et-prolonge-de-trois-ans-celles-existantes_AD-202612110655.html"
             }
           ]
         }
@@ -3175,8 +3217,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel entrent dans une phase de grande incertitude après l'annulation de réunions qui devaient être décisives à Bruxelles. Déjà fragilisées par de profonds désaccords entre capitales, les discussions achoppent désormais sur les contraintes du calendrier électoral. L'obtention d'un compromis avant la fin de l'année s'éloigne davantage.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 sont officiellement ajournées après la décision du président du Conseil européen de décaler le sommet prévu à la seconde moitié de janvier. Ce report surprise pousse Emmanuel Macron à revoir son calendrier, alors qu'il refusait initialement de prolonger les discussions au-delà du 31 décembre. L'obtention d'un consensus entre les Vingt-Sept se heurte à de profondes divergences entre États membres, accentuées par les agendas politiques nationaux.",
+      "ou_en_est_on_maj_le": "2026-12-11",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -3265,6 +3307,22 @@
               "url": "https://www.lopinion.fr/international/psychodrame-a-bruxelles-le-budget-europeen-torpille-par-le-calendrier-electoral"
             }
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Le président du Conseil européen António Costa reporte à la mi-janvier le sommet sur le cadre financier pluriannuel, contraignant Emmanuel Macron à négocier le budget européen après la date butoir initiale du 31 décembre.",
+          "liens": [
+            {
+              "titre": "Emmanuel Macron se résout à négocier le budget européen en janvier",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/emmanuel-macron-se-resout-a-negocier-le-budget-europeen-en-janvier"
+            },
+            {
+              "titre": "Budget 2028-2034 de l'UE : le report du Conseil européen ravive les incertitudes sur un accord entre les Vingt-Sept",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/institutions/budget-2028-2034-de-l-ue-le-report-du-conseil-europeen-ravive-les-incertitudes-sur-un-accord-entre-les-vingt-sept/"
+            }
+          ]
         }
       ]
     },
@@ -3277,8 +3335,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "Les débats sur l'épargne se déplacent sur le terrain fiscal avec l'examen au Sénat d'un alourdissement des prélèvements sur l'assurance-vie, qui suscite des craintes pour les classes moyennes. Cette piste s'ajoute aux tensions sur le ciblage des livrets réglementés et aux controverses sur le niveau d'imposition des grandes fortunes. La recherche de recettes fiscales pèse ainsi de plus en plus sur les arbitrages relatifs au patrimoine des ménages.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "En marge des discussions budgétaires, le chef du gouvernement propose un relèvement du plafond d'exonération fiscale sur les donations familiales. Cette mesure vise à faciliter la circulation du capital entre générations et à stimuler l'activité du marché immobilier. Elle intervient dans un climat de vifs arbitrages patrimoniaux, marqués parallèlement par l'examen au Sénat d'une hausse de la fiscalité sur l'assurance-vie et le fléchage accru des livrets réglementés.",
+      "ou_en_est_on_maj_le": "2026-12-11",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3494,6 +3552,17 @@
               "titre": "« Assurance vie : le Sénat veut taxer ceux que nous aimons »",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/assurance-vie-le-senat-veut-taxer-ceux-que-nous-aimons"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Le Premier ministre Sébastien Lecornu propose d'augmenter le plafond des dons familiaux exonérés d'impôt afin d'encourager la transmission patrimoniale et de soutenir le secteur immobilier.",
+          "liens": [
+            {
+              "titre": "Héritage : Sébastien Lecornu propose de relever le plafond des dons familiaux exonérés d'impôt",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/heritage-sebastien-lecornu-releve-le-plafond-des-dons-familiaux-exoneres-dimpot"
             }
           ]
         }
@@ -5681,6 +5750,22 @@
               "url": "https://air-cosmos.latribune.fr/article/innovation-technologies/5623701100475/vol-d-un-premier-mirage-200d-avec-ia-embarquee"
             }
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Le gel de 18 projets de data centers au Texas et le projet de Goldman Sachs de réduire de 10 % ses recrutements de jeunes banquiers illustrent à la fois les incertitudes de financement des infrastructures et les gains de productivité attendus de l'IA.",
+          "liens": [
+            {
+              "titre": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/fini-les-recrutements-et-les-stages-pour-les-jeunes-diplomes-goldman-sachs-pourrait-reduire-ses-embauches-face-aux-gains-de-productivite-permis-par-l-ia_AN-202612110807.html"
+            },
+            {
+              "titre": "IA : au Texas, le gel de 18 projets de data centers ravive les craintes du secteur",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/ia-au-texas-le-gel-de-18-projets-de-data-centers-ravive-les-craintes-du-secteur"
+            }
+          ]
         }
       ]
     },
@@ -5857,6 +5942,17 @@
               "titre": "\"La retraite par capitalisation n'est pas un tabou\"",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/video-la-retraite-par-capitalisation-n-est-pas-un-tabou_VN-202612070418.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "resume": "Une proposition parlementaire suggère de porter la durée du travail à 36 heures hebdomadaires pour financer un complément de pension par capitalisation.",
+          "liens": [
+            {
+              "titre": "Les Français seraient-ils prêts à travailler 36 heures par semaine pour augmenter leur retraite ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/retraite/les-francais-seraient-ils-prets-a-travailler-36h-par-semaine-pour-augmenter-leur-retraite_8325309.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

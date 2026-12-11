@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-11T02:39:17+01:00",
+  "mis_a_jour_le": "2026-12-11T21:43:32+01:00",
   "entrees": [
     {
       "d": "2026-12-11",
@@ -9,6 +9,15 @@
       "r": "Le Premier ministre Sébastien Lecornu a annoncé un effort budgétaire supplémentaire de 4 milliards d'euros pour le budget 2027. L'effort total prévu atteindra 58 milliards d'euros, contre 54 milliards initialement fixés, via une réduction des dépenses de l'État.",
       "c": "desequilibres",
       "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "0f6a603d93b6",
+      "t": "Budget 2027 : la valse des 49.3 se poursuit, le gouvernement engage désormais sa responsabilité sur la partie recettes du projet de loi de finances",
+      "r": "Après le rejet de deux motions de censure de la gauche réunissant 125 et 172 voix, le gouvernement de Sébastien Lecornu a engagé sa responsabilité via l'article 49.3 sur le volet recettes du budget de l'État et de la Sécurité sociale pour 2027.",
+      "c": "desequilibres",
+      "s": "Toute l'Europe",
       "f": "budget-2027"
     },
     {
@@ -31,20 +40,146 @@
     },
     {
       "d": "2026-12-11",
-      "i": "c10f545a6aae",
-      "t": "Des automobilistes surfacturés jusqu'à 12 pence par litre d'essence dans des zones « sources de tensions »",
-      "r": "L'autorité de la concurrence indique que les stations-service pratiquent des prix plus élevés dans les zones caractérisées par une faible concurrence.",
-      "c": "entreprises",
-      "s": "BBC",
-      "f": null
-    },
-    {
-      "d": "2026-12-11",
       "i": "ab3edd023f43",
       "t": "\"Je vais aller au lit dans un vrai matelas\" : le témoignage de Dominique, passée de l'errance à un camping-car suite à la diffusion d'un reportage",
       "r": "Selon les données de l'INSEE rapportées par franceinfo, la France comptait 343 000 personnes sans domicile en 2025.",
       "c": "desequilibres",
       "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "8510c26763ab",
+      "t": "Penly devient une « véritable installation nucléaire » après le feu vert de l’Autorité de sûreté nucléaire",
+      "r": "Le site de Penly obtient un avis favorable de l'Autorité de sûreté nucléaire pour accueillir les deux premiers réacteurs EPR2.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "ea075c1e9090",
+      "t": "Pétrole : après une baisse en 2026, l’offre mondiale devrait fortement rebondir en 2027",
+      "r": "Après une chute de la production de pétrole en 2026 liée aux conflits au Moyen-Orient, l'Agence internationale de l'énergie anticipe un rebond de l'offre en 2027.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "cde885dc7ea0",
+      "t": "Airbus sauvera-t-il la croissance française au T4 ?",
+      "r": "L'évolution de l'activité d'Airbus pourrait jouer un rôle déterminant dans le chiffre de la croissance française au quatrième trimestre.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "a6366731e98e",
+      "t": "IA : au Texas, le gel de 18 projets de data centers ravive les craintes du secteur",
+      "r": "Le gel de 18 projets de data centers au Texas met en lumière les doutes du secteur sur le financement des infrastructures liées à l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "220b87c612fb",
+      "t": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+      "r": "Selon l'OCDE, l'utilisation de l'intelligence artificielle par les cadres dans les économies avancées peine à décoller pour des tâches essentielles.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "a6e93ef82620",
+      "t": "L’Union européenne adopte un 22e paquet de sanctions contre la Russie et prolonge de trois ans celles existantes",
+      "r": "L'Union européenne a adopté un 22e paquet de sanctions contre la Russie, renforçant les restrictions dans l'énergie, la finance et les conditions de voyage.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "6afb915ea346",
+      "t": "« Nous ne pouvons pas laisser le gouvernement communiste détruire notre industrie » : aux États-Unis, une loi pour interdire les voitures chinoises",
+      "r": "La Chambre des représentants américaine a adopté à l'unanimité un texte interdisant les véhicules chinois jusqu'en 2042 pour des raisons de sécurité nationale et de protection industrielle.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "0b0a1b538fe7",
+      "t": "Pascal Lamy : « La démondialisation de la Chine m'inquiète »",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "8d6d3f1ab459",
+      "t": "Climat : comment fonctionne la \"taxe carbone\" aux frontières de l'Union européenne ?",
+      "r": "Le mécanisme d'ajustement carbone aux frontières (MACF) de l'Union européenne est entré dans sa phase définitive le 1er janvier 2026.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "6345bec0a8cb",
+      "t": "Les députés américains adoptent un vaste plan d'aide aux agriculteurs, sur fond de hausse des coûts et de tensions économiques",
+      "r": "Les députés américains adoptent un vaste plan d'aide pour les agriculteurs et des subventions face aux tensions économiques et à la hausse des coûts.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "51211daafa3d",
+      "t": "Le prix du pétrole chute au plus bas depuis le mois d'août sur fond d'espoirs de paix dans le conflit entre les États-Unis et l'Iran",
+      "r": "Les prix de référence du pétrole baissent après des événements aux États-Unis et en Israël suscitant l'espoir d'une détente des hostilités au Moyen-Orient.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "4037c742b9f6",
+      "t": "CAC 40 : la Bourse de Paris rouge vif après le plongeon du Nasdaq, les taux de la Fed et de la BCE mal orientés",
+      "r": "Le CAC 40 chute de 2% en raison du recul mondial des valeurs technologiques et de la politique restrictive des banques centrales.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "85bdf29d61bd",
+      "t": "Donald Trump reproche à la stratégie «insensée» de la Fed d’avoir fait chuter la Bourse",
+      "r": "Donald Trump critique vivement la stratégie de taux d'intérêt de la Réserve fédérale, qu'il accuse d'avoir provoqué une forte baisse du marché boursier.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "62c66537bb65",
+      "t": "Le stress sur l'IA et les hausses de taux font flancher les Bourses d'Asie",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "633d4977bcff",
+      "t": "La chute des valeurs liées à l'IA crée des opportunités dans le secteur de l'uranium",
+      "r": "Le recul des titres liés au combustible nucléaire dans le sillage de la technologie offre des opportunités d'investissement malgré une demande à long terme robuste.",
+      "c": "finance",
+      "s": "L'Opinion",
       "f": null
     },
     {
@@ -58,11 +193,173 @@
     },
     {
       "d": "2026-12-11",
+      "i": "27e4e31cc84a",
+      "t": "Budget 2027 : les grandes entreprises mises à contribution pour réduire le déficit",
+      "r": "Le gouvernement prévoit d'alourdir de 700 millions d'euros la surtaxe sur les bénéfices des grandes entreprises afin de ramener le déficit public à 5% en 2027.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "34298e416382",
+      "t": "\"Ceux qui croient en leur chance à l'élection présidentielle n'ont pas intérêt à avoir une censure\": malgré la non-censure du RN, David Amiel appelle à la prudence",
+      "r": "Malgré la non-censure annoncée par le RN, le ministre des Comptes publics David Amiel appelle à la prudence quant à l'adoption du budget avant la présidentielle.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "0e39edcf6a9c",
+      "t": "Des « victoires importantes » : pourquoi le RN ne censurera pas le gouvernement",
+      "r": "Le groupe Rassemblement national ne votera pas la censure du gouvernement après avoir obtenu des concessions sur le budget 2027.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "946e84835723",
+      "t": "LMNP, Jeanbrun, PTZ : ce que le gouvernement retient dans le budget 2027 après le 49.3",
+      "r": "Le gouvernement a recours à l'article 49.3 pour faire adopter la partie recettes du projet de loi de finances, incluant des mesures pour l'immobilier.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "1437b421819b",
+      "t": "Emmanuel Macron se résout à négocier le budget européen en janvier",
+      "r": "Le président français Emmanuel Macron se résout à négocier le budget européen en janvier après le report surprise du sommet prévu à Bruxelles.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "e75fc09fcc91",
+      "t": "Budget 2028-2034 de l'UE : le report du Conseil européen ravive les incertitudes sur un accord entre les Vingt-Sept",
+      "r": "Le président du Conseil européen a reporté à la seconde moitié de janvier les discussions sur le cadre financier pluriannuel de l'UE.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "700cfe639b47",
+      "t": "Euro numérique : pourra-t-on encore payer en espèces et à quoi servira cette nouvelle monnaie ?",
+      "r": "Les États membres et le Parlement européen se sont accordés sur le cadre juridique de l'euro numérique, nouveau moyen de paiement de la BCE.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "5f86ef708137",
+      "t": "Le vapotage bientôt taxé dans toute l’Europe",
+      "r": "Les ministres des Finances de l'Union européenne ont approuvé l'harmonisation de la fiscalité du tabac et son extension au vapotage à partir de juillet 2028.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "ca4d80dad1fd",
+      "t": "L'économie européenne et l'euro",
+      "r": "Avec un PIB de 18 219 milliards d'euros en 2025, l'Union européenne demeure la deuxième puissance économique mondiale selon la Banque mondiale.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
       "i": "31814a157700",
       "t": "Le déraillement, sans victimes, d’une rame d’essai d’un train Oxygène, près de Montauban, menace le lancement de ces nouveaux Intercités",
       "r": "Le déraillement d'une rame d'essai de train Oxygène menace le calendrier de lancement de ces nouveaux Intercités prévus pour l'été 2027.",
       "c": "entreprises",
       "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "996044421683",
+      "t": "Le gigachantier des aéroports de Paris est lancé : 10 milliards d’euros d’investissement, 300 contrats, huit ans de travaux",
+      "r": "Le Groupe ADP a lancé un programme d'investissement de 10 milliards d'euros sur huit ans pour étendre les capacités des aéroports de Roissy et Orly.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "14b278a00a24",
+      "t": "Même à Wall Street les diplômés des meilleures écoles ne sont plus à l’abri de l’IA: Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers",
+      "r": "Goldman Sachs envisage de réduire de 10% ses embauches de jeunes banquiers en raison des gains de productivité permis par l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "9f40f3826ee3",
+      "t": "«On va les afficher» : E.Leclerc a-t-il le droit de dévoiler le Nutri-Score des produits à la place des marques ?",
+      "r": "L'enseigne E.Leclerc a décidé d'afficher directement les Nutri-Score des produits alimentaires sur son site internet, devançant ainsi certains industriels récalcitrants.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "929957db75f4",
+      "t": "Dans le Nord, la liquidation de CBA Meubles, symbole de la crise du marché de l’ameublement",
+      "r": "Le tribunal de commerce de Lille a prononcé la liquidation judiciaire de CBA Meubles, entraînant le licenciement de ses 290 salariés.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "866b3b5d707a",
+      "t": "Héritage : Sébastien Lecornu propose de relever le plafond des dons familiaux exonérés d'impôt",
+      "r": "Le Premier ministre propose de relever le plafond des dons familiaux exonérés d'impôt pour faciliter la transmission de patrimoine et relancer le marché immobilier.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "7298ea199a82",
+      "t": "700.000 ménages de retraités non-imposables risquent de payer des impôts avec le rabot de l’abattement de 10%: le gouvernement a trouvé une astuce pour les épargner",
+      "r": "Le gouvernement envisage une mesure transitoire pour épargner 700 000 ménages de retraités non imposables face à la baisse de l'abattement fiscal de 10%.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "54e332ee5f1d",
+      "t": "Placement : pourquoi la déconfiture du bitcoin inquiète autant",
+      "r": "Les progrès de l'intelligence artificielle interrogent la sécurité du bitcoin, dont le cours chute de 65 % en un an.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-11",
+      "i": "bee8d2793046",
+      "t": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+      "r": "La dirigeante du Rassemblement national a dévoilé son programme bancaire, promettant de baisser drastiquement les frais pour les épargnants, malgré des mesures potentiellement contestées.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-11",
+      "i": "adc08a7418f3",
+      "t": "Catastrophes naturelles et immobilier : la hausse inéluctable des tarifs d’assurance",
+      "r": "Les aléas climatiques ont coûté 7,3 milliards d'euros en 2026 en France, nécessitant une hausse des cotisations pour préserver le régime CatNat.",
+      "c": "epargne",
+      "s": "L'Opinion",
       "f": null
     },
     {
