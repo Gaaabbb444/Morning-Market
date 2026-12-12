@@ -1,7 +1,16 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12T02:36:42+01:00",
+  "mis_a_jour_le": "2026-12-12T20:29:26+01:00",
   "entrees": [
+    {
+      "d": "2026-12-12",
+      "i": "22f110538393",
+      "t": "Etats-Unis : le Congrès adopte un budget et évite la paralysie avant Noël",
+      "r": "Le Sénat américain a voté un texte budgétaire à quelques heures de l'échéance de minuit, écartant ainsi le risque d'un arrêt de fonctionnement des administrations fédérales avant Noël.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": null
+    },
     {
       "d": "2026-12-12",
       "i": "8a00c1b1954f",
@@ -40,11 +49,47 @@
     },
     {
       "d": "2026-12-12",
-      "i": "722cc747bc2b",
-      "t": "Avec le rachat du Groupe Sud Ouest, le belge Rossel change de dimension sur le marché de la presse",
-      "r": "L'éditeur de presse belge Rossel a acquis le Groupe Sud Ouest en France après avoir absorbé son concurrent IPM en Belgique.",
-      "c": "entreprises",
-      "s": "Le Figaro",
+      "i": "d6eb74a4b66b",
+      "t": "Guerre en Ukraine : selon Trump, Poutine aurait accepté deux cessez-le-feu pour les fêtes de Noël et du Nouvel An",
+      "r": "Selon Washington, Vladimir Poutine aurait accepté des cessez-le-feu pour les fêtes, tandis que les besoins sécuritaires de l'Ukraine sont estimés à 900 milliards de dollars sur dix ans.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "d1c6b12467a2",
+      "t": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+      "r": "Selon Jean Pisani-Ferry, les candidats à l'élection présidentielle de 2027 s'accordent sur la neutralité climatique mais divergent sur les moyens.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "e8a161207a6f",
+      "t": "Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge",
+      "r": "Le secteur de l'intelligence artificielle aux États-Unis fait face à des tensions, marquées par le ralentissement de centres de données et des risques de défaut.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "ac5cadf6c110",
+      "t": "En France, la difficile course aux petits réacteurs nucléaires",
+      "r": "L'exécutif français mise sur cinq projets de petits réacteurs nucléaires, qui doivent surmonter d'importants obstacles techniques et financiers.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "425dcfe00ce0",
+      "t": "L'AfD ne veut plus délivrer de nouveaux permis pour les éoliennes: les entreprises du secteur suspendent des projets à plusieurs millions d'euros après la victoire du parti d'extrême-droite en Saxe-Anhalt",
+      "r": "En Saxe-Anhalt, l'AfD s'engage à ne plus délivrer de permis pour les éoliennes, entraînant la suspension de projets par les entreprises.",
+      "c": "croissance",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -54,6 +99,87 @@
       "r": "Les décorations de Noël font face à l'essor de la fast déco, portée par les géants du discount proposant des prix bas et une qualité médiocre.",
       "c": "mondialisation",
       "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "5dd3c6564347",
+      "t": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+      "r": "Les États-Unis durcissent leurs règles d'exportation de technologies quantiques à partir du 15 décembre pour des raisons de sécurité nationale.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "25d25ef31120",
+      "t": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+      "r": "Le Brésil émet des « Panda bonds » en yuans afin de réduire sa dépendance financière vis-à-vis des États-Unis.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "e5fee216b12b",
+      "t": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+      "r": "Mark Carney et Narendra Modi s'apprêtent à signer un accord de libre-échange pour parachever la réconciliation entre le Canada et l'Inde après une crise diplomatique.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "44f6536b3678",
+      "t": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+      "r": "Les restrictions de l'administration américaine sur les centres de données en Asie du Sud-Est ralentissent l'essor de ce secteur en surchauffe.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "85baf6f74321",
+      "t": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+      "r": "L'économiste Jamal Bouoiyour analyse le paradoxe du bitcoin, contraint de s'appuyer sur des institutions qu'il rejetait.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "345f28c67bd0",
+      "t": "CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum",
+      "r": "Le marché boursier reflète des tensions liées aux craintes entourant la politique de la Réserve fédérale et le secteur de l'intelligence artificielle.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "b5c08fcbb3af",
+      "t": "Actions, crédit, matières premières… Cette tempête qui balaye les marchés mondiaux",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "e64191d2e05a",
+      "t": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+      "r": "L'économiste Nicolas Dufrêne estime dans une tribune que la bulle du bitcoin a éclaté en raison d'une plus-value économique et sociale nulle.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "2c3874bdf33d",
+      "t": "Banques en ligne, l’âge de la maturité",
+      "r": "Face à la concurrence, les banques en ligne font le pari d'offres plus haut de gamme et payantes pour se positionner sur le marché.",
+      "c": "finance",
+      "s": "Le Monde",
       "f": null
     },
     {
@@ -76,6 +202,42 @@
     },
     {
       "d": "2026-12-12",
+      "i": "b9906bf427fa",
+      "t": "Belgique : le roi accepte la démission du Premier ministre Bart de Wever sur fond de crise budgétaire",
+      "r": "Le roi de Belgique a accepté la démission du Premier ministre Bart De Wever à la suite d'un échec sur les négociations budgétaires.",
+      "c": "desequilibres",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "fe150759a3a7",
+      "t": "Budget 2027 et révision de la croissance à la baisse : vers un dérapage accru des déficits publics ?",
+      "r": "Des économistes débattent des conséquences d'une révision de la croissance à la baisse sur le budget 2027 et les déficits publics.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "52fcdbd1d688",
+      "t": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+      "r": "Le président de la Mutualité française critique la surtaxe sur les complémentaires santé prévue dans le projet de loi de financement de la Sécurité sociale pour 2027.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "cfb6a844f795",
+      "t": "UE : les négociations pour la réforme du marché du carbone ont échoué",
+      "r": "Les ministres de l'Union européenne ont échoué à se mettre d'accord sur la réforme du marché du carbone, reportant les négociations à 2027.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
       "i": "826399ed1cf0",
       "t": "Nouvelles armes, hausse de la production : le plan ambitieux du missilier européen MBDA",
       "r": "Le missilier européen MBDA souhaite lancer de nouvelles armes, accroître sa production et faire évoluer son modèle de coopération.",
@@ -90,6 +252,78 @@
       "r": "Le réalisateur James Cameron a conclu un accord d'exclusivité avec David Ellison pour rejoindre Skydance-Paramount-Warner.",
       "c": "entreprises",
       "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "c99ae1127bbd",
+      "t": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+      "r": "La direction générale du Trésor a été victime d'une cyberattaque exploitant une faille Microsoft, après des manquements relevés à la DGFiP.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "71129802d829",
+      "t": "Cyberattaques : Donald Trump somme les administrations d'évaluer les risques en 90 jours",
+      "r": "La Maison Blanche donne 90 jours aux administrations fédérales pour évaluer les risques de piratage liés à l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "fcd60569bb98",
+      "t": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir",
+      "r": "La filière viticole fait face à une baisse des ventes et demande à l'État un report de ses prêts bancaires.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "53a122269a24",
+      "t": "L’assurance-vie va-t-elle conserver ses avantages en termes de succession ?",
+      "r": "L'assurance-vie fait l'objet d'une attention accrue des pouvoirs publics concernant ses avantages en matière de succession et ses abattements fiscaux.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "fa0458ad0332",
+      "t": "\"La tendance ne va pas s'inverser\" : pourquoi les tarifs des assurances habitation vont continuer à flamber sous l'effet du réchauffement climatique",
+      "r": "Les tarifs des assurances habitation devraient continuer à augmenter de 5 % à 7 % en 2027 sous l'effet du réchauffement climatique.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "05f030ea7a48",
+      "t": "Crédit immobilier : sans CDI, avec peu d'apport ou seul, les banques prêtent encore",
+      "r": "Malgré un emploi précaire ou un apport limité, l'obtention d'un crédit immobilier reste possible auprès des banques selon certaines conditions.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "94157c705b27",
+      "t": "Les 4 bonnes décisions fiscales à prendre avant la fin de l’année",
+      "r": "Le mois de décembre constitue la dernière période pour réaliser des arbitrages fiscaux et réduire le montant de ses futurs impôts.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "ac41fd0c3f28",
+      "t": "Prix de l'immobilier élevés : quels leviers pour acheter moins cher ?",
+      "r": "Face au ralentissement de l'activité et à la hausse des taux d'intérêt, plusieurs pistes sont étudiées pour réduire les coûts d'achat immobilier.",
+      "c": "epargne",
+      "s": "franceinfo",
       "f": null
     },
     {

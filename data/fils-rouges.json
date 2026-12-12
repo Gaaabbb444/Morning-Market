@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12T02:37:18+01:00",
+  "mis_a_jour_le": "2026-12-12T20:30:16+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1104,12 +1104,32 @@
         },
         {
           "date": "2026-12-12",
-          "resume": "Bercy précise ses hypothèses macroéconomiques pour 2027 après avoir révisé à la baisse sa prévision de croissance de 1 % à 0,5 %.",
+          "resume": "Alors que des économistes s'interrogent sur les risques de dérapage du déficit après la révision de la croissance, la Mutualité française fustige la surtaxe sur les complémentaires santé prévue dans le budget de la Sécurité sociale.",
           "liens": [
             {
               "titre": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
+            },
+            {
+              "titre": "Budget 2027 et révision de la croissance à la baisse : vers un dérapage accru des déficits publics ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/budget-2027-et-revision-de-la-croissance-a-la-baisse-vers-un-derapage-accru-des-deficits-publics_8303976.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Pour le budget de la Sécu, \"le gouvernement fait le choix de ponctionner le pouvoir d'achat des Français\", regrette le président de la Mutualité française",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/pour-le-budget-de-la-secu-le-gouvernement-fait-le-choix-de-ponctionner-le-pouvoir-d-achat-des-francais-regrette-le-president-de-la-mutualite-francaise_8110718.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "OPINION. « Budget 2027 : face à la crise du logement, nous n'avons pas le luxe de renoncer », par Edward Arkwright, directeur général du groupe Altarea",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/16427624113255/opinion-budget-2027-face-a-la-crise-du-logement-nous-navons-pas-le-luxe-de-renoncer-par-edward-arkwright-directeur-general-du-groupe-altarea"
+            },
+            {
+              "titre": "OPINION. « La Fonction publique n’est pas le problème, elle est la solution ! », par Luc Farré, secrétaire général de l’UNSA Fonction Publique",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/41573667863431/opinion-la-fonction-publique-n-est-pas-le-probleme-elle-est-la-solution-par-luc-farre-secretaire-general-de-l-unsa-fonction-publique"
             }
           ]
         }
@@ -1557,6 +1577,17 @@
               "titre": "« La France ne traverse pas une crise financière » : la Banque de France veut rassurer avant le budget",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/la-france-ne-traverse-pas-une-crise-financiere-la-banque-de-france-veut-rassurer-avant-le-budget"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "L'ancien Premier ministre Édouard Philippe alerte sur l'inquiétude de l'Allemagne face aux comptes publics français et sur le risque de crise financière pour le pays.",
+          "liens": [
+            {
+              "titre": "«Le seul pays d'Europe…» : ce que les Allemands pensent vraiment de la France, selon Édouard Philippe",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/le-seul-pays-d-europe-ce-que-les-allemands-pensent-vraiment-de-la-france-selon-edouard-philippe-1532616"
             }
           ]
         }
@@ -2300,8 +2331,8 @@
         "mondialisation",
         "ue"
       ],
-      "ou_en_est_on": "L'Union européenne a approuvé un 22e paquet de sanctions visant Moscou, qui accentue les contraintes dans les domaines de l'énergie, de la finance et les conditions de déplacement, tout en prorogeant pour trois ans les mesures en vigueur. Cette initiative consolide le cadre restrictif communautaire, en complément des décisions bilatérales comme la réduction des visas par la France. Les tensions persistent toutefois entre partenaires européens quant aux modalités du financement à long terme de l'aide à Kiev.",
-      "ou_en_est_on_maj_le": "2026-12-11",
+      "ou_en_est_on": "Alors que l'UE a acté son 22e paquet de sanctions contre Moscou, les perspectives d'un cessez-le-feu temporaire pour les fêtes de fin d'année sont évoquées par Washington avec l'appui de Kiev, sans confirmation russe. En cas d'arrêt des combats, les besoins financiers pour sécuriser l'Ukraine sur dix ans atteindraient 900 milliards de dollars selon les estimations, ou moitié moins en cas d'adhésion à l'Otan. Le financement à long terme de l'aide demeure un enjeu central pour les alliés occidentaux.",
+      "ou_en_est_on_maj_le": "2026-12-12",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2511,6 +2542,17 @@
               "titre": "L’Union européenne adopte un 22e paquet de sanctions contre la Russie et prolonge de trois ans celles existantes",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-union-europeenne-adopte-un-22e-paquet-de-sanctions-contre-la-russie-et-prolonge-de-trois-ans-celles-existantes_AD-202612110655.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "Washington affirme que Vladimir Poutine a accepté des trêves pour les fêtes, tandis que les besoins sécuritaires de l'Ukraine sont évalués à 900 milliards de dollars sur dix ans en cas de cessez-le-feu.",
+          "liens": [
+            {
+              "titre": "Guerre en Ukraine : selon Trump, Poutine aurait accepté deux cessez-le-feu pour les fêtes de Noël et du Nouvel An",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/guerre-en-ukraine-selon-trump-poutine-aurait-accepte-deux-cessez-le-feu-pour-les-fetes-de-noel-et-du-nouvel-an"
             }
           ]
         }
@@ -3040,7 +3082,7 @@
         },
         {
           "date": "2026-12-12",
-          "resume": "Le débat programmatique s'élargit à la santé : David Lisnard propose d'inspirer le système français du modèle néerlandais en mettant en concurrence la Sécurité sociale et les complémentaires, tandis que les candidats affichent des approches divergentes sur le déficit de l'assurance-maladie et les déserts médicaux.",
+          "resume": "David Lisnard propose de simplifier le Code du travail pour dynamiser l'activité, tandis que l'économiste Jean Pisani-Ferry relève les divergences entre candidats sur le financement de la transition écologique.",
           "liens": [
             {
               "titre": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
@@ -3051,6 +3093,16 @@
               "titre": "Présidentielle 2027 : le grand écart des candidats sur le financement de la santé",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-le-grand-ecart-des-candidats-sur-le-financement-de-la-sante-20261211"
+            },
+            {
+              "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
+            },
+            {
+              "titre": "Le Code du travail est-il un boulet pour les entreprises ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -3590,6 +3642,22 @@
               "titre": "Héritage : Sébastien Lecornu propose de relever le plafond des dons familiaux exonérés d'impôt",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/politique/heritage-sebastien-lecornu-releve-le-plafond-des-dons-familiaux-exoneres-dimpot"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "Dans le prolongement des débats sur les donations, l'assurance-vie et les régimes successoraux concentrent l'attention des épargnants et des pouvoirs publics en cette fin d'année.",
+          "liens": [
+            {
+              "titre": "L’assurance-vie va-t-elle conserver ses avantages en termes de succession ?",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/lassurance-vie-va-t-elle-conserver-ses-avantages-en-termes-de-succession"
+            },
+            {
+              "titre": "Héritage : les Français voudraient l'aide de leurs parents à 37 ans. La chronique de Jean-Jacques Manceau",
+              "source": "Capital",
+              "url": "https://www.capital.fr/votre-argent/heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique-de-jean-jacques-manceau-1532515"
             }
           ]
         }
@@ -4748,6 +4816,22 @@
               "url": "https://www.lopinion.fr/economie/fonction-publique-collectivites-culture-du-resultat-le-big-bang-liberal-de-linstitut-montaigne"
             }
           ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "La filière viticole alerte sur des risques de faillites face à la baisse des ventes et sollicite un report de ses échéances bancaires auprès de l'État.",
+          "liens": [
+            {
+              "titre": "Baisse de la consommation, chute des ventes, emplois menacés... Au salon des vignerons indépendants, les viticulteurs s'inquiètent pour leur avenir",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/societe/baisse-de-la-consommation-chute-des-ventes-emplois-menaces-au-salon-des-vignerons-independants-les-viticulteurs-s-inquietent-pour-leur-avenir_8325756.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "66% de filles en médecine mais moins de 20% en informatique: ces ingénieures vont dans les collèges pour convaincre les adolescentes de choisir des métiers dont la France manque cruellement",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/66-de-filles-en-medecine-mais-moins-de-20-en-informatique-ces-ingenieures-vont-dans-les-colleges-pour-convaincre-les-adolescentes-de-choisir-des-metiers-dont-la-france-manque-cruellement_AV-202612120170.html"
+            }
+          ]
         }
       ]
     },
@@ -4762,8 +4846,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Si l'essor des usages s'illustre par l'investissement de 4 milliards d'euros de Mistral dans les data centers ou des tests militaires français, les inquiétudes sur la rentabilité s'accentuent. Des analyses pointent le risque d'un emballement fondé sur un endettement massif et des circuits de financement croisés entre géants de la tech. Parallèlement, les initiatives de contrôle souverain et de régulation se renforcent tant en France qu'au niveau européen.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "Au-delà des craintes sur les montages financiers et les besoins en capitaux, le secteur de l'IA affronte des contraintes opérationnelles directes, avec le ralentissement de chantiers de centres de données et les restrictions américaines en Asie du Sud-Est. Parallèlement, la Maison Blanche a enjoint à ses administrations fédérales de mesurer sous 90 jours leur vulnérabilité aux cyberattaques assistées par IA. L'articulation entre sécurité nationale, capacités d'infrastructure et rentabilité s'impose ainsi au cœur des préoccupations industrielles.",
+      "ou_en_est_on_maj_le": "2026-12-12",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5791,6 +5875,27 @@
               "titre": "IA : au Texas, le gel de 18 projets de data centers ravive les craintes du secteur",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/ia-au-texas-le-gel-de-18-projets-de-data-centers-ravive-les-craintes-du-secteur"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "La Maison Blanche accorde 90 jours aux agences fédérales pour évaluer les cyberattaques liées à l'IA, au moment où les signaux d'essoufflement et de restrictions réglementaires pèsent sur les data centers aux États-Unis et en Asie.",
+          "liens": [
+            {
+              "titre": "Cyberattaques : Donald Trump somme les administrations d'évaluer les risques en 90 jours",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/28431149888411/cyberattaques-donald-trump-somme-les-administrations-devaluer-les-risques-en-90-jours"
+            },
+            {
+              "titre": "Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/pari-inedit-des-etats-unis-sur-lia-les-voyants-sont-au-rouge"
+            },
+            {
+              "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
             }
           ]
         }
