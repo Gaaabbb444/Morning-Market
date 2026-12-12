@@ -1,7 +1,97 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-11T21:43:32+01:00",
+  "mis_a_jour_le": "2026-12-12T02:36:42+01:00",
   "entrees": [
+    {
+      "d": "2026-12-12",
+      "i": "8a00c1b1954f",
+      "t": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
+      "r": "Le gouvernement a révisé à la baisse sa prévision de croissance économique pour 2027, prévoyant désormais une progression de 0,5 % au lieu de 1 %. Cette actualisation s'inscrit dans un cadre macroéconomique intégrant de nouvelles anticipations sur l'inflation, les taux d'intérêt et l'énergie.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "e96a7e2e7f6c",
+      "t": "Antoine Foucher, Maxime Sbaihi, Nicolas Dufourcq… Ces personnalités qui pourfendent le « confort des boomers »",
+      "r": "Plusieurs économistes et hauts fonctionnaires soulignent l'existence d'inégalités intergénérationnelles en France et avancent la proposition d'une baisse des pensions de retraite.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "b4794fa11693",
+      "t": "«Milei a mis son pays à genoux» : ce que révèle vraiment la dépréciation du peso argentin brandie par Clémence Guetté",
+      "r": "La monnaie argentine s'est dépréciée de près de 12 % par rapport au dollar américain sur une période de six mois, un décrochage au cœur de controverses politiques sur les effets des orientations économiques du pays.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "741a41e59dec",
+      "t": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
+      "r": "Dans le cadre du débat pour l'élection présidentielle de 2027, le candidat David Lisnard propose de mettre la Sécurité sociale en concurrence avec les complémentaires santé, en prenant appui sur le système de santé des Pays-Bas.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "722cc747bc2b",
+      "t": "Avec le rachat du Groupe Sud Ouest, le belge Rossel change de dimension sur le marché de la presse",
+      "r": "L'éditeur de presse belge Rossel a acquis le Groupe Sud Ouest en France après avoir absorbé son concurrent IPM en Belgique.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "23e6c40cc598",
+      "t": "\"Je ne saurais même pas vous dire où il a été fabriqué\" : les dessous de nos décorations de Noël",
+      "r": "Les décorations de Noël font face à l'essor de la fast déco, portée par les géants du discount proposant des prix bas et une qualité médiocre.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "15d4b80244b0",
+      "t": "Présidentielle 2027 : le grand écart des candidats sur le financement de la santé",
+      "r": "Les propositions des candidats divergent pour traiter les déserts médicaux et résorber le déficit de l'assurance-maladie.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "2e4294f9a1e3",
+      "t": "Bertrand Martinot : « Nous ne connaissons pas le montant que les jeunes toucheront à la retraite »",
+      "r": "L'économiste Bertrand Martinot appelle à une réforme rapide du système des retraites pour préserver les jeunes générations.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-12",
+      "i": "826399ed1cf0",
+      "t": "Nouvelles armes, hausse de la production : le plan ambitieux du missilier européen MBDA",
+      "r": "Le missilier européen MBDA souhaite lancer de nouvelles armes, accroître sa production et faire évoluer son modèle de coopération.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-12",
+      "i": "d6fff669fbc5",
+      "t": "James Cameron quitte Disney pour rejoindre Skydance-Paramount-Warner avec une promesse de plus de films et de séries",
+      "r": "Le réalisateur James Cameron a conclu un accord d'exclusivité avec David Ellison pour rejoindre Skydance-Paramount-Warner.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
     {
       "d": "2026-12-11",
       "i": "7f2a26c3df4d",

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-11T21:43:49+01:00",
+  "mis_a_jour_le": "2026-12-12T02:37:18+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement a franchi une étape décisive en recourant à l'article 49.3 sur la partie recettes des projets de loi de finances et de financement de la Sécurité sociale. Pour maintenir l'objectif de déficit à 5 %, la copie intègre un alourdissement de 700 millions d'euros de la surtaxe sur les grandes entreprises et des hausses de cotisations sociales. L'exécutif a surmonté de premières motions de censure et évite le renversement grâce au refus du Rassemblement national de voter la censure après avoir obtenu des concessions. L'examen des textes et de nouvelles motions se poursuivront toutefois la semaine suivante à l'Assemblée nationale.",
-      "ou_en_est_on_maj_le": "2026-12-11",
+      "ou_en_est_on": "Le gouvernement a engagé sa responsabilité via l'article 49.3 sur les volets recettes de l'État et de la Sécurité sociale, tout en évitant le renversement grâce à la position du Rassemblement national. Parallèlement, l'exécutif a révisé à la baisse sa prévision de croissance pour 2027 de 1 % à 0,5 %, contraignant Bercy à réajuster ses hypothèses économiques. Les débats budgétaires doivent désormais se poursuivre à l'Assemblée nationale sous une contrainte macroéconomique accrue.",
+      "ou_en_est_on_maj_le": "2026-12-12",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1099,6 +1099,17 @@
               "titre": "Budget de la Sécurité sociale : le gouvernement augmente la CSG sur les allocations chômage",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/budget-de-la-securite-sociale-le-gouvernement-augmente-la-csg-sur-les-allocations-chomage"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "Bercy précise ses hypothèses macroéconomiques pour 2027 après avoir révisé à la baisse sa prévision de croissance de 1 % à 0,5 %.",
+          "liens": [
+            {
+              "titre": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211"
             }
           ]
         }
@@ -2514,8 +2525,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'offre programmatique s'enrichit avec les propositions de Natacha Polony, qui défend l'encadrement des loyers et le fléchage de l'épargne au nom de la souveraineté, tandis que David Lisnard consolide sa ligne libérale et son approche des compétences européennes. Ces positionnements s'ajoutent aux projets déjà présentés pour l'industrie ou la fiscalité locale. Le débat électoral continue d'opposer des visions divergentes du rôle de l'État et de la régulation économique.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "Le débat programmatique s'étend désormais aux questions de santé et de protection sociale. David Lisnard suggère d'ouvrir la Sécurité sociale à la concurrence des complémentaires santé selon le modèle néerlandais, illustrant des divergences marquées entre prétendants sur le financement de l'assurance-maladie et les déserts médicaux. Ces pistes s'ajoutent aux projets déjà formulés sur les compétences européennes, l'encadrement des loyers ou la fiscalité locale.",
+      "ou_en_est_on_maj_le": "2026-12-12",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3024,6 +3035,22 @@
               "titre": "Encadrement des loyers, épargne fléchée, suppression du bac... Natacha Polony dévoile son projet présidentiel",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/politique/encadrement-des-loyers-epargne-flechee-suppression-du-bac-natacha-polony-devoile-son-projet-presidentiel"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "Le débat programmatique s'élargit à la santé : David Lisnard propose d'inspirer le système français du modèle néerlandais en mettant en concurrence la Sécurité sociale et les complémentaires, tandis que les candidats affichent des approches divergentes sur le déficit de l'assurance-maladie et les déserts médicaux.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211"
+            },
+            {
+              "titre": "Présidentielle 2027 : le grand écart des candidats sur le financement de la santé",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-le-grand-ecart-des-candidats-sur-le-financement-de-la-sante-20261211"
             }
           ]
         }
@@ -5779,8 +5806,8 @@
         "desequilibres",
         "epargne"
       ],
-      "ou_en_est_on": "Le débat sur l'avenir des retraites s'articule autour des pistes d'économies budgétaires et de l'évolution des régimes, avec une ouverture exprimée par certains syndicats comme la CFDT sur l'introduction d'une dose de capitalisation, bien que cette option suscite des mises en garde.",
-      "ou_en_est_on_maj_le": "2026-12-07",
+      "ou_en_est_on": "Au-delà des débats parlementaires sur le temps de travail et la capitalisation, la question de l'équité intergénérationnelle revient au premier plan. Plusieurs économistes et experts appellent à une réforme rapide du système de retraite et défendent l'éventualité d'une baisse des pensions pour ne pas pénaliser les jeunes générations. Ces prises de position alimentent les discussions sur la soutenabilité financière des régimes.",
+      "ou_en_est_on_maj_le": "2026-12-12",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5953,6 +5980,22 @@
               "titre": "Les Français seraient-ils prêts à travailler 36 heures par semaine pour augmenter leur retraite ?",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/retraite/les-francais-seraient-ils-prets-a-travailler-36h-par-semaine-pour-augmenter-leur-retraite_8325309.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "resume": "Des économistes et hauts fonctionnaires soulignent les inégalités intergénérationnelles et plaident pour une baisse des pensions ou une réforme rapide du système afin de préserver l'avenir des jeunes actifs.",
+          "liens": [
+            {
+              "titre": "Antoine Foucher, Maxime Sbaihi, Nicolas Dufourcq… Ces personnalités qui pourfendent le « confort des boomers »",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/antoine-foucher-maxime-sbaihi-nicolas-dufourcq-ces-personnalites-qui-pourfendent-le-confort-des-boomers-20261211"
+            },
+            {
+              "titre": "Bertrand Martinot : « Nous ne connaissons pas le montant que les jeunes toucheront à la retraite »",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/bertrand-martinot-nous-ne-connaissons-pas-le-montant-que-les-jeunes-toucheront-a-la-retraite-20261211"
             }
           ]
         }
