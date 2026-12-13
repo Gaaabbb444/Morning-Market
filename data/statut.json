@@ -1,9 +1,9 @@
 {
   "version_schema": 1,
   "derniere_execution": {
-    "debut": "2026-12-13T01:12:13+01:00",
-    "fin": "2026-12-13T01:13:25+01:00",
-    "type": "fin-de-matinee",
+    "debut": "2026-12-13T19:58:00+01:00",
+    "fin": "2026-12-13T19:59:45+01:00",
+    "type": "matin",
     "resultat": "partiel"
   },
   "derniere_edition": "2026-12-13",
@@ -12,33 +12,33 @@
       "id": "lemonde-eco",
       "nom": "Le Monde",
       "etat": "ok",
-      "articles": 20,
+      "articles": 18,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "lemonde-argent",
       "nom": "Le Monde",
       "etat": "ok",
-      "articles": 4,
+      "articles": 2,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "figaro-eco",
       "nom": "Le Figaro",
       "etat": "ok",
-      "articles": 16,
+      "articles": 5,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "figaro-placement",
       "nom": "Le Figaro",
-      "etat": "ok",
-      "articles": 1,
-      "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "etat": "vide",
+      "articles": 0,
+      "message": "aucun article récent",
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "franceinfo-eco",
@@ -46,63 +46,63 @@
       "etat": "ok",
       "articles": 20,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "lesechos",
       "nom": "Les Echos",
-      "etat": "ok",
-      "articles": 34,
-      "message": null,
+      "etat": "erreur",
+      "articles": 0,
+      "message": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:www.lesechos.fr+when:1d&hl=fr&gl=FR&ceid=FR:fr",
       "dernier_succes": "2026-12-13T01:12:21+01:00"
     },
     {
       "id": "latribune",
       "nom": "La Tribune",
       "etat": "ok",
-      "articles": 19,
+      "articles": 20,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "bfm-business",
       "nom": "BFM Business",
       "etat": "ok",
-      "articles": 12,
+      "articles": 21,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "capital",
       "nom": "Capital",
       "etat": "ok",
-      "articles": 4,
+      "articles": 3,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "alternatives-eco",
       "nom": "Alternatives Économiques",
-      "etat": "ok",
-      "articles": 5,
-      "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "etat": "vide",
+      "articles": 0,
+      "message": "aucun article récent",
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "lopinion",
       "nom": "L'Opinion",
       "etat": "ok",
-      "articles": 8,
+      "articles": 20,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "toute-l-europe",
       "nom": "Toute l'Europe",
       "etat": "ok",
-      "articles": 2,
+      "articles": 1,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "bce",
@@ -110,7 +110,7 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "insee",
@@ -118,7 +118,7 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "economie-gouv",
@@ -126,7 +126,7 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "bbc-business",
@@ -134,7 +134,7 @@
       "etat": "ok",
       "articles": 7,
       "message": null,
-      "dernier_succes": "2026-12-13T01:12:21+01:00"
+      "dernier_succes": "2026-12-13T19:58:16+01:00"
     },
     {
       "id": "guardian-business",
@@ -150,84 +150,84 @@
       "id": "cac40",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:22+01:00",
+      "dernier_succes": "2026-12-13T19:58:17+01:00",
       "message": null
     },
     {
       "id": "eurostoxx50",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:22+01:00",
+      "dernier_succes": "2026-12-13T19:58:17+01:00",
       "message": null
     },
     {
       "id": "sp500",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:22+01:00",
+      "dernier_succes": "2026-12-13T19:58:17+01:00",
       "message": null
     },
     {
       "id": "brent",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:23+01:00",
+      "dernier_succes": "2026-12-13T19:58:18+01:00",
       "message": null
     },
     {
       "id": "or",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:23+01:00",
+      "dernier_succes": "2026-12-13T19:58:18+01:00",
       "message": null
     },
     {
       "id": "eur-usd",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:31+01:00",
+      "dernier_succes": "2026-12-13T19:58:19+01:00",
       "message": null
     },
     {
       "id": "taux-depot-bce",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:34+01:00",
+      "dernier_succes": "2026-12-13T19:58:21+01:00",
       "message": null
     },
     {
       "id": "taux-10-ans-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:38+01:00",
+      "dernier_succes": "2026-12-13T19:58:23+01:00",
       "message": null
     },
     {
       "id": "inflation-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:38+01:00",
+      "dernier_succes": "2026-12-13T19:58:23+01:00",
       "message": null
     },
     {
       "id": "inflation-zone-euro",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:39+01:00",
+      "dernier_succes": "2026-12-13T19:58:23+01:00",
       "message": null
     },
     {
       "id": "chomage-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:39+01:00",
+      "dernier_succes": "2026-12-13T19:58:24+01:00",
       "message": null
     },
     {
       "id": "pib-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-13T01:12:39+01:00",
+      "dernier_succes": "2026-12-13T19:58:24+01:00",
       "message": null
     }
   ],
@@ -238,15 +238,15 @@
     ],
     "requetes": 6,
     "requetes_par_modele": {
-      "gemini/gemini-3.5-flash-lite": 3,
-      "gemini/gemini-3.8-flash": 3
+      "gemini/gemini-3.5-flash-lite": 5,
+      "gemini/gemini-3.8-flash": 1
     },
     "erreurs": [],
     "etapes": {
       "classement": "ia",
-      "top5": "ia",
+      "top5": "inchange",
       "concept": "ia",
-      "citation_actu": "aucune",
+      "citation_actu": "ia",
       "fils_rouges": "ia"
     }
   },
@@ -288,11 +288,6 @@
     },
     {
       "fichier": "glossaire-usages.json",
-      "ecrit": true,
-      "raison": null
-    },
-    {
-      "fichier": "recaps/semaine-2026-W50.json",
       "ecrit": true,
       "raison": null
     },

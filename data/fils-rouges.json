@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-13T01:13:16+01:00",
+  "mis_a_jour_le": "2026-12-13T19:59:45+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement précise les modalités de l'effort d'économies supplémentaire de 4 milliards d'euros rendu nécessaire pour maintenir la trajectoire de déficit public. Selon le ministre de l'Économie Roland Lescure, l'État et ses opérateurs prendront en charge plus de la moitié de ce montant, les ministères de l'Éducation, du Supérieur et de l'Agriculture étant toutefois exemptés. Ces arbitrages de dépenses interviennent après le recours à l'article 49.3 sur les volets recettes de l'État et de la Sécurité sociale.",
+      "ou_en_est_on": "Le projet de budget pour 2027 achève son parcours institutionnel dans un climat politique tendu issu de la dissolution. Le texte de la Sécurité sociale intègre de nouvelles coupes de dépenses, notamment sur les allocations chômage et de rentrée scolaire. En parallèle, des ajustements ciblés par amendement, comme sur les indemnités de fin de carrière des pilotes, visent à désamorcer des contestations sectorielles. Le gouvernement cherche ainsi à sceller l'adoption définitive des textes malgré les critiques récurrentes des oppositions sur les choix d'économies.",
       "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
@@ -1135,12 +1135,27 @@
         },
         {
           "date": "2026-12-13",
-          "resume": "Le ministre de l'Économie Roland Lescure annonce que l'État et ses opérateurs prendront en charge plus de la moitié de l'effort supplémentaire de 4 milliards d'euros, tous les ministères étant mis à contribution sauf l'éducation nationale, l'enseignement supérieur et l'agriculture.",
+          "resume": "Le projet de budget de la Sécurité sociale précise des économies supplémentaires sur les allocations chômage et de rentrée scolaire, tandis qu'un amendement maintenant la défiscalisation des indemnités des pilotes d'Air France a permis la levée d'un préavis de grève.",
           "liens": [
             {
               "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
+            },
+            {
+              "titre": "Budget de la Sécurité sociale : ce que contient le texte (presque) final",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/budget-de-la-securite-sociale-ce-que-contient-le-texte-presque-final"
+            },
+            {
+              "titre": "Ils ont obtenu satisfaction grâce à un amendement budgétaire: les pilotes d'Air France lèvent leur préavis de grève de Noël",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/aeronautique/ils-ont-obtenu-satisfaction-grace-a-un-amendement-budgetaire-les-pilotes-d-air-france-levent-leur-preavis-de-greve-de-noel_AD-202612130160.html"
+            },
+            {
+              "titre": "Budget 2027 : comment Lecornu a gagné son pari",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/budget-2027-comment-lecornu-a-gagne-son-pari"
             }
           ]
         }
@@ -2578,8 +2593,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le débat programmatique s'étend désormais aux questions de santé et de protection sociale. David Lisnard suggère d'ouvrir la Sécurité sociale à la concurrence des complémentaires santé selon le modèle néerlandais, illustrant des divergences marquées entre prétendants sur le financement de l'assurance-maladie et les déserts médicaux. Ces pistes s'ajoutent aux projets déjà formulés sur les compétences européennes, l'encadrement des loyers ou la fiscalité locale.",
-      "ou_en_est_on_maj_le": "2026-12-12",
+      "ou_en_est_on": "Les prétendants à l'élection présidentielle poursuivent la déclinaison de leurs propositions économiques et fiscales. David Lisnard met en avant une réforme de la CSG pour réduire l'écart d'imposition entre revenus du travail et revenus des inactifs. Ces annonces s'ajoutent aux projets déjà débattus sur l'organisation de l'assurance-maladie, la fiscalité locale et l'encadrement des loyers. Les divergences se creusent entre les approches axées sur l'incitation par l'offre de travail et celles privilégiant le fléchage public des ressources.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3116,6 +3131,17 @@
               "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "David Lisnard propose lors d'un meeting à Lyon d'aligner la CSG des revenus du travail sur celle des inactifs afin de valoriser l'activité.",
+          "liens": [
+            {
+              "titre": "Pour que \"le travail paye\", David Lisnard veut \"aligner la CSG des revenus du travail sur les revenus des inactifs\"",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/pour-que-le-travail-paye-david-lisnard-veut-aligner-la-csg-des-revenus-du-travail-sur-les-revenus-des-inactifs_AV-202612130345.html"
+            }
+          ]
         }
       ]
     },
@@ -3130,8 +3156,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "La Commission européenne a dévoilé un ensemble de mesures destinées à réduire les dépendances stratégiques des Vingt-Sept face aux grandes puissances extérieures. Parallèlement, les inquiétudes de Bruxelles s'étendent aux pays tiers voisins, le commissaire au Commerce ayant pointé les investissements automobiles chinois au Maroc. Les autorités marocaines réfutent pour leur part l'idée de servir de relais commercial ou industriel détourné vers le marché européen.",
-      "ou_en_est_on_maj_le": "2026-12-10",
+      "ou_en_est_on": "Face à l'offensive commerciale des constructeurs automobiles chinois, l'Union européenne tente d'adapter son cadre réglementaire. Un texte intitulé « accélérateur industriel européen » est mis à l'étude pour valoriser les fabrications locales et le « Made in Europe ». Cette initiative s'inscrit dans la volonté de Bruxelles de réduire les dépendances stratégiques des Vingt-Sept. La définition de critères stricts de préférence européenne suscite toutefois des discussions complexes sur les chaînes de valeur industrielles.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3295,6 +3321,17 @@
               "url": "https://www.lopinion.fr/international/un-acte-agressif-le-maroc-se-defend-detre-un-cheval-de-troie-chinois"
             }
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "L'Union européenne examine un projet dit « accélérateur industriel européen » pour promouvoir le « Made in Europe » face à la concurrence des véhicules électriques chinois.",
+          "liens": [
+            {
+              "titre": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -3307,8 +3344,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 sont officiellement ajournées après la décision du président du Conseil européen de décaler le sommet prévu à la seconde moitié de janvier. Ce report surprise pousse Emmanuel Macron à revoir son calendrier, alors qu'il refusait initialement de prolonger les discussions au-delà du 31 décembre. L'obtention d'un consensus entre les Vingt-Sept se heurte à de profondes divergences entre États membres, accentuées par les agendas politiques nationaux.",
-      "ou_en_est_on_maj_le": "2026-12-11",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 de l'UE, déjà ajournées à la mi-janvier par le président du Conseil européen, subissent la pression du débat politique intérieur français. Marine Le Pen conteste la légitimité du chef de l'État pour engager la France et menace de renégocier les arbitrages en cas d'accession au pouvoir. Cette prise de position accentue l'incertitude autour de la contribution nationale. Le consensus entre les Vingt-Sept apparaît de plus en plus tributaire des agendas électoraux des États membres.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -3411,6 +3448,17 @@
               "titre": "Budget 2028-2034 de l'UE : le report du Conseil européen ravive les incertitudes sur un accord entre les Vingt-Sept",
               "source": "Toute l'Europe",
               "url": "https://www.touteleurope.eu/institutions/budget-2028-2034-de-l-ue-le-report-du-conseil-europeen-ravive-les-incertitudes-sur-un-accord-entre-les-vingt-sept/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "Marine Le Pen conteste la légitimité d'Emmanuel Macron pour négocier le futur cadre financier pluriannuel de l'UE et annonce son intention de remettre en cause tout accord en cas de victoire à l'élection présidentielle.",
+          "liens": [
+            {
+              "titre": "Marine Le Pen estime qu'Emmanuel Macron \"n'a plus la légitimité\" pour signer un accord sur le prochain budget européen",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/marine-le-pen-estime-qu-emmanuel-macron-n-a-plus-la-legitimite-pour-signer-un-accord-sur-le-prochain-budget-europeen_AD-202612130269.html"
             }
           ]
         }
@@ -3685,8 +3733,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française fait face à un contexte contraint, marqué par les révisions à la baisse des prévisions de croissance de l'OCDE à 0,2 % pour 2026. Si la production manufacturière a connu un rebond en octobre, les acteurs économiques expriment des inquiétudes sur le niveau de la commande publique et de l'investissement. Pour maintenir leur compétitivité face aux coûts, certaines entreprises renforcent l'automatisation de leur appareil de production.",
-      "ou_en_est_on_maj_le": "2026-12-06",
+      "ou_en_est_on": "L'activité économique française demeure freinée par une consommation prudente face aux pressions sur le pouvoir d'achat. L'insertion sur le marché de l'emploi montre des signes de durcissement, avec un taux de chômage des 15-24 ans à 20 % et un délai moyen de sept mois pour l'accès au premier poste des jeunes diplômés. Dans le tissu industriel, les pouvoirs publics continuent d'intervenir au cas par cas, à l'image du prêt de 4 millions d'euros accordé par l'État pour consolider la reprise de Duralex. L'atonie générale de la croissance continue de peser sur les perspectives des entreprises.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4843,6 +4891,27 @@
               "url": "https://www.bfmtv.com/economie/economie-social/66-de-filles-en-medecine-mais-moins-de-20-en-informatique-ces-ingenieures-vont-dans-les-colleges-pour-convaincre-les-adolescentes-de-choisir-des-metiers-dont-la-france-manque-cruellement_AV-202612120170.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "L'État accorde un prêt de 4 millions d'euros à la verrerie Duralex via le FDES, alors que les jeunes diplômés font face à une insertion difficile sur le marché du travail.",
+          "liens": [
+            {
+              "titre": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html"
+            },
+            {
+              "titre": "Marché du travail: un accès au premier emploi toujours difficile pour les jeunes diplômés",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
+            },
+            {
+              "titre": "«Ils font plus attention» : sur les marchés, les commerçants moroses face aux difficultés financières de leurs clients",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conso/ils-font-plus-attention-sur-les-marches-les-commercants-moroses-face-aux-difficultes-financieres-de-leurs-clients-20261213"
+            }
+          ]
         }
       ]
     },
@@ -4857,8 +4926,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Au-delà des craintes sur les montages financiers et les besoins en capitaux, le secteur de l'IA affronte des contraintes opérationnelles directes, avec le ralentissement de chantiers de centres de données et les restrictions américaines en Asie du Sud-Est. Parallèlement, la Maison Blanche a enjoint à ses administrations fédérales de mesurer sous 90 jours leur vulnérabilité aux cyberattaques assistées par IA. L'articulation entre sécurité nationale, capacités d'infrastructure et rentabilité s'impose ainsi au cœur des préoccupations industrielles.",
-      "ou_en_est_on_maj_le": "2026-12-12",
+      "ou_en_est_on": "Le modèle économique de l'intelligence artificielle fait face à la réalité de ses coûts opérationnels, les entreprises constatant une envolée de leurs dépenses lors du déploiement à grande échelle. Le secteur demeure très vorace en capitaux et en dette pour financer ses infrastructures et ses microprocesseurs de pointe. Parallèlement, l'intégration de deux entreprises technologiques au top 100 mondial de l'armement illustre l'accélération de l'usage militaire de l'IA. Ces dynamiques renforcent l'imbrication étroite entre enjeux technologiques, rentabilité financière et souveraineté géopolitique.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5907,6 +5976,32 @@
               "titre": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "L'explosion des dépenses opérationnelles et les besoins croissants d'emprunt pèsent sur les entreprises déployant l'IA, tandis que deux sociétés technologiques intègrent le top 100 mondial de l'armement.",
+          "liens": [
+            {
+              "titre": "« C’est la fin d’un monde où cette technologie était subventionnée » : la flambée de la facture de l’IA préoccupe les entreprises",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/c-est-la-fin-d-un-monde-ou-cette-technologie-etait-subventionnee-la-flambee-de-la-facture-de-l-ia-preoccupe-les-entreprises-20261213"
+            },
+            {
+              "titre": "Pourquoi l'IA est de plus en plus vorace en capital",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/pourquoi-lia-est-de-plus-en-plus-vorace-en-capital"
+            },
+            {
+              "titre": "Ils ne fabriquent ni chars, ni poudre ni canons mais entrent dans le top 100 mondial de l'armement: 70 ans après sa naissance, la Silicon Valley renoue avec ses origines militaires",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/defense/ils-ne-fabriquent-ni-chars-ni-poudre-ni-canons-mais-entrent-dans-le-top-100-mondial-de-l-armement-70-ans-apres-sa-naissance-la-silicon-valley-renoue-avec-ses-origines-militaires_AV-202612130049.html"
+            },
+            {
+              "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html"
             }
           ]
         }

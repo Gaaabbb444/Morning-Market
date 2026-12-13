@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-13T01:13:07+01:00",
+  "mis_a_jour_le": "2026-12-13T19:58:44+01:00",
   "entrees": [
     {
       "d": "2026-12-13",
@@ -27,6 +27,249 @@
       "r": "Confrontés à l'érosion de leurs marges, certains libraires choisissent de diversifier leur offre vers les jeux de société, un marché ayant presque doublé depuis 2017. Cette transition commerciale comporte néanmoins des risques de gestion pour les commerces concernés.",
       "c": "entreprises",
       "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "99d927f90035",
+      "t": "INFOGRAPHIES. La consommation d'électricité n'augmente pas depuis 25 ans... Alors pourquoi Emmanuel Macron relance-t-il le nucléaire tambour battant?",
+      "r": "Malgré une consommation d'électricité stable depuis 25 ans, les projections de RTE prévoient une hausse des besoins dès 2030 pour la décarbonation.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "74732fe25d8c",
+      "t": "\"Le moment est très bien choisi\": l'Europe veut financer ses vols habités vers l'espace et y consacrer 10 milliards d'euros sur 10 ans",
+      "r": "L'Agence spatiale européenne réunit ses ministres à Rome pour aborder l'autonomie européenne sur les vols habités et soumettre un plan de 10 milliards d'euros sur 10 ans.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "3d4ef361d442",
+      "t": "Armée de terre : l’intelligence artificielle et les robots, priorités du général de Montgros",
+      "r": "Le nouveau chef d'état-major de l'armée de terre privilégie l'accélération de l'adoption de systèmes autonomes de combat et de l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "8ffcde50c0fb",
+      "t": "IA : qui sera encore bien payé ? La chronique de Frédéric Genta",
+      "r": "L'intelligence artificielle réduit le coût de l'analyse, et les salaires devraient se maintenir principalement pour les rôles décisionnels et relationnels.",
+      "c": "croissance",
+      "s": "Capital",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "b6648da8d2a2",
+      "t": "OPINION. « L’humanité n'a pas de conseil d'administration », par Daniel Julien, fondateur de Teleperformance",
+      "r": "Le fondateur de Téléperformance interpelle les dirigeants sur leur responsabilité face à l'intelligence artificielle et la nécessité de préserver l'humain.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "2ee54f3eebf1",
+      "t": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
+      "r": "L'Union européenne examine un texte dit « accélérateur industriel européen » pour valoriser le « Made in Europe » face à la concurrence des véhicules électriques chinois.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "c8ce3e5531e3",
+      "t": "Guerre tarifaire avec la Chine, Nvidia, Ukraine... Quels sont les enjeux du sommet du G20 organisé en Floride ?",
+      "r": "Le sommet du G20 en Floride aborde notamment les enjeux de la guerre tarifaire avec la Chine, de l'intelligence artificielle et de l'Ukraine.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "22b1998798b6",
+      "t": "Droits de douane de Trump",
+      "r": "Le Vietnam va supprimer ses droits de douane sur de nombreux produits américains, tandis que les États-Unis imposent une surtaxe sur les produits européens.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "9affba9a4430",
+      "t": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
+      "r": "L'économiste Daniel Gros appelle l'Europe à tirer des leçons géopolitiques de l'affaire des puces Nvidia détournées vers la Chine.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "b63ac3f1af31",
+      "t": "ANALYSE. Donald Trump a aidé à ressouder l’Europe, au tour de Xi Jinping maintenant !",
+      "r": "L'analyse interroge le rôle économique potentiel de la Chine et de Xi Jinping face à l'Europe, à l'image de l'action de Donald Trump sur la défense.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "da29ea0e8750",
+      "t": "Pourquoi l'IA est de plus en plus vorace en capital",
+      "r": "Les investissements et les besoins d'emprunt des entreprises du secteur de l'intelligence artificielle devraient continuer à croître l'an prochain.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "1cd55ef54569",
+      "t": "Budget 2027 : comment Lecornu a gagné son pari",
+      "r": "Le Premier ministre français est parvenu à faire adopter le budget 2027 tout en échappant au chantage de l'opposition.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "e235c0ed6e74",
+      "t": "Budget de la Sécurité sociale : ce que contient le texte (presque) final",
+      "r": "Le projet de budget de la Sécurité sociale prévoit des économies supplémentaires portant notamment sur les allocations chômage et de rentrée scolaire.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "bc8dd5849d50",
+      "t": "Budget : la France évite le drame au prix de la médiocrité",
+      "r": "La France est parvenue à voter un budget dans un contexte politique fragmenté issu de la dissolution de 2024.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "23039d13f7c2",
+      "t": "Le projet de budget pour 2027, ultime démission du politique",
+      "r": "Le projet de budget pour 2027 est qualifié de fiasco budgétaire illustrant un renversement politique et une emprise administrative sur la société.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "1045795a9888",
+      "t": "Ils ont obtenu satisfaction grâce à un amendement budgétaire: les pilotes d'Air France lèvent leur préavis de grève de Noël",
+      "r": "Les syndicats de pilotes d'Air France ont levé leur préavis de grève après l'adoption d'un amendement budgétaire maintenant la défiscalisation de leurs indemnités de fin de carrière.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "2b2a7fc00b6f",
+      "t": "Marine Le Pen estime qu'Emmanuel Macron \"n'a plus la légitimité\" pour signer un accord sur le prochain budget européen",
+      "r": "Marine Le Pen estime qu'Emmanuel Macron n'a plus la légitimité pour négocier le prochain budget européen et menace de le remettre en cause si elle est élue.",
+      "c": "ue",
+      "s": "BFM Business",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "2496153e5f48",
+      "t": "« C’est la fin d’un monde où cette technologie était subventionnée » : la flambée de la facture de l’IA préoccupe les entreprises",
+      "r": "Le déploiement à grande échelle de l'intelligence artificielle entraîne une explosion imprévisible des coûts pour les entreprises, marquant la fin des subventions massives.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "07dd40881fb8",
+      "t": "75% des voitures qui roulent dans le monde ont été conçues avec ses logiciels: dans les coulisses de Dassault Systèmes, le géant français qui fait rouler des voitures avant même leur fabrication",
+      "r": "Dassault Systèmes utilise des jumeaux numériques et la réalité mixte pour concevoir et assembler des véhicules avant leur fabrication.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "20e8eaac1c52",
+      "t": "Ils ne fabriquent ni chars, ni poudre ni canons mais entrent dans le top 100 mondial de l'armement: 70 ans après sa naissance, la Silicon Valley renoue avec ses origines militaires",
+      "r": "Deux entreprises technologiques intègrent pour la première fois le top 100 mondial de l'armement, illustrant la militarisation accélérée de l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "bae82232221f",
+      "t": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+      "r": "L'État va accorder un prêt de quatre millions d'euros à l'entreprise Duralex, placée en redressement judiciaire, au titre du fonds de développement économique et social.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "886d5e3f559c",
+      "t": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+      "r": "Un syndicat de compagnies aériennes françaises va demander au Conseil d'État d'annuler l'autorisation d'extension des aéroports parisiens en raison de la hausse des redevances.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "fc23bf930386",
+      "t": "Taxe d'habitation : bientôt le retour d'un impôt honni ?",
+      "r": "Certains candidats à l'élection présidentielle évoquent le rétablissement d'une contribution territoriale ou la réforme de la taxe foncière.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "0ec45406eb9a",
+      "t": "LDDS en double : la fin de la combine des livrets réglementés. La chronique de Jean-Jacques Manceau",
+      "r": "Le fisc s'apprête à traquer les doubles détention de livrets réglementés de type LDDS.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "88a3fa8c4127",
+      "t": "Retraite : combien vous manquera-t-il vraiment chaque mois ?",
+      "r": "Le passage à la retraite entraîne une baisse des revenus estimée à près de la moitié pour les cadres et de 25 à 30 % pour les non-cadres.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "35c1daeeaf4a",
+      "t": "Vous cherchez à augmenter vos revenus sans travailler plus ? Comment la SCPI peut transformer votre épargne en rente potentielle",
+      "r": "Les sociétés civiles de placement immobilier (SCPI) constituent une solution d'épargne permettant aux épargnants de compléter leurs revenus ou d'anticiper la retraite.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "9583811376ad",
+      "t": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
+      "r": "Le transfert d'un plan d'épargne en actions (PEA) vers un nouvel établissement est encadré et ses frais plafonnés, mais les délais peuvent s'étirer sur plusieurs mois.",
+      "c": "epargne",
+      "s": "Le Monde",
       "f": null
     },
     {
