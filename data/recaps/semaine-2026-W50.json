@@ -1,0 +1,98 @@
+{
+  "version_schema": 1,
+  "type": "semaine",
+  "periode": "2026-W50",
+  "libelle": "Semaine du 7 décembre au 13 décembre 2026",
+  "du": "2026-12-07",
+  "au": "2026-12-13",
+  "genere_le": "2026-12-13T01:13:25+01:00",
+  "accroche": "Budget 2027 sous tension, révision de la croissance à 0,5 %, hausse des taux de la Fed, tensions commerciales UE-Chine",
+  "synthese": "La semaine a été marquée par la détérioration de la conjoncture et les arbitrages budgétaires en France. Bercy a révisé à la baisse sa prévision de croissance pour 2027 à 0,5 %, contraignant le gouvernement à annoncer 4 milliards d'euros d'économies supplémentaires et à recourir à l'article 49.3 pour maintenir une cible de déficit public à 5 % du PIB. En parallèle, la Banque centrale européenne a prévenu qu'une intervention sur les marchés ne suppléerait pas un manque de rigueur budgétaire nationale. Aux États-Unis, la Réserve fédérale a relevé ses taux directeurs face aux pressions inflationnistes, malgré les vives critiques formulées par Donald Trump. Sur le plan commercial et industriel, l'Union européenne durcit ses instruments face aux exportations chinoises tout en assouplissant ses règles de concurrence pour favoriser l'émergence de champions mondiaux. Enfin, le projet d'accord politique sur l'euro numérique vise à renforcer l'autonomie stratégique des systèmes de paiement européens.",
+  "faits_marquants": [
+    {
+      "date": "2026-12-07",
+      "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/c-est-indispensable-pour-esperer-rivaliser-avec-les-etats-unis-et-la-chine-bruxelles-assouplit-ses-regles-sur-les-fusions-acquisitions-pour-aider-ses-entreprises-a-devenir-des-champions-mondiaux_AD-202612070359.html",
+      "categorie": "ue",
+      "fil_rouge": null,
+      "article_id": "4b218d4461cd",
+      "a_retenir": "La Commission européenne assouplit le contrôle des concentrations pour permettre aux entreprises de rivaliser à l'échelle mondiale avec les groupes américains et chinois."
+    },
+    {
+      "date": "2026-12-08",
+      "titre": "Philip Lane, chef économiste de la BCE : « Une intervention de la Banque centrale européenne ne se justifie pas si le problème est une absence de plan budgétaire solide en France »",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+      "categorie": "finance",
+      "fil_rouge": "inflation-bce",
+      "article_id": "808fd2dd9a9d",
+      "a_retenir": "La Banque centrale européenne rappelle que ses mécanismes de soutien ne peuvent pas compenser l'absence de consolidation budgétaire d'un État membre."
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
+      "titre_fr": null,
+      "source": "Le Figaro",
+      "url": "https://www.lefigaro.fr/economie/droits-de-douane-quotas-fermeture-de-son-marche-l-europe-sort-l-artillerie-lourde-contre-la-concurrence-chinoise-deloyale-20261209",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "8a70da0a3d16",
+      "a_retenir": "L'UE mobilise des instruments douaniers et des quotas pour protéger son marché intérieur contre la concurrence chinoise jugée déloyale."
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Un \"grand jour pour la souveraineté européenne\" : un accord entre le Parlement et le Conseil ouvre la voie à la mise en place de l'euro numérique, alternative européenne à Visa et Mastercard",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/economie-et-social/un-grand-jour-pour-la-souverainete-europeenne-un-accord-entre-le-parlement-et-le-conseil-ouvre-la-voie-a-la-mise-en-place-de-l-euro-numerique-alternative-europeenne-a-visa-et-mastercard/",
+      "categorie": "ue",
+      "fil_rouge": null,
+      "article_id": "b2b087369603",
+      "a_retenir": "L'avancée de l'euro numérique constitue un enjeu de souveraineté monétaire et financière face aux réseaux de paiement privés internationaux."
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "La Fed relève ses taux et défie les pressions de Donald Trump",
+      "titre_fr": null,
+      "source": "La Tribune",
+      "url": "https://www.latribune.fr/article/economie/42455516093481/la-fed-releve-ses-taux-et-defie-les-pressions-de-donald-trump",
+      "categorie": "finance",
+      "fil_rouge": null,
+      "article_id": "c9d115643c8f",
+      "a_retenir": "La Fed réaffirme son indépendance opérationnelle en augmentant ses taux directeurs malgré les contestations directes du pouvoir exécutif américain."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le texte budgétaire a fait l'objet d'engagements de responsabilité via le 49.3 et d'une annonce de 4 milliards d'euros d'économies additionnelles portées majoritairement par l'État pour contenir le déficit à 5 % du PIB."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "La Banque de France a affirmé l'absence de crise financière en France avant l'examen du budget par le Parlement."
+    },
+    {
+      "id": "inflation-bce",
+      "evolution": "La BCE a exclu toute intervention pour pallier un manque de rigueur budgétaire, tandis que Donald Trump a contesté la politique monétaire stricte face à l'inflation."
+    },
+    {
+      "id": "ukraine-sanctions",
+      "evolution": "Donald Trump a brandi la menace d'un retrait des troupes américaines déployées en Europe en cas de paralysie budgétaire aux États-Unis."
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "Les débats programmatiques s'ouvrent avec la proposition de David Lisnard de mettre en concurrence la Sécurité sociale et les complémentaires santé."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "Bercy a revu à la baisse ses anticipations de croissance pour les années 2026 et 2027."
+    },
+    {
+      "id": "retraites",
+      "evolution": "Le débat public a abordé la question de l'équilibre intergénérationnel et du niveau de vie des retraités face aux actifs."
+    }
+  ]
+}

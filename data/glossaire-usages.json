@@ -3,6 +3,13 @@
   "notions": {
     "politique-budgetaire": [
       {
+        "date": "2026-12-13",
+        "id": "e7f354047077",
+        "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
         "date": "2026-12-12",
         "id": "22f110538393",
         "titre": "Etats-Unis : le Congrès adopte un budget et évite la paralysie avant Noël",
@@ -189,6 +196,38 @@
         "id": "6825d2c17a9c",
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "bien-public": [
+      {
+        "date": "2026-12-13",
+        "id": "27a613f910e2",
+        "titre": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-28",
+        "id": "a7d0da833210",
+        "titre": "Climat : la facture à 70 milliards d'euros par an de l'UE pour faire face au choc à + 3 °C",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "innovation": [
+      {
+        "date": "2026-12-13",
+        "id": "112e7f5520af",
+        "titre": "«On a besoin de chiffre d’affaires» : les jeux de société peuvent-ils venir à la rescousse des libraires ?",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "f20fe6245a2b",
+        "titre": "1 400 milliards de dollars de valorisation : l'ambition folle d'Anthropic pour son entrée en Bourse",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1944,15 +1983,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "innovation": [
-      {
-        "date": "2026-11-12",
-        "id": "f20fe6245a2b",
-        "titre": "1 400 milliards de dollars de valorisation : l'ambition folle d'Anthropic pour son entrée en Bourse",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "boucle-prix-salaires": [
       {
         "date": "2026-11-09",
@@ -2064,15 +2094,6 @@
         "id": "f94cfe6471fd",
         "titre": "Comment l’industrie allemande a changé de position face à la Chine",
         "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "bien-public": [
-      {
-        "date": "2026-10-28",
-        "id": "a7d0da833210",
-        "titre": "Climat : la facture à 70 milliards d'euros par an de l'UE pour faire face au choc à + 3 °C",
-        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],

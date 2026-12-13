@@ -1,7 +1,34 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12T20:29:26+01:00",
+  "mis_a_jour_le": "2026-12-13T01:13:07+01:00",
   "entrees": [
+    {
+      "d": "2026-12-13",
+      "i": "e7f354047077",
+      "t": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+      "r": "Le ministre de l'économie Roland Lescure a annoncé que l'État et ses opérateurs prendront en charge plus de la moitié de l'effort supplémentaire de 4 milliards d'euros prévu pour le budget. Ces coupes, annoncées pour ramener le déficit public à 5 % du PIB, toucheront tous les ministères sauf ceux ayant traversé des crises structurelles, comme l'éducation nationale, l'enseignement supérieur et l'agriculture.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-13",
+      "i": "27a613f910e2",
+      "t": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+      "r": "Les ministères de la santé, du travail et de l'économie ont été visés par des cyberattaques sans vol de données constaté. Cet événement intervient après la mise en demeure de la DGFiP par la Cnil à la suite d'intrusions ayant entraîné l'été dernier le vol de données de près d'un million de particuliers et de professionnels.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-13",
+      "i": "112e7f5520af",
+      "t": "«On a besoin de chiffre d’affaires» : les jeux de société peuvent-ils venir à la rescousse des libraires ?",
+      "r": "Confrontés à l'érosion de leurs marges, certains libraires choisissent de diversifier leur offre vers les jeux de société, un marché ayant presque doublé depuis 2017. Cette transition commerciale comporte néanmoins des risques de gestion pour les commerces concernés.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
     {
       "d": "2026-12-12",
       "i": "22f110538393",

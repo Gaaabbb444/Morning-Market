@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12T20:30:16+01:00",
+  "mis_a_jour_le": "2026-12-13T01:13:16+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement a engagé sa responsabilité via l'article 49.3 sur les volets recettes de l'État et de la Sécurité sociale, tout en évitant le renversement grâce à la position du Rassemblement national. Parallèlement, l'exécutif a révisé à la baisse sa prévision de croissance pour 2027 de 1 % à 0,5 %, contraignant Bercy à réajuster ses hypothèses économiques. Les débats budgétaires doivent désormais se poursuivre à l'Assemblée nationale sous une contrainte macroéconomique accrue.",
-      "ou_en_est_on_maj_le": "2026-12-12",
+      "ou_en_est_on": "Le gouvernement précise les modalités de l'effort d'économies supplémentaire de 4 milliards d'euros rendu nécessaire pour maintenir la trajectoire de déficit public. Selon le ministre de l'Économie Roland Lescure, l'État et ses opérateurs prendront en charge plus de la moitié de ce montant, les ministères de l'Éducation, du Supérieur et de l'Agriculture étant toutefois exemptés. Ces arbitrages de dépenses interviennent après le recours à l'article 49.3 sur les volets recettes de l'État et de la Sécurité sociale.",
+      "ou_en_est_on_maj_le": "2026-12-13",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1130,6 +1130,17 @@
               "titre": "OPINION. « La Fonction publique n’est pas le problème, elle est la solution ! », par Luc Farré, secrétaire général de l’UNSA Fonction Publique",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/41573667863431/opinion-la-fonction-publique-n-est-pas-le-probleme-elle-est-la-solution-par-luc-farre-secretaire-general-de-l-unsa-fonction-publique"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "resume": "Le ministre de l'Économie Roland Lescure annonce que l'État et ses opérateurs prendront en charge plus de la moitié de l'effort supplémentaire de 4 milliards d'euros, tous les ministères étant mis à contribution sauf l'éducation nationale, l'enseignement supérieur et l'agriculture.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12T20:28:00+01:00",
+  "mis_a_jour_le": "2026-12-13T01:12:39+01:00",
   "indicateurs": [
     {
       "id": "cac40",
@@ -451,7 +451,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:56+01:00"
+      "dernier_succes": "2026-12-13T01:12:22+01:00"
     },
     {
       "id": "eurostoxx50",
@@ -902,7 +902,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:56+01:00"
+      "dernier_succes": "2026-12-13T01:12:22+01:00"
     },
     {
       "id": "sp500",
@@ -1341,7 +1341,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:56+01:00"
+      "dernier_succes": "2026-12-13T01:12:22+01:00"
     },
     {
       "id": "brent",
@@ -1788,7 +1788,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:56+01:00"
+      "dernier_succes": "2026-12-13T01:12:23+01:00"
     },
     {
       "id": "or",
@@ -2235,7 +2235,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:57+01:00"
+      "dernier_succes": "2026-12-13T01:12:23+01:00"
     },
     {
       "id": "eur-usd",
@@ -2778,7 +2778,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:57+01:00"
+      "dernier_succes": "2026-12-13T01:12:31+01:00"
     },
     {
       "id": "taux-depot-bce",
@@ -3385,7 +3385,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:58+01:00"
+      "dernier_succes": "2026-12-13T01:12:34+01:00"
     },
     {
       "id": "taux-10-ans-france",
@@ -3560,7 +3560,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:59+01:00"
+      "dernier_succes": "2026-12-13T01:12:38+01:00"
     },
     {
       "id": "inflation-france",
@@ -3771,7 +3771,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:27:59+01:00"
+      "dernier_succes": "2026-12-13T01:12:38+01:00"
     },
     {
       "id": "inflation-zone-euro",
@@ -3982,7 +3982,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:28:00+01:00"
+      "dernier_succes": "2026-12-13T01:12:39+01:00"
     },
     {
       "id": "chomage-france",
@@ -4189,7 +4189,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:28:00+01:00"
+      "dernier_succes": "2026-12-13T01:12:39+01:00"
     },
     {
       "id": "pib-france",
@@ -4304,7 +4304,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-12T20:28:00+01:00"
+      "dernier_succes": "2026-12-13T01:12:39+01:00"
     }
   ]
 }
