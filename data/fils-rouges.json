@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-13T19:59:45+01:00",
+  "mis_a_jour_le": "2026-12-14T00:53:55+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -2593,8 +2593,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les prétendants à l'élection présidentielle poursuivent la déclinaison de leurs propositions économiques et fiscales. David Lisnard met en avant une réforme de la CSG pour réduire l'écart d'imposition entre revenus du travail et revenus des inactifs. Ces annonces s'ajoutent aux projets déjà débattus sur l'organisation de l'assurance-maladie, la fiscalité locale et l'encadrement des loyers. Les divergences se creusent entre les approches axées sur l'incitation par l'offre de travail et celles privilégiant le fléchage public des ressources.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "Les prétendants à l'élection présidentielle poursuivent la déclinaison de leurs propositions économiques et fiscales. Outre les débats sur la fiscalité du travail, le statut, les salaires et les retraites des fonctionnaires reviennent désormais au cœur des discussions politiques. Ces sujets s'ajoutent aux projets déjà présentés sur l'organisation des services publics, le logement et le fléchage de l'épargne. Les échanges mettent ainsi en lumière des visions contrastées sur le rôle et le coût de l'emploi public face aux impératifs budgétaires.",
+      "ou_en_est_on_maj_le": "2026-12-14",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3140,6 +3140,17 @@
               "titre": "Pour que \"le travail paye\", David Lisnard veut \"aligner la CSG des revenus du travail sur les revenus des inactifs\"",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/pour-que-le-travail-paye-david-lisnard-veut-aligner-la-csg-des-revenus-du-travail-sur-les-revenus-des-inactifs_AV-202612130345.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "resume": "La situation de la fonction publique s'impose dans les débats de la campagne présidentielle, avec des discussions centrées sur la sécurité de l'emploi, les rémunérations et les retraites des agents.",
+          "liens": [
+            {
+              "titre": "Salaires, avantages... Les fonctionnaires au cœur de la campagne présidentielle",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

@@ -1,7 +1,151 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-13T19:58:44+01:00",
+  "mis_a_jour_le": "2026-12-14T00:53:45+01:00",
   "entrees": [
+    {
+      "d": "2026-12-14",
+      "i": "2dfc4e59b963",
+      "t": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+      "r": "Le trafic est perturbé lundi sur le RER A ainsi que sur les lignes L et J du Transilien en raison d'une grève. Les salariés mobilisés s'opposent à l'ouverture à la concurrence et revendiquent le maintien de leurs droits sociaux.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "5d2dbb3b2474",
+      "t": "Salaires, avantages... Les fonctionnaires au cœur de la campagne présidentielle",
+      "r": "À l'approche de l'élection présidentielle, les débats politiques se focalisent sur la situation des fonctionnaires. Les discussions portent notamment sur la sécurité de l'emploi, l'évolution des salaires et l'avenir des retraites.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "bb725b5d9c40",
+      "t": "Quantique : les Armées passent à la vitesse supérieure, Pasqal et C12 hors course",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "3b7fd49b6d41",
+      "t": "« Il sera difficile de remonter la pente » : les Occidentaux vont négocier en ordre dispersé avec Xi Jinping en marge d'un G20 rétréci",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "bce723b63031",
+      "t": "« Américains et Européens commettent une grave erreur en voulant éliminer les déficits commerciaux bilatéraux, ça n'a aucun sens »",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "c6a0f66290b8",
+      "t": "Le fonds Parvus conteste le remaniement chez Accor et cible de nouveau Sébastien Bazin",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "b621b5cf6b6a",
+      "t": "Quand Marine Le Pen s'en prend aux banques",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "c0b5f475c179",
+      "t": "Après de longues semaines d'incertitude, Lecornu s'apprête à sortir par le haut de son marathon budgétaire",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "963c3b3595cf",
+      "t": "Le budget 2027 est mauvais, vive le budget 2027 !",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "07c4c8c9d250",
+      "t": "« On ne construit pas une politique du logement pour cinq ans quand les Français engagent leur avenir pour vingt ans »",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "325804558eed",
+      "t": "Présidentielle 2027 : pourquoi le coût des élections s'envole",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "4d04de392f9e",
+      "t": "Avec sa nouvelle usine Zyn, Philip Morris fait des Etats-Unis sa vitrine de l'avenir sans fumée",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "01bd5650935c",
+      "t": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "d6faef0944ba",
+      "t": "Jusqu'à 60 % de plus aux péages﻿ : face à la hausse des taxes, Vinci menace de faire flamber le prix des autoroutes",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "cc51e9375235",
+      "t": "Leonardo et Avio, une envolée plus patriotique que financière",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "64ec852e8e02",
+      "t": "« J'ai pu apprendre à mon père à gérer ses finances en 1h30 » : comment l'IA révolutionne la gestion de son argent",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
     {
       "d": "2026-12-13",
       "i": "e7f354047077",
