@@ -1,7 +1,34 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-14T00:53:45+01:00",
+  "mis_a_jour_le": "2026-12-14T21:42:05+01:00",
   "entrees": [
+    {
+      "d": "2026-12-14",
+      "i": "aa581f2e411b",
+      "t": "Budget 2027 : Sébastien Lecornu surmonte quatre nouvelles motions de censure et déclenche deux nouveaux 49.3",
+      "r": "L'Assemblée nationale a rejeté quatre nouvelles motions de censure déposées par la gauche, permettant l'adoption de la première partie du budget 2027. Le Premier ministre a ensuite engagé un nouveau 49.3 sur la seconde partie consacrée aux dépenses de l'État.",
+      "c": "desequilibres",
+      "s": "Toute l'Europe",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "85438ec1e74f",
+      "t": "Les opérateurs et ministères mis à contribution, la surtaxe sur les grandes entreprises alourdie... Sébastien Lecornu lève le voile sur la version définitive du budget 2027",
+      "r": "Le Premier ministre a présenté les derniers arbitrages de la version définitive du budget 2027 pour viser un déficit public de 5 %. Les mesures prévoient la mise à contribution des opérateurs et des ministères ainsi que l'alourdissement de la surtaxe sur les grandes entreprises.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "d22aeaf5f531",
+      "t": "Budget 2027 : ce que Sébastien Lecornu a changé dans sa copie pour éviter la censure",
+      "r": "Le texte budgétaire retenu modifie le projet initial en revalorisant le barème de l'impôt sur le revenu, en protégeant certains retraités, en assouplissant la fiscalité des bailleurs et en augmentant la contribution des grandes entreprises. Ces modifications ont été introduites afin de limiter les risques de censure.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
     {
       "d": "2026-12-14",
       "i": "2dfc4e59b963",
@@ -31,6 +58,42 @@
     },
     {
       "d": "2026-12-14",
+      "i": "3ded6ce0a47b",
+      "t": "Londres pointe le renseignement russe après une cyberattaque « destructrice » contre une infrastructure énergétique",
+      "r": "Le Royaume-Uni impute à la Russie une cyberattaque destructrice menée cet été contre son secteur énergétique.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "1cabb511dbc3",
+      "t": "Johann Chapoutot : « Le réarmement de l'Allemagne a aussi une raison économique »",
+      "r": "L'historien Johann Chapoutot analyse les dynamiques politiques et les motivations économiques sous-tendant le réarmement de l'Allemagne face aux évolutions électorales récentes.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "1ddeda061365",
+      "t": "Vols habités : à Rome, tous les chemins mènent aussi vers l'orbite basse",
+      "r": "L'Agence spatiale européenne signe un accord avec la société Vast et prépare le lancement d'un véhicule spatial habité pour assurer sa présence en orbite basse.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "cd711559fdd4",
+      "t": "OPINION. « Contrat d'électricité : attendre une baisse des prix n'est pas une stratégie »",
+      "r": "Face à la hausse des prix de l'électricité dépassant les 110 €/MWh pour 2027, les entreprises doivent s'engager rapidement dans leurs contrats.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
       "i": "3b7fd49b6d41",
       "t": "« Il sera difficile de remonter la pente » : les Occidentaux vont négocier en ordre dispersé avec Xi Jinping en marge d'un G20 rétréci",
       "r": "",
@@ -45,6 +108,33 @@
       "r": "",
       "c": "mondialisation",
       "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "629bad1a0407",
+      "t": "\"Cela tuera l'industrie européenne\": le patron de Renault veut imposer aux constructeurs chinois ce que Pékin a imposé aux Européens il y a 30 ans",
+      "r": "Le directeur général de Renault demande à Bruxelles de conditionner l'implantation des constructeurs chinois en Europe à des transferts de technologie.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "5e100068f059",
+      "t": "Pour Xi Jinping, « la Chine n'est pas la source des problèmes de l'Europe »",
+      "r": "Le président chinois Xi Jinping a estimé lors d'une rencontre avec l'UE que la Chine n'est pas la source des difficultés européennes.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "c6cbc332be71",
+      "t": "Promettant la \"fin de la naïveté\", les eurodéputés vont plus loin que la Commission en proposant de limiter l'accès des pays partenaires à la \"préférence européenne\"",
+      "r": "Les eurodéputés proposent de restreindre l'accès des pays partenaires à la préférence européenne afin de renforcer la protection économique de l'Union.",
+      "c": "mondialisation",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -64,6 +154,33 @@
       "c": "finance",
       "s": "Les Echos",
       "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "98882891e1ff",
+      "t": "La BCE s'apprête à finir 2026 sur une hausse de taux",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "76642cb15384",
+      "t": "Mastercard, Visa, American Express… comment les Européens dépendent des États-Unis pour leurs paiements par carte",
+      "r": "Les paiements par carte bancaire dépassent pour la première fois les espèces dans la zone euro, révélant une dépendance aux réseaux de paiement américains.",
+      "c": "finance",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "76f5587fd794",
+      "t": "La Banque du Japon devrait relever ses taux vendredi",
+      "r": "La Banque du Japon devrait procéder à une nouvelle hausse de ses taux d'intérêt.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
     },
     {
       "d": "2026-12-14",
@@ -103,6 +220,60 @@
     },
     {
       "d": "2026-12-14",
+      "i": "ee814b1cf46f",
+      "t": "Sébastien Lecornu a maintenu la mesure dans le budget malgré son rejet par le Parlement: Canal+ dénonce \"l'hostilité persistante\" du gouvernement qui veut relever la TVA de 10 à 20% sur la télévision payante",
+      "r": "Malgré l'opposition du Parlement, le gouvernement a maintenu via l'article 49.3 la hausse de la TVA de 10 à 20% sur la télévision payante dans le budget 2027.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "5880ff64caba",
+      "t": "Le Maroc et la Tunisie, victimes collatérales de la loi sur le « made in Europe » dans le secteur automobile",
+      "r": "Le Parlement européen examine l'« Industrial Accelerator Act », un texte instaurant une préférence européenne qui inquiète le Maroc et la Tunisie.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "7548a3095a47",
+      "t": "Interdiction des réseaux sociaux aux moins de 15 ans : la Commission européenne laisse la France poursuivre son projet de loi",
+      "r": "La Commission européenne autorise la France à poursuivre son projet de loi visant à interdire les réseaux sociaux aux moins de 15 ans.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "d8c514276cf0",
+      "t": "Mercosur, immigration, soutien à l'Ukraine… le détail des votes des députés français au Parlement européen",
+      "r": "Le Parlement européen a adopté un accord provisoire concernant un système commun de retour des ressortissants de pays tiers en séjour irrégulier.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "c45a9fc6f2bb",
+      "t": "L'agenda européen : les principaux événements prévus du 14 au 20 décembre 2026",
+      "r": "Les ministres des Affaires étrangères de l'Union européenne réunis à Bruxelles doivent examiner un 22e paquet de sanctions contre la Russie.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "ad4c901012bc",
+      "t": "Fleuves et oiseaux : voici à quoi vont ressembler les futurs billets en euros",
+      "r": "La Banque centrale européenne a choisi d'illustrer les futurs billets en euros, prévus pour les années 2030, avec des thèmes d'oiseaux et de paysages européens.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
       "i": "4d04de392f9e",
       "t": "Avec sa nouvelle usine Zyn, Philip Morris fait des Etats-Unis sa vitrine de l'avenir sans fumée",
       "r": "",
@@ -139,12 +310,57 @@
     },
     {
       "d": "2026-12-14",
+      "i": "f384652e33a0",
+      "t": "\"La plus grave crise depuis la fin de la Seconde Guerre mondiale\": Nexity va supprimer plus d'un quart de ses effectifs de promotion et d'aménagement, alors que les ventes de logements neufs s'effondrent",
+      "r": "Le promoteur immobilier Nexity annonce la suppression de 475 postes, soit 27% de ses effectifs de promotion, afin de faire face à la crise du secteur.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-14",
       "i": "64ec852e8e02",
       "t": "« J'ai pu apprendre à mon père à gérer ses finances en 1h30 » : comment l'IA révolutionne la gestion de son argent",
       "r": "",
       "c": "epargne",
       "s": "Les Echos",
       "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "7f8c07e6eaf1",
+      "t": "Comment de nombreuses fortunes françaises échappent à l'impôt sur le revenu ?",
+      "r": "Selon Bercy, plus de 13 000 foyers assujettis à l'impôt sur la fortune immobilière n'ont acquitté aucun impôt sur le revenu en 2024.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "7218e9fac6de",
+      "t": "« Ouvrir la boîte de Pandore de la rémunération des dépôts, c’est remettre en cause le crédit immobilier à taux fixe pour tous »",
+      "r": "La proposition de rémunérer les comptes courants, portée par Marine Le Pen, fait l'objet de débats sur ses risques pour le modèle du crédit immobilier à taux fixe.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-14",
+      "i": "e23fee5278e7",
+      "t": "[Comparatif] Quels pays de l'UE comptent le plus de propriétaires et de locataires ?",
+      "r": "Les taux de propriétaires et de locataires varient fortement selon les pays européens, certains États de l'Est affichant des taux de propriétaires très élevés.",
+      "c": "epargne",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-14",
+      "i": "33768c4f5249",
+      "t": "« Se préoccuper du patrimoine des enfants dès leur naissance traduit les doutes de nos sociétés sur leur capacité à assurer la prospérité des générations futures »",
+      "r": "Doter chaque enfant d'un petit capital est une proposition évoquée par plusieurs responsables politiques, soulevant des questions économiques et sociales.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
     },
     {
       "d": "2026-12-13",

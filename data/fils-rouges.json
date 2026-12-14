@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-14T00:53:55+01:00",
+  "mis_a_jour_le": "2026-12-14T21:46:07+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le projet de budget pour 2027 achève son parcours institutionnel dans un climat politique tendu issu de la dissolution. Le texte de la Sécurité sociale intègre de nouvelles coupes de dépenses, notamment sur les allocations chômage et de rentrée scolaire. En parallèle, des ajustements ciblés par amendement, comme sur les indemnités de fin de carrière des pilotes, visent à désamorcer des contestations sectorielles. Le gouvernement cherche ainsi à sceller l'adoption définitive des textes malgré les critiques récurrentes des oppositions sur les choix d'économies.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "Le projet de budget pour 2027 poursuit son adoption mouvementée alors que le gouvernement a de nouveau engagé sa responsabilité par l'article 49.3, provoquant le rejet de nouvelles motions de censure. Le texte finalisé intègre notamment une contribution accrue des grandes entreprises, une hausse de la TVA sur la télévision payante et une baisse des dotations aux collectivités locales, suscitant de vives critiques de la part des oppositions et des élus locaux. L'exécutif cherche ainsi à maintenir la trajectoire de réduction du déficit public tout en naviguant dans un équilibre parlementaire très fragile.",
+      "ou_en_est_on_maj_le": "2026-12-14",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1156,6 +1156,27 @@
               "titre": "Budget 2027 : comment Lecornu a gagné son pari",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/politique/budget-2027-comment-lecornu-a-gagne-son-pari"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "resume": "Le gouvernement a eu de nouveau recours à l'article 49.3 pour faire adopter la première partie du budget 2027, entraînant le rejet de nouvelles motions de censure et intégrant une surtaxe sur les grandes entreprises ainsi que la hausse de la TVA sur la télévision payante.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : Sébastien Lecornu surmonte quatre nouvelles motions de censure et déclenche deux nouveaux 49.3",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+            },
+            {
+              "titre": "Les opérateurs et ministères mis à contribution, la surtaxe sur les grandes entreprises alourdie... Sébastien Lecornu lève le voile sur la version définitive du budget 2027",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/les-operateurs-et-ministeres-mis-a-contribution-la-surtaxe-sur-les-grandes-entreprises-alourdie-sebastien-lecornu-leve-le-voile-sur-la-version-definitive-du-budget-2027_AD-202612140748.html"
+            },
+            {
+              "titre": "Sébastien Lecornu a maintenu la mesure dans le budget malgré son rejet par le Parlement: Canal+ dénonce \"l'hostilité persistante\" du gouvernement qui veut relever la TVA de 10 à 20% sur la télévision payante",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
             }
           ]
         }
@@ -2593,7 +2614,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les prétendants à l'élection présidentielle poursuivent la déclinaison de leurs propositions économiques et fiscales. Outre les débats sur la fiscalité du travail, le statut, les salaires et les retraites des fonctionnaires reviennent désormais au cœur des discussions politiques. Ces sujets s'ajoutent aux projets déjà présentés sur l'organisation des services publics, le logement et le fléchage de l'épargne. Les échanges mettent ainsi en lumière des visions contrastées sur le rôle et le coût de l'emploi public face aux impératifs budgétaires.",
+      "ou_en_est_on": "Les prétendants à l'élection présidentielle continuent de préciser leurs propositions économiques et fiscales, abordant des thématiques variées telles que la flexibilité du marché du travail, la fiscalité et la place de la fonction publique. Les propositions de simplification, à l'instar du contrat de travail unique, alimentent les débats sur la dynamisation de l'activité. Ces visions contrastées mettent en lumière des approches divergentes sur la régulation de l'emploi et le rôle de l'État.",
       "ou_en_est_on_maj_le": "2026-12-14",
       "evenements": [
         {
@@ -3145,12 +3166,22 @@
         },
         {
           "date": "2026-12-14",
-          "resume": "La situation de la fonction publique s'impose dans les débats de la campagne présidentielle, avec des discussions centrées sur la sécurité de l'emploi, les rémunérations et les retraites des agents.",
+          "resume": "Le candidat David Lisnard propose la création d'un contrat de travail unique pour simplifier les embauches, tandis que la presse internationale s'interroge sur son positionnement et son programme économique.",
           "liens": [
             {
               "titre": "Salaires, avantages... Les fonctionnaires au cœur de la campagne présidentielle",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/elections/salaires-avantages-les-fonctionnaires-au-c-ur-de-la-campagne-presidentielle_8328075.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Plus de CDI ni de CDD : le contrat de travail unique proposé par David Lisnard pourrait-il vraiment faciliter les embauches ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-cdi-ni-de-cdd-le-contrat-de-travail-unique-propose-par-david-lisnard-pourrait-il-vraiment-faciliter-les-embauches-20261214"
+            },
+            {
+              "titre": "« Milei français », « déconcertant », « véritable surprise » : la presse étrangère face à la « Lisnard mania »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/milei-francais-deconcertant-veritable-surprise-la-presse-etrangere-sempare-de-la-lisnard-mania"
             }
           ]
         }
@@ -3167,8 +3198,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Face à l'offensive commerciale des constructeurs automobiles chinois, l'Union européenne tente d'adapter son cadre réglementaire. Un texte intitulé « accélérateur industriel européen » est mis à l'étude pour valoriser les fabrications locales et le « Made in Europe ». Cette initiative s'inscrit dans la volonté de Bruxelles de réduire les dépendances stratégiques des Vingt-Sept. La définition de critères stricts de préférence européenne suscite toutefois des discussions complexes sur les chaînes de valeur industrielles.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "null",
+      "ou_en_est_on_maj_le": "2026-12-14",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3341,6 +3372,22 @@
               "titre": "Le \"Made in Europe\" à l'épreuve, pour contrer la concurrence des voitures électriques chinoises",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-made-in-europe-a-l-epreuve-pour-contrer-la-concurrence-des-voitures-electriques-chinoises_8282981.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "resume": "Le patron de Renault appelle l'Union européenne à conditionner l'implantation des constructeurs automobiles chinois à des transferts de technologie, tandis que le président chinois Xi Jinping conteste toute responsabilité de son pays dans les difficultés économiques européennes.",
+          "liens": [
+            {
+              "titre": "\"Cela tuera l'industrie européenne\": le patron de Renault veut imposer aux constructeurs chinois ce que Pékin a imposé aux Européens il y a 30 ans",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/cela-tuera-l-industrie-europeenne-le-patron-de-renault-veut-imposer-aux-constructeurs-chinois-ce-que-pekin-a-impose-aux-europeens-il-y-a-30-ans_AN-202612140687.html"
+            },
+            {
+              "titre": "Pour Xi Jinping, « la Chine n'est pas la source des problèmes de l'Europe »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/pour-xi-jinping-la-chine-nest-pas-la-source-des-problemes-de-leurope"
             }
           ]
         }
@@ -3744,8 +3791,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française demeure freinée par une consommation prudente face aux pressions sur le pouvoir d'achat. L'insertion sur le marché de l'emploi montre des signes de durcissement, avec un taux de chômage des 15-24 ans à 20 % et un délai moyen de sept mois pour l'accès au premier poste des jeunes diplômés. Dans le tissu industriel, les pouvoirs publics continuent d'intervenir au cas par cas, à l'image du prêt de 4 millions d'euros accordé par l'État pour consolider la reprise de Duralex. L'atonie générale de la croissance continue de peser sur les perspectives des entreprises.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "L'activité économique française reste pénalisée par des pressions persistantes sur le pouvoir d'achat, une grande partie des salariés du secteur privé constatant une érosion de leurs revenus depuis 2021. Le secteur de la construction subit de plein fouet la crise du logement, illustré par d'importantes suppressions d'effectifs chez les principaux promoteurs. Sur le marché du travail, l'insertion des jeunes demeure difficile et les entreprises continuent d'évoluer dans un climat d'atonie de la croissance.",
+      "ou_en_est_on_maj_le": "2026-12-14",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4921,6 +4968,22 @@
               "titre": "«Ils font plus attention» : sur les marchés, les commerçants moroses face aux difficultés financières de leurs clients",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conso/ils-font-plus-attention-sur-les-marches-les-commercants-moroses-face-aux-difficultes-financieres-de-leurs-clients-20261213"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "resume": "Le promoteur immobilier Nexity annonce la suppression de 475 postes pour faire face à la crise du secteur, tandis qu'une étude indique que près de 40 % des salariés ont perdu du pouvoir d'achat entre 2021 et 2026.",
+          "liens": [
+            {
+              "titre": "\"La plus grave crise depuis la fin de la Seconde Guerre mondiale\": Nexity va supprimer plus d'un quart de ses effectifs de promotion et d'aménagement, alors que les ventes de logements neufs s'effondrent",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/la-plus-grave-crise-depuis-la-fin-de-la-seconde-guerre-mondiale-nexity-va-supprimer-plus-d-un-quart-de-ses-effectifs-alors-que-les-ventes-de-logements-neufs-s-effondrent_AD-202612140694.html"
+            },
+            {
+              "titre": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html"
             }
           ]
         }
