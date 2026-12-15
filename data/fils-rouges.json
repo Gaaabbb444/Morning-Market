@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-14T21:46:07+01:00",
+  "mis_a_jour_le": "2026-12-15T06:22:49+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le projet de budget pour 2027 poursuit son adoption mouvementée alors que le gouvernement a de nouveau engagé sa responsabilité par l'article 49.3, provoquant le rejet de nouvelles motions de censure. Le texte finalisé intègre notamment une contribution accrue des grandes entreprises, une hausse de la TVA sur la télévision payante et une baisse des dotations aux collectivités locales, suscitant de vives critiques de la part des oppositions et des élus locaux. L'exécutif cherche ainsi à maintenir la trajectoire de réduction du déficit public tout en naviguant dans un équilibre parlementaire très fragile.",
-      "ou_en_est_on_maj_le": "2026-12-14",
+      "ou_en_est_on": "Le projet de budget 2027 continue de susciter des débats intenses. Le gouvernement maintient la surtaxe sur les grandes entreprises et envisage une contribution accrue des plus riches, comme le soulignent les chefs d’entreprise. Les prélèvements obligatoires, déjà à 46 % du PIB en 2025, restent au cœur des discussions sur la charge fiscale globale. Les oppositions critiquent ces mesures, estimant qu’elles aggravent la pression fiscale sur les ménages et les entreprises.",
+      "ou_en_est_on_maj_le": "2026-12-15",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1177,6 +1177,22 @@
               "titre": "Sébastien Lecornu a maintenu la mesure dans le budget malgré son rejet par le Parlement: Canal+ dénonce \"l'hostilité persistante\" du gouvernement qui veut relever la TVA de 10 à 20% sur la télévision payante",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/entreprises/culture-loisirs/sebastien-lecornu-a-maintenu-la-mesure-dans-le-budget-malgre-son-rejet-par-le-parlement-canal-denonce-l-hostilite-persistante-du-gouvernement-qui-veut-relever-la-tva-de-10-a-20-sur-la-television-payante_AD-202612140729.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "resume": "Les prélèvements obligatoires ont atteint 46 % du PIB en 2025, plaçant la France en tête de l’Europe en matière de fiscalité, tandis que le débat se poursuit sur la surtaxe des sociétés et la contribution des plus riches dans le projet de budget 2027.",
+          "liens": [
+            {
+              "titre": "Comment la France est-elle devenue la championne d'Europe des prélèvements obligatoires ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/impots/comment-la-france-est-elle-devenue-la-championne-d-europe-des-prelevements-obligatoires_8329413.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Taxer davantage les plus riches : deux patrons, deux visions de la justice fiscale",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-justice-fiscale_8329410.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

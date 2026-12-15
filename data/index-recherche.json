@@ -1,7 +1,160 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-14T21:42:05+01:00",
+  "mis_a_jour_le": "2026-12-15T06:18:37+01:00",
   "entrees": [
+    {
+      "d": "2026-12-15",
+      "i": "ad336d3eaa4d",
+      "t": "Comment la France est-elle devenue la championne d'Europe des prélèvements obligatoires ?",
+      "r": "Les prélèvements obligatoires en France ont atteint 46 % du PIB en 2025, plaçant le pays au premier rang des nations les plus taxées d'Europe.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-15",
+      "i": "ba0f257e5d2e",
+      "t": "« 50 sites les plus polluants » : comment l’industrie baisse ses émissions… en produisant moins",
+      "r": "Les 50 sites industriels français les plus émetteurs ont diminué leurs émissions de gaz à effet de serre de 34 % depuis 2019, une baisse attribuable au recul de l'activité plutôt qu'aux projets de décarbonation, freinés par les coûts et l'instabilité réglementaire.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "4c2b99d83911",
+      "t": "Les États-Unis signent des accords commerciaux avec le Vietnam et l'Inde au G20",
+      "r": "Au sommet du G20, les États-Unis ont signé des accords commerciaux avec l'Inde et le Vietnam visant à réduire les droits de douane sur les exportations américaines agricoles, de défense et d'aéronautique.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "472136c9b7ea",
+      "t": "Aéronautique : la Chine fonce, l’Europe cale",
+      "r": "L'Agence de l'Union européenne pour la sécurité aérienne (AESA) souffre d'un manque criant de moyens qui ralentit l'innovation européenne, alors que l'industrie aéronautique chinoise progresse rapidement.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "330db1a51284",
+      "t": "Moins de gaz, plus d’électricité : Engie poursuit sa stratégie de cessions pour se désendetter et rééquilibrer son portefeuille",
+      "r": "Engie a annoncé la cession de 30 % de sa filiale de stockage de gaz Storengy à la Caisse des dépôts, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros, afin de se désendetter et de se repositionner vers l'électricité.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "5fd8774dac49",
+      "t": "L’industrie française réduit sa pollution en partie grâce à… la désindustrialisation",
+      "r": "Un rapport indique que la baisse de l'empreinte carbone des grands sites industriels français est principalement liée à un ralentissement de l'activité.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "3abd9446ce5a",
+      "t": "« Ce serait trompeur d'affirmer que la décarbonation n'a pas avancé » : les usines françaises les plus émettrices de CO2 enregistrent des progrès... et quelques reculs",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "bdfc2df9c5ec",
+      "t": "Ces milliards que les entreprises étrangères versent chaque année à la Russie",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-15",
+      "i": "ee2113a861a8",
+      "t": "En France, le déclin de la manne des touristes russes pourrait s'accélérer",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "67af3e499db4",
+      "t": "Taxer davantage les plus riches : deux patrons, deux visions de la justice fiscale",
+      "r": "Dans le cadre de la discussion sur le budget et la fiscalité des entreprises, des chefs d'entreprise expriment des points de vue divergents sur une contribution accrue des plus riches.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-15",
+      "i": "95dff28c8af1",
+      "t": "Taxes : les Français veulent plus de justice fiscale",
+      "r": "À l'approche de la présidentielle, le mécontentement face au niveau et à l'utilisation des prélèvements obligatoires alimente les attentes de justice fiscale.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-15",
+      "i": "f899d167411e",
+      "t": "PME : seuls 42% des étudiants envisagent d'y travailler",
+      "r": "Une enquête de LinkedIn révèle que moins d'un étudiant sur deux envisage de travailler dans une PME.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "1d2d47138b1e",
+      "t": "Vers une révolution de la voiture autonome en Europe ? Tesla attend le feu vert de l’UE",
+      "r": "L'Union européenne pourrait autoriser l'utilisation du système de conduite assistée de Tesla en centre-ville, sous la vigilance du conducteur.",
+      "c": "ue",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "0e8532a493fe",
+      "t": "Airbags Takata : les automobilistes lésés seront indemnisés après un accord historique entre Que Choisir Ensemble et Stellantis",
+      "r": "Un accord entre Que Choisir Ensemble et Stellantis prévoit l'indemnisation de plus d'un million de propriétaires de véhicules équipés d'airbags Takata.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "8f5298d21854",
+      "t": "Le scandale Nvidia profitera-t-il aux fabricants de puces rivaux ?",
+      "r": "La position de Nvidia sur son marché est interrogée à la suite d'un scandale impliquant son dirigeant.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "f806fef5ee58",
+      "t": "Engie va réduire sa dette en cédant 30 % de sa filiale Storengy France à la CDC",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-15",
+      "i": "46f9ebe783e0",
+      "t": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
+      "r": "Le droit français encadre les risques liés aux fuites de données et aux relations amoureuses au travail, notamment sous l'angle du conflit d'intérêts.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2026-12-14",
       "i": "aa581f2e411b",
