@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-15T06:18:37+01:00",
+  "mis_a_jour_le": "2026-12-16T01:14:17+01:00",
   "entrees": [
+    {
+      "d": "2026-12-16",
+      "i": "7b961169a884",
+      "t": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
+      "r": "Le président chinois Xi Jinping a implicitement admis l'existence de déséquilibres dans les échanges commerciaux, tout en rejetant l'instauration d'entraves au commerce et en défendant le libre-échange.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "df0b30e555dc",
+      "t": "Les marchés financiers bousculés par les doutes sur l’IA et les hausses de taux",
+      "r": "Wall Street et les principales places boursières mondiales connaissent un net repli, déstabilisées par le relèvement des taux d'intérêt et les interrogations sur la rentabilité de l'intelligence artificielle.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "c6686e5a5ca6",
+      "t": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
+      "r": "Lors du sommet du G20, Donald Trump a rejeté toute régulation multilatérale de l'IA, envisageant seulement un cadre restreint aux États-Unis et à la Chine, tandis qu'Emmanuel Macron a appelé à anticiper les risques.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "7698d0d6dee2",
+      "t": "Arrêts maladie : le gouvernement prêt à accepter une poursuite de la négociation des partenaires sociaux",
+      "r": "Les syndicats et le patronat ont sollicité un délai supplémentaire jusqu'en février pour négocier une réforme structurelle des arrêts maladie, demande accueillie favorablement par le gouvernement.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "f59dc8a437c5",
+      "t": "Prix immobilier : plus de 3% de baisse à Nantes, Orléans et Grenoble",
+      "r": "Selon les Notaires de France, les ventes de logements anciens ralentissent sous l'effet de taux de crédit excédant 4 % sur 25 ans, entraînant une baisse des prix des appartements de plus de 3 % à Nantes, Orléans et Grenoble.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "49367f00afdb",
+      "t": "Pour \"renforcer les capacités de calcul souveraines en Europe\", Mistral annonce un financement de 229 millions d'euros dans son centre en Essonne grâce à un soutien de l'État",
+      "r": "Mistral annonce un investissement de 229 millions d'euros dans son centre en Essonne, soutenu par l'État via Bpifrance.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "2132ca53e309",
+      "t": "Airbus peut-il sauver la croissance française ?",
+      "r": "Airbus doit livrer un nombre record d'appareils en fin d'année pour atteindre son objectif, ce qui devrait stimuler la croissance française.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "2be193008b27",
+      "t": "Uranium : Orano intensifie ses explorations pour répondre à la relance du nucléaire",
+      "r": "Orano intensifie ses projets d'exploration d'uranium pour répondre à la relance du nucléaire et anticipe un doublement de la demande d'ici 2040.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "eeb54013ef73",
+      "t": "Industrie française : comprendre le décrochage",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "8f5137057411",
+      "t": "Au G20, Vladimir Poutine défend sa guerre en Ukraine, les Européens lui opposent un front uni",
+      "r": "Lors du sommet du G20, les Européens ont opposé un front uni pour condamner l'intervention militaire russe en Ukraine défendue par Vladimir Poutine.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "ac6fda7041d5",
+      "t": "L'accord de livraison de barils conclu entre Donald Trump et Vladimir Poutine est finalement tombé à l'eau: la Russie assure avoir trouvé \"d'autres acheteurs\" pour le diesel qui était destiné aux États-Unis",
+      "r": "L'accord de livraison de diesel entre Donald Trump et Vladimir Poutine a échoué en raison de contestations juridiques aux États-Unis.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "c8bdce64c1b7",
+      "t": "Les Néerlandais en veulent aux Etats-Unis de s'ingérer dans leur commerce de puces avec la Chine",
+      "r": "Le Congrès américain envisage une nouvelle législation visant les fabricants chinois de semi-conducteurs, ce qui inquiète les fournisseurs européens et asiatiques.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "b78b33ba4be6",
+      "t": "« J'ai cru que j'allais mourir asphyxié » : douze heures d'enfer à bord d'un gazier frappé deux fois par l'Iran",
+      "r": "Des attaques de missiles contre un navire gazier illustrent le coût humain de l'approvisionnement énergétique dans le Golfe.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "bfe1c341c35f",
+      "t": "2027 sera l'année des obligations adossées aux puces électroniques",
+      "r": "Un financement à court terme adossé à des semi-conducteurs pourrait émerger pour aider le marché à s'ajuster.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "6dbc32319bb8",
+      "t": "La France et le reste de l’Europe sont toujours à la traîne sur les introductions en Bourse",
+      "r": "La France et l'Europe maintiennent un retard persistant sur les introductions en Bourse par rapport aux volumes enregistrés aux États-Unis.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "c394059e4867",
+      "t": "La Banque de France et Euroclear lancent la tokenisation d'un marché de 300 milliards d'euros",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "32fc565fea04",
+      "t": "Pernod Ricard : «un décollage en Bourse, sinon rien ?» L’analyse technique et financière du Loup de Zurich",
+      "r": "Analyse financière de l'action Pernod Ricard, caractérisée par un rendement de dividende élevé malgré la frilosité des analystes.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "dbdbe8942b7f",
+      "t": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
+      "r": "Le ministre des Transports a dénoncé les propositions d'augmentation des tarifs formulées par Vinci en réponse au triplement d'une taxe sur le chiffre d'affaires des concessionnaires.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "8cbb8696ebf6",
+      "t": "\"À cette allure-là, le SMIC passera devant moi\" : ils gagnent à peine plus que le salaire minimum",
+      "r": "En France, 147 secteurs affichant un salaire minimum sous le SMIC devaient ouvrir des négociations pour revaloriser les rémunérations.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "404f10b5a91d",
+      "t": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
+      "r": "Le projet de budget 2027 prévoit de réduire de 52,5 millions d'euros les compensations de l'État versées aux régions pour les lignes de TER.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "4f9aedb5fce8",
+      "t": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+      "r": "Les députés du groupe Renaissance protestent contre la volonté gouvernementale de modifier rétroactivement des règles fiscales dans le cadre du budget 2027.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "626734471abb",
+      "t": "«Simplifier les échanges à l’intérieur de l’Europe» : Bruxelles veut abattre les frontières nationales qui compliquent le recyclage",
+      "r": "La Commission européenne présente un ensemble législatif pour simplifier les échanges liés au recyclage et réduire la dépendance aux matières premières étrangères.",
+      "c": "ue",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "e97ba0c4eca3",
+      "t": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+      "r": "La Commission européenne souhaite encadrer le management algorithmique pour interdire les licenciements par l'IA et consacrer le droit à la déconnexion.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "6be76942a5dc",
+      "t": "Comment l’UE veut empêcher qu’une IA puisse décider seule du licenciement d’un salarié",
+      "r": "La Commission européenne a présenté un texte législatif pour empêcher qu'une intelligence artificielle puisse décider seule du licenciement d'un salarié.",
+      "c": "ue",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "666189ead765",
+      "t": "Première refonte majeure des billets en euros dévoilée",
+      "r": "La Banque centrale européenne dévoile un projet de refonte des billets en euros, intégrant des thèmes liés aux oiseaux et aux rivières pour une circulation au début des années 2030.",
+      "c": "ue",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "a73c48a1e76d",
+      "t": "Meta écope d'une amende de 275 millions pour abus de position dominante dans la publicité en ligne",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "1c4075726780",
+      "t": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
+      "r": "Le groupe pharmaceutique britannique AstraZeneca a annoncé le rachat de l'entreprise américaine Rhythm Pharmaceuticals pour plus de 10 milliards de dollars.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "0af7f9b42d82",
+      "t": "200 milliards d'euros au cours des 10 prochaines années: le concurrent italien de la SNCF annonce des investissements massifs, notamment pour se développer en France",
+      "r": "Le groupe ferroviaire public italien Ferrovie dello Stato annonce des investissements massifs sur dix ans pour renforcer ses liaisons et sa flotte en France.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "0e74c7daa3c7",
+      "t": "Les renouvelables ne sont pas assez rentables: le géant britannique BP annonce vouloir réduire ses coûts de fonctionnement de 30% d'ici 2030 en se rencentrant sur le pétrole et le gaz",
+      "r": "Jugeant les renouvelables peu rentables, le groupe BP réduit ses coûts de 30% d'ici 2030 pour se recentrer sur les hydrocarbures.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "d4d1bdcfd3e7",
+      "t": "Donations : Sébastien Lecornu soigne les ménages aisés dans le budget 2027",
+      "r": "Le Premier ministre favorise dans le budget 2027 les dons de sommes d'argent exonérés de droits pour les ménages aisés.",
+      "c": "epargne",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "69697f90a3fa",
+      "t": "Immobilier : les cinq chiffres qui illustrent les difficultés du marché en 2026",
+      "r": "Les Notaires de France dressent un bilan annuel morose du marché immobilier en 2026, présageant une année 2027 difficile.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "945c1064547e",
+      "t": "« Les Français n’en veulent plus » : déclassées, les passoires thermiques voient leur prix plonger",
+      "r": "Le marché immobilier en berne, marqué par des taux de crédit supérieurs à 4 %, entraîne une baisse des prix des logements mal notés sur le plan énergétique.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "129c93386dde",
+      "t": "La forêt restera-t-elle une valeur refuge face au changement climatique ?",
+      "r": "Les mégafeux de l'été 2026 imposent d'adapter la gestion des forêts face au changement climatique pour préserver leur statut de valeur refuge.",
+      "c": "epargne",
+      "s": "L'Opinion",
+      "f": null
+    },
     {
       "d": "2026-12-15",
       "i": "ad336d3eaa4d",

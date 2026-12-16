@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-15T06:22:49+01:00",
+  "mis_a_jour_le": "2026-12-16T01:14:43+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le projet de budget 2027 continue de susciter des débats intenses. Le gouvernement maintient la surtaxe sur les grandes entreprises et envisage une contribution accrue des plus riches, comme le soulignent les chefs d’entreprise. Les prélèvements obligatoires, déjà à 46 % du PIB en 2025, restent au cœur des discussions sur la charge fiscale globale. Les oppositions critiquent ces mesures, estimant qu’elles aggravent la pression fiscale sur les ménages et les entreprises.",
-      "ou_en_est_on_maj_le": "2026-12-15",
+      "ou_en_est_on": "Le projet de budget 2027 fait face à des contestations juridiques et politiques croissantes, y compris au sein du camp gouvernemental avec la contestation par les députés Renaissance de la fiscalisation rétroactive des ruptures conventionnelles. Les mesures d'économies, comme la coupe de 52,5 millions d'euros sur les TER régionaux et le durcissement fiscal sur les concessions autoroutières, provoquent de vives frictions avec les élus locaux et les opérateurs. Parallèlement, le gouvernement introduit des allègements temporaires sur les donations d'argent pour 2027 et réintègre la pénalité financière pour les rendez-vous médicaux non honorés. Ces arbitrages multiples maintiennent une forte incertitude sur l'équilibre final des textes financiers.",
+      "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1195,6 +1195,37 @@
               "url": "https://www.franceinfo.fr/economie/taxer-davantage-les-plus-riches-deux-patrons-deux-visions-de-la-justice-fiscale_8329410.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "Les arbitrages du projet de budget 2027 suscitent de vives tensions, marquées par la saisine du Conseil constitutionnel par les députés Renaissance contre la baisse rétroactive de l'exonération des indemnités de rupture et par des passes d'armes sur les péages et les dotations aux TER.",
+          "liens": [
+            {
+              "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/les-deputes-renaissance-denoncent-des-mesures-retroactives-du-budget-2027-et-veulent-saisir-le-conseil-constitutionnel_8330679.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Taxe sur les ruptures de contrat : la fronde des macronistes contre le gouvernement",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/taxe-sur-les-ruptures-de-contrat-la-fronde-des-macronistes-contre-le-gouvernement"
+            },
+            {
+              "titre": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html"
+            },
+            {
+              "titre": "Budget 2027 : des lignes de TER menacées dans trois régions en raison d’une baisse des compensations annuelles versées par l’Etat",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/15/budget-2027-des-lignes-de-ter-menacees-dans-trois-regions-en-raison-d-une-baisse-des-compensations-annuelles-versees-par-l-etat_6821910_823448.html"
+            },
+            {
+              "titre": "Les Français bientôt frappés d’une «taxe lapin» s’ils n’honorent pas un rendez-vous médical",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-un-rendez-vous-medical-20261215"
+            }
+          ]
         }
       ]
     },
@@ -2153,6 +2184,17 @@
               "url": "https://www.lefigaro.fr/conjoncture/petrole-apres-une-baisse-en-2026-l-offre-mondiale-devrait-fortement-rebondir-en-2027-20261211"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "Les attaques de missiles contre un navire gazier dans le Golfe soulignent la persistance des risques pesant sur la sécurité des flux énergétiques maritimes.",
+          "liens": [
+            {
+              "titre": "« J'ai cru que j'allais mourir asphyxié » : douze heures d'enfer à bord d'un gazier frappé deux fois par l'Iran",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/jai-cru-que-jallais-mourir-asphyxie-douze-heures-denfer-a-bord-dun-gazier-frappe-deux-fois-par-liran"
+            }
+          ]
         }
       ]
     },
@@ -2616,6 +2658,17 @@
               "titre": "Guerre en Ukraine : selon Trump, Poutine aurait accepté deux cessez-le-feu pour les fêtes de Noël et du Nouvel An",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/guerre-en-ukraine-selon-trump-poutine-aurait-accepte-deux-cessez-le-feu-pour-les-fetes-de-noel-et-du-nouvel-an"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "Lors du sommet du G20 à Miami, les dirigeants européens ont affiché un front uni pour dénoncer la politique militaire de Vladimir Poutine, présent aux réunions alors que le président ukrainien n'était pas invité.",
+          "liens": [
+            {
+              "titre": "Au G20, Vladimir Poutine défend sa guerre en Ukraine, les Européens lui opposent un front uni",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/au-g20-vladimir-poutine-defend-sa-guerre-en-ukraine-les-europeens-lui-opposent-un-front-uni/"
             }
           ]
         }
@@ -3547,8 +3600,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "En marge des discussions budgétaires, le chef du gouvernement propose un relèvement du plafond d'exonération fiscale sur les donations familiales. Cette mesure vise à faciliter la circulation du capital entre générations et à stimuler l'activité du marché immobilier. Elle intervient dans un climat de vifs arbitrages patrimoniaux, marqués parallèlement par l'examen au Sénat d'une hausse de la fiscalité sur l'assurance-vie et le fléchage accru des livrets réglementés.",
-      "ou_en_est_on_maj_le": "2026-12-11",
+      "ou_en_est_on": "Le gouvernement a confirmé son intention d'alléger la fiscalité pesant sur les transmissions en ciblant les dons d'argent consentis au cours de l'année 2027. Cette mesure, destinée à faciliter les transferts de capitaux, s'inscrit au cœur des discussions budgétaires de fin d'année. Elle suscite toutefois des critiques sur l'avantage fiscal ainsi octroyé aux ménages aisés. Le devenir de ces dispositions dépend désormais de l'adoption définitive du texte budgétaire et de son examen constitutionnel.",
+      "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3793,6 +3846,17 @@
               "url": "https://www.capital.fr/votre-argent/heritage-les-francais-voudraient-l-aide-de-leurs-parents-a-37-ans-la-chronique-de-jean-jacques-manceau-1532515"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "Le Premier ministre Sébastien Lecornu a intégré dans les arbitrages du budget 2027 un dispositif favorisant les transmissions de sommes d'argent exonérées ou à taux réduit tout au long de l'année 2027.",
+          "liens": [
+            {
+              "titre": "Donations : Sébastien Lecornu soigne les ménages aisés dans le budget 2027",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/67584579474897/donations-sebastien-lecornu-soigne-les-menages-aises-dans-le-budget-2027"
+            }
+          ]
         }
       ]
     },
@@ -3807,8 +3871,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste pénalisée par des pressions persistantes sur le pouvoir d'achat, une grande partie des salariés du secteur privé constatant une érosion de leurs revenus depuis 2021. Le secteur de la construction subit de plein fouet la crise du logement, illustré par d'importantes suppressions d'effectifs chez les principaux promoteurs. Sur le marché du travail, l'insertion des jeunes demeure difficile et les entreprises continuent d'évoluer dans un climat d'atonie de la croissance.",
-      "ou_en_est_on_maj_le": "2026-12-14",
+      "ou_en_est_on": "La situation économique française demeure tiraillée entre atonie sectorielle et tensions sur le pouvoir d'achat. L'ouverture des négociations salariales met en lumière le retard de 147 branches professionnelles par rapport au SMIC, suscitant l'insatisfaction des organisations syndicales. Dans le secteur du bâtiment, la hausse des coûts de production freine à +0,7 % au troisième trimestre 2026, tandis que la progression des loyers s'établit à 1,1 % sur un an. Les espoirs de soutien de l'activité en fin d'année reposent en partie sur les livraisons record attendues chez les grands industriels comme Airbus.",
+      "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5002,6 +5066,37 @@
               "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "Alors que 147 branches professionnelles affichent des salaires minimaux inférieurs au SMIC, le comité de suivi des salaires s'est réuni sur fond de vives réserves syndicales, tandis que les coûts de la construction ont ralenti à +0,7 % au troisième trimestre.",
+          "liens": [
+            {
+              "titre": "\"À cette allure-là, le SMIC passera devant moi\" : ils gagnent à peine plus que le salaire minimum",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/a-cette-allure-la-le-smic-passera-devant-moi-ils-gagnent-a-peine-plus-que-le-salaire-minimum_8330889.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Les négociations pour augmenter les salaires débutent au ministère du Travail, mais \"le compte n'y est pas\", dénonce la CGT",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/pouvoir-achat/les-negociations-pour-augmenter-les-salaires-debutent-au-ministere-du-travail-mais-le-compte-n-y-est-pas-denonce-la-cgt_8330406.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Au troisième trimestre 2026, les coûts de production dans la construction augmentent de 0,7 % sur un trimestre et de 4,9 % sur un an",
+              "source": "INSEE",
+              "url": "https://www.insee.fr/fr/statistiques/9195876"
+            },
+            {
+              "titre": "Entre juillet et octobre 2026, les loyers augmentent de 0,2 %",
+              "source": "INSEE",
+              "url": "https://www.insee.fr/fr/statistiques/9187874"
+            },
+            {
+              "titre": "Airbus peut-il sauver la croissance française ?",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-airbus-peut-il-sauver-la-croissance-francaise_VN-202612150743.html"
+            }
+          ]
         }
       ]
     },
@@ -5016,8 +5111,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le modèle économique de l'intelligence artificielle fait face à la réalité de ses coûts opérationnels, les entreprises constatant une envolée de leurs dépenses lors du déploiement à grande échelle. Le secteur demeure très vorace en capitaux et en dette pour financer ses infrastructures et ses microprocesseurs de pointe. Parallèlement, l'intégration de deux entreprises technologiques au top 100 mondial de l'armement illustre l'accélération de l'usage militaire de l'IA. Ces dynamiques renforcent l'imbrication étroite entre enjeux technologiques, rentabilité financière et souveraineté géopolitique.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "Le fossé réglementaire se creuse entre l'Europe et les États-Unis sur l'intelligence artificielle : tandis que la Commission européenne propose d'interdire les licenciements automatiques par algorithme et d'instaurer un droit à la déconnexion, Washington rejette toute gouvernance internationale globale. Parallèlement, la France soutient les capacités de calcul souveraines via une garantie publique de 229 millions d'euros accordée à Mistral. Sur les marchés, les doutes grandissent quant aux retours sur investissement du secteur face au maintien de taux d'intérêt élevés. Les géants technologiques s'allient par ailleurs pour contrer l'utilisation de l'IA dans des opérations étrangères de désinformation.",
+      "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6092,6 +6187,37 @@
               "titre": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "La Commission européenne a présenté une législation visant à interdire les licenciements décidés exclusivement par une IA, tandis qu'au sommet du G20, Donald Trump a rejeté toute régulation multilatérale du secteur.",
+          "liens": [
+            {
+              "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html"
+            },
+            {
+              "titre": "Comment l’UE veut empêcher qu’une IA puisse décider seule du licenciement d’un salarié",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/comment-l-ue-veut-empecher-qu-une-ia-puisse-decider-seule-du-licenciement-d-un-salarie-20261215"
+            },
+            {
+              "titre": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/au-g20-trump-rejette-categoriquement-tout-systeme-international-de-regulation-de-l-ia-20261215"
+            },
+            {
+              "titre": "Pour \"renforcer les capacités de calcul souveraines en Europe\", Mistral annonce un financement de 229 millions d'euros dans son centre en Essonne grâce à un soutien de l'État",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/pour-renforcer-les-capacites-de-calcul-souveraines-en-europe-mistral-annonce-un-financement-de-229-millions-d-euros-grace-a-un-soutien-de-l-etat_AD-202612150822.html"
+            },
+            {
+              "titre": "Désinformation : OpenAI, Anthropic et Meta s'unissent pour contrer une opération russe",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/desinformation-openai-anthropic-et-meta-s-unissent-pour-contrer-une-operation-russe-20261215"
             }
           ]
         }
