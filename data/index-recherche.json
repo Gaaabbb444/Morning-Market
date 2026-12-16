@@ -1,7 +1,25 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T16:26:40+01:00",
+  "mis_a_jour_le": "2026-12-16T19:59:58+01:00",
   "entrees": [
+    {
+      "d": "2026-12-16",
+      "i": "a7411203d2e7",
+      "t": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+      "r": "L'Union européenne et l'Inde ont signé le 16 décembre un accord commercial qualifié par Ursula von der Leyen de plus grande zone de libre-échange au monde, à l'occasion de la visite à Bruxelles du Premier ministre indien Narendra Modi.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "27632072c08b",
+      "t": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
+      "r": "En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire. Ces motions répondent aux 49.3 déclenchés lundi par le premier ministre sur la dernière partie de ces textes, portant sur les dépenses. Le texte est désormais considéré comme adopté par l’Assemblée en nouvelle lecture, et doit être transmis dans la foulée au Sénat.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
     {
       "d": "2026-12-16",
       "i": "7b961169a884",
@@ -28,24 +46,6 @@
       "c": "mondialisation",
       "s": "Le Figaro",
       "f": "intelligence-artificielle"
-    },
-    {
-      "d": "2026-12-16",
-      "i": "7698d0d6dee2",
-      "t": "Arrêts maladie : le gouvernement prêt à accepter une poursuite de la négociation des partenaires sociaux",
-      "r": "Les syndicats et le patronat ont sollicité un délai supplémentaire jusqu'en février pour négocier une réforme structurelle des arrêts maladie, demande accueillie favorablement par le gouvernement.",
-      "c": "desequilibres",
-      "s": "Le Monde",
-      "f": null
-    },
-    {
-      "d": "2026-12-16",
-      "i": "27632072c08b",
-      "t": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
-      "r": "En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire. Ces motions répondent aux 49.3 déclenchés lundi par le premier ministre sur la dernière partie de ces textes, portant sur les dépenses. Le texte est désormais considéré comme adopté par l’Assemblée en nouvelle lecture, et doit être transmis dans la foulée au Sénat.",
-      "c": "desequilibres",
-      "s": "Le Figaro",
-      "f": "budget-2027"
     },
     {
       "d": "2026-12-16",

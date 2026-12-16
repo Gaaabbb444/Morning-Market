@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T04:48:39+01:00",
+  "mis_a_jour_le": "2026-12-16T20:00:08+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le projet de budget 2027 fait face à des contestations juridiques et politiques croissantes, y compris au sein du camp gouvernemental avec la contestation par les députés Renaissance de la fiscalisation rétroactive des ruptures conventionnelles. Les mesures d'économies, comme la coupe de 52,5 millions d'euros sur les TER régionaux et le durcissement fiscal sur les concessions autoroutières, provoquent de vives frictions avec les élus locaux et les opérateurs. Parallèlement, le gouvernement introduit des allègements temporaires sur les donations d'argent pour 2027 et réintègre la pénalité financière pour les rendez-vous médicaux non honorés. Ces arbitrages multiples maintiennent une forte incertitude sur l'équilibre final des textes financiers.",
+      "ou_en_est_on": "L'examen du budget 2027 traverse une crise ouverte au Parlement, marquée par le départ de l'hémicycle des sénateurs de la droite et du centre opposés aux arbitrages gouvernementaux. Cette fronde s'ajoute aux contestations internes au camp présidentiel et aux saisines du Conseil constitutionnel. Les tensions persistantes entre l'exécutif et les parlementaires accentuent l'incertitude quant à l'issue définitive des textes financiers.",
       "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
@@ -1198,7 +1198,7 @@
         },
         {
           "date": "2026-12-16",
-          "resume": "Les arbitrages du projet de budget 2027 suscitent de vives tensions, marquées par la saisine du Conseil constitutionnel par les députés Renaissance contre la baisse rétroactive de l'exonération des indemnités de rupture et par des passes d'armes sur les péages et les dotations aux TER.",
+          "resume": "Les sénateurs de la droite et du centre ont quitté l'hémicycle pour dénoncer la « mascarade budgétaire » du gouvernement, suscitant une vive réplique du Premier ministre Sébastien Lecornu.",
           "liens": [
             {
               "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
@@ -3253,6 +3253,17 @@
               "url": "https://www.lopinion.fr/politique/milei-francais-deconcertant-veritable-surprise-la-presse-etrangere-sempare-de-la-lisnard-mania"
             }
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "resume": "La filière de la pêche prépare un ensemble de propositions destinées aux candidats à l'élection présidentielle, portant notamment sur la simplification réglementaire et le renouvellement de la flotte.",
+          "liens": [
+            {
+              "titre": "La pêche française espère se relancer à l'occasion de la présidentielle",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/la-peche-francaise-espere-se-relancer-a-loccasion-de-la-presidentielle"
+            }
+          ]
         }
       ]
     },
@@ -3871,7 +3882,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "La situation économique française demeure tiraillée entre atonie sectorielle et tensions sur le pouvoir d'achat. L'ouverture des négociations salariales met en lumière le retard de 147 branches professionnelles par rapport au SMIC, suscitant l'insatisfaction des organisations syndicales. Dans le secteur du bâtiment, la hausse des coûts de production freine à +0,7 % au troisième trimestre 2026, tandis que la progression des loyers s'établit à 1,1 % sur un an. Les espoirs de soutien de l'activité en fin d'année reposent en partie sur les livraisons record attendues chez les grands industriels comme Airbus.",
+      "ou_en_est_on": "L'Insee confirme le ralentissement de l'économie française avec une croissance attendue à 0,2 % au quatrième trimestre 2026, puis limitée à 0,1 % par trimestre début 2027. L'activité reste freinée par un déficit public supérieur à 5 % du PIB ainsi que par l'attentisme des ménages et des entreprises dans l'attente des échéances politiques. Dans l'immobilier neuf, la crise s'aggrave avec un recul de plus de 20 % des transactions sur trois mois.",
       "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
@@ -5069,7 +5080,7 @@
         },
         {
           "date": "2026-12-16",
-          "resume": "Alors que 147 branches professionnelles affichent des salaires minimaux inférieurs au SMIC, le comité de suivi des salaires s'est réuni sur fond de vives réserves syndicales, tandis que les coûts de la construction ont ralenti à +0,7 % au troisième trimestre.",
+          "resume": "L'Insee prévoit une croissance atone de 0,2 % au quatrième trimestre 2026 puis de 0,1 % aux premier et deuxième trimestres 2027, sur fond d'attentisme des ménages et des entreprises et d'un déficit supérieur à 5 % du PIB.",
           "liens": [
             {
               "titre": "\"À cette allure-là, le SMIC passera devant moi\" : ils gagnent à peine plus que le salaire minimum",
@@ -5111,7 +5122,7 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le fossé réglementaire se creuse entre l'Europe et les États-Unis sur l'intelligence artificielle : tandis que la Commission européenne propose d'interdire les licenciements automatiques par algorithme et d'instaurer un droit à la déconnexion, Washington rejette toute gouvernance internationale globale. Parallèlement, la France soutient les capacités de calcul souveraines via une garantie publique de 229 millions d'euros accordée à Mistral. Sur les marchés, les doutes grandissent quant aux retours sur investissement du secteur face au maintien de taux d'intérêt élevés. Les géants technologiques s'allient par ailleurs pour contrer l'utilisation de l'IA dans des opérations étrangères de désinformation.",
+      "ou_en_est_on": "L'expansion des infrastructures d'IA s'accélère avec le partenariat industriel entre STMicroelectronics et Amazon ainsi que la demande du Pentagone de mobiliser 50 milliards de dollars pour des centres de données. Néanmoins, le secteur subit des pressions financières liées au coût du capital et à la hausse des taux d'intérêt. Sur le plan juridique, des États américains ont engagé des poursuites contre les principaux concepteurs de modèles afin de faire reconnaître leur responsabilité pour d'éventuels dommages.",
       "ou_en_est_on_maj_le": "2026-12-16",
       "evenements": [
         {
@@ -6192,7 +6203,7 @@
         },
         {
           "date": "2026-12-16",
-          "resume": "La Commission européenne a présenté une législation visant à interdire les licenciements décidés exclusivement par une IA, tandis qu'au sommet du G20, Donald Trump a rejeté toute régulation multilatérale du secteur.",
+          "resume": "STMicroelectronics a signé un accord majeur avec Amazon pour approvisionner ses centres de données, tandis que le Pentagone sollicite 50 milliards de dollars pour ses capacités d'IA et que plusieurs États américains poursuivent en justice OpenAI, Anthropic et Google.",
           "liens": [
             {
               "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",

@@ -1,104 +1,30 @@
 {
   "version_schema": 1,
   "notions": {
-    "protectionnisme": [
+    "politique-commerciale-commune": [
       {
         "date": "2026-12-16",
-        "id": "7b961169a884",
-        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-24",
-        "id": "fc3047a3f321",
-        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "5458919a91fe",
-        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
-        "source": "BFM Business",
+        "id": "a7411203d2e7",
+        "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+        "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-10-29",
-        "id": "62751b6eb3f6",
-        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "taux-directeurs": [
-      {
-        "date": "2026-12-16",
-        "id": "df0b30e555dc",
-        "titre": "Les marchés financiers bousculés par les doutes sur l’IA et les hausses de taux",
-        "source": "Le Figaro",
+        "id": "056c2ab4fc3a",
+        "titre": "Shein, Temu : amendes, contrôles, taxes, le bilan du gouvernement un an après le scandale",
+        "source": "Capital",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-04",
-        "id": "8a8c94ba4410",
-        "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "650bce487d22",
-        "titre": "Une inflation qui grimpe à 3,8% et une croissance qui bondit à 4,3%: l'économie américaine tourne à plein régime et pourrait contraindre la Fed à relever encore ses taux",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "759845822a92",
-        "titre": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-30",
-        "id": "7bd3c0d5e104",
-        "titre": "La BCE maintient son principal taux directeur inchangé, à 2,5%",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-29",
-        "id": "8130eddc625c",
-        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
+        "date": "2026-10-18",
+        "id": "f94cfe6471fd",
+        "titre": "Comment l’industrie allemande a changé de position face à la Chine",
         "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "effets-de-reseau-marches-bifaces": [
-      {
-        "date": "2026-12-16",
-        "id": "c6686e5a5ca6",
-        "titre": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "29949a4e1ec4",
-        "titre": "Panne mondiale d'Outlook : Microsoft annonce la fin de l'incident",
-        "source": "L'Opinion",
         "contexte": "Top 5 du jour"
       }
     ],
     "deficit-public-et-solde-primaire": [
-      {
-        "date": "2026-12-16",
-        "id": "7698d0d6dee2",
-        "titre": "Arrêts maladie : le gouvernement prêt à accepter une poursuite de la négociation des partenaires sociaux",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
       {
         "date": "2026-12-16",
         "id": "27632072c08b",
@@ -259,6 +185,105 @@
         "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
         "source": "Le Figaro",
         "contexte": "Top 5 du jour"
+      }
+    ],
+    "protectionnisme": [
+      {
+        "date": "2026-12-16",
+        "id": "7b961169a884",
+        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-24",
+        "id": "fc3047a3f321",
+        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "5458919a91fe",
+        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "62751b6eb3f6",
+        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "taux-directeurs": [
+      {
+        "date": "2026-12-16",
+        "id": "df0b30e555dc",
+        "titre": "Les marchés financiers bousculés par les doutes sur l’IA et les hausses de taux",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-04",
+        "id": "8a8c94ba4410",
+        "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "650bce487d22",
+        "titre": "Une inflation qui grimpe à 3,8% et une croissance qui bondit à 4,3%: l'économie américaine tourne à plein régime et pourrait contraindre la Fed à relever encore ses taux",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "759845822a92",
+        "titre": "Interest rate rises likely in coming months, Bank of England’s chief economist says",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-30",
+        "id": "7bd3c0d5e104",
+        "titre": "La BCE maintient son principal taux directeur inchangé, à 2,5%",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "8130eddc625c",
+        "titre": "La Réserve fédérale américaine choisit d’attendre avant de relever de nouveau ses taux, malgré l’inflation",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "effets-de-reseau-marches-bifaces": [
+      {
+        "date": "2026-12-16",
+        "id": "c6686e5a5ca6",
+        "titre": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "29949a4e1ec4",
+        "titre": "Panne mondiale d'Outlook : Microsoft annonce la fin de l'incident",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "regionalisation": [
+      {
+        "date": "2026-12-16",
+        "id": "a7411203d2e7",
+        "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+        "source": "Toute l'Europe",
+        "contexte": "Concept du jour"
       }
     ],
     "politique-budgetaire": [
@@ -2215,22 +2240,6 @@
         "id": "3bfe3b4cc9ea",
         "titre": "Cryptomonnaies : le plateforme Binance victime d'un piratage estimé à 5,6 milliards d'euros",
         "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-commerciale-commune": [
-      {
-        "date": "2026-10-29",
-        "id": "056c2ab4fc3a",
-        "titre": "Shein, Temu : amendes, contrôles, taxes, le bilan du gouvernement un an après le scandale",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-18",
-        "id": "f94cfe6471fd",
-        "titre": "Comment l’industrie allemande a changé de position face à la Chine",
-        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
     ],
