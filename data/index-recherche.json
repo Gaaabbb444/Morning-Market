@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T04:46:56+01:00",
+  "mis_a_jour_le": "2026-12-16T16:26:40+01:00",
   "entrees": [
     {
       "d": "2026-12-16",
@@ -40,12 +40,12 @@
     },
     {
       "d": "2026-12-16",
-      "i": "f59dc8a437c5",
-      "t": "Prix immobilier : plus de 3% de baisse à Nantes, Orléans et Grenoble",
-      "r": "Selon les Notaires de France, les ventes de logements anciens ralentissent sous l'effet de taux de crédit excédant 4 % sur 25 ans, entraînant une baisse des prix des appartements de plus de 3 % à Nantes, Orléans et Grenoble.",
-      "c": "epargne",
-      "s": "Capital",
-      "f": null
+      "i": "27632072c08b",
+      "t": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
+      "r": "En l’absence de soutien du RN, deux motions déposées d’un côté par les Insoumis, écologistes et communistes et de l’autre par le PS ont échoué à plus d’une centaine de voix de la majorité absolue nécessaire. Ces motions répondent aux 49.3 déclenchés lundi par le premier ministre sur la dernière partie de ces textes, portant sur les dépenses. Le texte est désormais considéré comme adopté par l’Assemblée en nouvelle lecture, et doit être transmis dans la foulée au Sénat.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
     },
     {
       "d": "2026-12-16",
@@ -82,6 +82,15 @@
       "c": "croissance",
       "s": "Les Echos",
       "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-16",
+      "i": "13f3204cd7d7",
+      "t": "Newcleo commence les tests de son petit réacteur modulaire",
+      "r": "La start-up franco-italienne Newcleo teste un réacteur modulaire refroidi au plomb, simulant son fonctionnement en Italie.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
     },
     {
       "d": "2026-12-16",
@@ -166,6 +175,15 @@
     },
     {
       "d": "2026-12-16",
+      "i": "faae442bccf8",
+      "t": "Budget européen : pourquoi les industriels s'inquiètent ?",
+      "r": "Les négociations du prochain budget européen inquiètent les industriels de l'aérospatial et de la défense, craignant une réduction des financements.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-16",
       "i": "dbdbe8942b7f",
       "t": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
       "r": "Le ministre des Transports a dénoncé les propositions d'augmentation des tarifs formulées par Vinci en réponse au triplement d'une taxe sur le chiffre d'affaires des concessionnaires.",
@@ -247,6 +265,15 @@
     },
     {
       "d": "2026-12-16",
+      "i": "9f4269492ede",
+      "t": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+      "r": "Gabriel Attal présente ses propositions pour la présidentielle axées sur la protection du marché européen face à la concurrence et la réduction des dépendances.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-16",
       "i": "a73c48a1e76d",
       "t": "Meta écope d'une amende de 275 millions pour abus de position dominante dans la publicité en ligne",
       "r": "",
@@ -325,6 +352,15 @@
       "c": "epargne",
       "s": "L'Opinion",
       "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "f1ff524c7976",
+      "t": "« Jamais je n’aurais imaginé perdre autant d’argent ! » Pourquoi une trentaine d’épargnants portent plainte contre Crédit mutuel Arkéa et Praemia REIM",
+      "r": "Les investisseurs attaquent la banque et la société de gestion au pénal pour escroquerie et pratiques commerciales trompeuses. En cause : des fonds immobiliers qui ont mal tourné.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-15",

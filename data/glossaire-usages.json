@@ -40,13 +40,6 @@
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-16",
-        "id": "f59dc8a437c5",
-        "titre": "Prix immobilier : plus de 3% de baisse à Nantes, Orléans et Grenoble",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
         "date": "2026-12-04",
         "id": "8a8c94ba4410",
         "titre": "Etats-Unis : l'emploi subit un repli inattendu et place la Fed face à un dilemme",
@@ -104,6 +97,13 @@
         "id": "7698d0d6dee2",
         "titre": "Arrêts maladie : le gouvernement prêt à accepter une poursuite de la négociation des partenaires sociaux",
         "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-16",
+        "id": "27632072c08b",
+        "titre": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
+        "source": "Le Figaro",
         "contexte": "Top 5 du jour"
       },
       {
@@ -258,43 +258,6 @@
         "id": "2f73fb7a1b50",
         "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
         "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "paradoxe-de-solow-paradoxe-de-la-productivite": [
-      {
-        "date": "2026-12-16",
-        "id": "df0b30e555dc",
-        "titre": "Les marchés financiers bousculés par les doutes sur l’IA et les hausses de taux",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "fbf73cf622a6",
-        "titre": "Les offres d'emploi décrochent dans les métiers les plus exposés à l'IA",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "1103153f6e1f",
-        "titre": "\"Je n'aurais jamais imaginé qu'elle soit aussi élevée\": contrairement à l'Europe, la productivité redécolle aux États-Unis mais pas encore grâce à l’IA",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-23",
-        "id": "d81b9e74fa94",
-        "titre": "Il engloutit des centaines de milliards dans l'IA sans savoir quand (et si) ils rapporteront: Mark Zuckerberg glace les marchés, Meta chute lourdement à Wall Street",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-18",
-        "id": "11308ac14c50",
-        "titre": "\"Nous on se pose la question de freiner...\": l'IA génère déjà un tiers de la croissance américaine, presque rien en France: pourquoi les milliards investis dans les data centers ne rapportent pas encore",
-        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1939,6 +1902,36 @@
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
         "contexte": "Concept du jour"
+      }
+    ],
+    "paradoxe-de-solow-paradoxe-de-la-productivite": [
+      {
+        "date": "2026-11-22",
+        "id": "fbf73cf622a6",
+        "titre": "Les offres d'emploi décrochent dans les métiers les plus exposés à l'IA",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-09",
+        "id": "1103153f6e1f",
+        "titre": "\"Je n'aurais jamais imaginé qu'elle soit aussi élevée\": contrairement à l'Europe, la productivité redécolle aux États-Unis mais pas encore grâce à l’IA",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-23",
+        "id": "d81b9e74fa94",
+        "titre": "Il engloutit des centaines de milliards dans l'IA sans savoir quand (et si) ils rapporteront: Mark Zuckerberg glace les marchés, Meta chute lourdement à Wall Street",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-18",
+        "id": "11308ac14c50",
+        "titre": "\"Nous on se pose la question de freiner...\": l'IA génère déjà un tiers de la croissance américaine, presque rien en France: pourquoi les milliards investis dans les data centers ne rapportent pas encore",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
       }
     ],
     "inflation-par-la-demande-et-par-les-couts": [
