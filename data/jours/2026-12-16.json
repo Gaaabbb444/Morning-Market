@@ -1,7 +1,7 @@
 {
   "version_schema": 1,
   "date": "2026-12-16",
-  "genere_le": "2026-12-16T01:14:17+01:00",
+  "genere_le": "2026-12-16T04:46:56+01:00",
   "mode_ia": "ia",
   "passages": [
     {
@@ -10,6 +10,14 @@
       "mode_ia": "ia",
       "articles_collectes": 268,
       "nouvelles_infos": 218,
+      "top5_modifie": false
+    },
+    {
+      "heure": "2026-12-16T04:46:56+01:00",
+      "type": "fin-de-matinee",
+      "mode_ia": "ia",
+      "articles_collectes": 263,
+      "nouvelles_infos": 4,
       "top5_modifie": false
     }
   ],
@@ -296,6 +304,21 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": "choc-petrolier-ormuz"
+      },
+      {
+        "id": "f66045d4c43d",
+        "titre": "Nvidia aurait suspendu ses livraisons vers la Chine de puces pourtant non visées par des restrictions",
+        "titre_fr": null,
+        "source": "Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNck50emJaV2hScVVXNWVkRnpqeUVZeGJ6LXZ6SFJjeUY5bE1DdlpDZm1tNWE0RExVbXJGVmhSek9JTVZmNUNRX2wxdDlIRXVZVGo5WWR1T3Y5b25MNkJOQlVIanM0SW5oUUFnLWpHU1hieFhlVnI0d0dSWDlUZFhCblhKb3FvUGVEVGdtWWd1WTI3c19VR2p0NDQ0T1FIZF83VFNjNnJvWkdUSTlFWmcyRi03OFBnRVV0OHNpNHN6UEZYZU5uVTkyNlBXeGFmY3pqZ2lOVkktQTRfLXdOMXc?oc=5",
+        "publie_le": "2026-12-15T07:59:07+01:00",
+        "categorie": "mondialisation",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": null,
+        "documente": false,
+        "importance": 6,
+        "fil_rouge": null
       }
     ],
     "finance": [
@@ -426,6 +449,21 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": "budget-2027"
+      },
+      {
+        "id": "38cbce8d2230",
+        "titre": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
+        "titre_fr": null,
+        "source": "Le Monde",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
+        "publie_le": "2026-12-16T04:14:56+01:00",
+        "categorie": "desequilibres",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Ce projet de loi vise à accélérer la construction, remettre des biens sur le marché et élargir les avantages fiscaux pour la location.",
+        "documente": true,
+        "importance": 5,
+        "fil_rouge": null
       }
     ],
     "ue": [
@@ -556,6 +594,21 @@
         "documente": true,
         "importance": 6,
         "fil_rouge": null
+      },
+      {
+        "id": "bd28d21d3296",
+        "titre": "Tesco plans grocery deliveries by drone",
+        "titre_fr": "Tesco envisage des livraisons de courses par drone",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+        "publie_le": "2026-12-16T01:16:03+01:00",
+        "categorie": "entreprises",
+        "nb_sources": 1,
+        "autres_sources": [],
+        "resume": "Si l'essai est approuvé, il pourrait constituer une étape importante vers l'utilisation plus large des drones pour la livraison.",
+        "documente": true,
+        "importance": 4,
+        "fil_rouge": null
       }
     ],
     "epargne": [
@@ -672,6 +725,7 @@
     "2299955599ce",
     "231f0530f933",
     "23571331a15a",
+    "26aa662aa5af",
     "271eb9d8702b",
     "27e238e39d4e",
     "296ff4c6ed5f",
@@ -692,6 +746,7 @@
     "34253d103b43",
     "3839772637f9",
     "3850c263721a",
+    "38cbce8d2230",
     "39c2ac8d47a3",
     "39ff0c3261f4",
     "3abd9446ce5a",
@@ -834,6 +889,7 @@
     "babbcc75a5e3",
     "bacd55340f42",
     "bb8f11adb90f",
+    "bd28d21d3296",
     "bd7f1a98fc50",
     "bdfc2df9c5ec",
     "bfe1c341c35f",
@@ -892,6 +948,7 @@
     "f50756bc9304",
     "f59dc8a437c5",
     "f5a48cfcb03b",
+    "f66045d4c43d",
     "f668e3a9b5a7",
     "f7f4e2c8e19f",
     "f899d167411e",

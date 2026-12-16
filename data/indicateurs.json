@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T01:12:18+01:00",
+  "mis_a_jour_le": "2026-12-16T04:46:53+01:00",
   "indicateurs": [
     {
       "id": "cac40",
@@ -455,7 +455,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:02+01:00"
+      "dernier_succes": "2026-12-16T04:46:47+01:00"
     },
     {
       "id": "eurostoxx50",
@@ -910,7 +910,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:02+01:00"
+      "dernier_succes": "2026-12-16T04:46:48+01:00"
     },
     {
       "id": "sp500",
@@ -1357,7 +1357,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:02+01:00"
+      "dernier_succes": "2026-12-16T04:46:48+01:00"
     },
     {
       "id": "brent",
@@ -1370,10 +1370,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/BZ%3DF/",
       "derniere_valeur": {
         "periode": "2026-12-15",
-        "valeur": 81.74
+        "valeur": 82.5
       },
       "variation": {
-        "valeur": -3.59,
+        "valeur": -2.69,
         "type": "pourcent",
         "periode_reference": "2026-12-14"
       },
@@ -1812,11 +1812,11 @@
         ],
         [
           "2026-12-15",
-          81.74
+          82.5
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:02+01:00"
+      "dernier_succes": "2026-12-16T04:46:48+01:00"
     },
     {
       "id": "or",
@@ -1829,10 +1829,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/GC%3DF/",
       "derniere_valeur": {
         "periode": "2026-12-15",
-        "valeur": 3713.2
+        "valeur": 3705.2
       },
       "variation": {
-        "valeur": 0.64,
+        "valeur": 0.42,
         "type": "pourcent",
         "periode_reference": "2026-12-14"
       },
@@ -2271,11 +2271,11 @@
         ],
         [
           "2026-12-15",
-          3713.2
+          3705.2
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:03+01:00"
+      "dernier_succes": "2026-12-16T04:46:48+01:00"
     },
     {
       "id": "eur-usd",
@@ -2826,7 +2826,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:08+01:00"
+      "dernier_succes": "2026-12-16T04:46:49+01:00"
     },
     {
       "id": "taux-depot-bce",
@@ -2838,13 +2838,13 @@
       "source": "BCE",
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "derniere_valeur": {
-        "periode": "2026-12-15",
+        "periode": "2026-12-16",
         "valeur": 2.5
       },
       "variation": {
         "valeur": 0.0,
         "type": "points",
-        "periode_reference": "2026-12-14"
+        "periode_reference": "2026-12-15"
       },
       "historique": [
         [
@@ -3442,10 +3442,14 @@
         [
           "2026-12-15",
           2.5
+        ],
+        [
+          "2026-12-16",
+          2.5
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:12+01:00"
+      "dernier_succes": "2026-12-16T04:46:50+01:00"
     },
     {
       "id": "taux-10-ans-france",
@@ -3620,7 +3624,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:16+01:00"
+      "dernier_succes": "2026-12-16T04:46:51+01:00"
     },
     {
       "id": "inflation-france",
@@ -3831,7 +3835,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:16+01:00"
+      "dernier_succes": "2026-12-16T04:46:52+01:00"
     },
     {
       "id": "inflation-zone-euro",
@@ -4042,7 +4046,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:17+01:00"
+      "dernier_succes": "2026-12-16T04:46:52+01:00"
     },
     {
       "id": "chomage-france",
@@ -4249,7 +4253,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:17+01:00"
+      "dernier_succes": "2026-12-16T04:46:53+01:00"
     },
     {
       "id": "pib-france",
@@ -4364,7 +4368,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-16T01:12:18+01:00"
+      "dernier_succes": "2026-12-16T04:46:53+01:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T01:14:17+01:00",
+  "mis_a_jour_le": "2026-12-16T04:46:56+01:00",
   "entrees": [
     {
       "d": "2026-12-16",
@@ -121,6 +121,15 @@
     },
     {
       "d": "2026-12-16",
+      "i": "f66045d4c43d",
+      "t": "Nvidia aurait suspendu ses livraisons vers la Chine de puces pourtant non visées par des restrictions",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
       "i": "bfe1c341c35f",
       "t": "2027 sera l'année des obligations adossées aux puces électroniques",
       "r": "Un financement à court terme adossé à des semi-conducteurs pourrait émerger pour aider le marché à s'ajuster.",
@@ -193,6 +202,15 @@
     },
     {
       "d": "2026-12-16",
+      "i": "38cbce8d2230",
+      "t": "La loi sur le logement revient à l’Assemblée nationale après un premier échec parlementaire",
+      "r": "Ce projet de loi vise à accélérer la construction, remettre des biens sur le marché et élargir les avantages fiscaux pour la location.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
       "i": "626734471abb",
       "t": "«Simplifier les échanges à l’intérieur de l’Europe» : Bruxelles veut abattre les frontières nationales qui compliquent le recyclage",
       "r": "La Commission européenne présente un ensemble législatif pour simplifier les échanges liés au recyclage et réduire la dépendance aux matières premières étrangères.",
@@ -261,6 +279,15 @@
       "r": "Jugeant les renouvelables peu rentables, le groupe BP réduit ses coûts de 30% d'ici 2030 pour se recentrer sur les hydrocarbures.",
       "c": "entreprises",
       "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-16",
+      "i": "bd28d21d3296",
+      "t": "Tesco envisage des livraisons de courses par drone",
+      "r": "Si l'essai est approuvé, il pourrait constituer une étape importante vers l'utilisation plus large des drones pour la livraison.",
+      "c": "entreprises",
+      "s": "BBC",
       "f": null
     },
     {
