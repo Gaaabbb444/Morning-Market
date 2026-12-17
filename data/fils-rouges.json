@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16T20:00:08+01:00",
+  "mis_a_jour_le": "2026-12-17T11:56:47+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "L'examen du budget 2027 traverse une crise ouverte au Parlement, marquée par le départ de l'hémicycle des sénateurs de la droite et du centre opposés aux arbitrages gouvernementaux. Cette fronde s'ajoute aux contestations internes au camp présidentiel et aux saisines du Conseil constitutionnel. Les tensions persistantes entre l'exécutif et les parlementaires accentuent l'incertitude quant à l'issue définitive des textes financiers.",
-      "ou_en_est_on_maj_le": "2026-12-16",
+      "ou_en_est_on": "Le gouvernement a engagé deux derniers recours à l'article 49.3 pour faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027, ouvrant la voie au dépôt de motions de censure par les oppositions de gauche. En parallèle, les critiques économiques s'intensifient : le Medef dénonce l'abandon de la politique de l'offre et chiffre à 250 000 les pertes potentielles d'emplois. Le texte intègre également des mesures fiscales contestées, comme la taxation rétroactive d'indemnités de rupture au-delà de 48 000 euros. L'issue parlementaire finale et les recours constitutionnels demeurent décisifs.",
+      "ou_en_est_on_maj_le": "2026-12-17",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1226,6 +1226,27 @@
               "url": "https://www.lefigaro.fr/conjoncture/les-francais-bientot-frappes-d-une-taxe-lapin-s-ils-n-honorent-pas-un-rendez-vous-medical-20261215"
             }
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "resume": "Sébastien Lecornu engage l'article 49.3 sur le budget de l'État et de la Sécurité sociale avant le vote de motions de censure, tandis que le Medef alerte sur le risque de destruction de 250 000 emplois.",
+          "liens": [
+            {
+              "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "\"Les entreprises ne pourront pas payer un certain nombre de collaborateurs\": Patrick Martin fustige le budget voté à l'Assemblée et estime qu'il coûtera jusqu'à 250.000 emplois",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/les-entreprises-ne-pourront-pas-payer-un-certain-nombre-de-collaborateurs-patrick-martin-fustige-le-budget-vote-a-l-assemblee-et-estime-qu-il-coutera-jusqu-a-250-000-emplois_AV-202612170301.html"
+            },
+            {
+              "titre": "Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -2208,8 +2229,8 @@
         "finance",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les dirigeants de la zone euro ont désigné l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne à partir de février 2027. La croissance de la zone euro pour 2026 est estimée à 1,2 %, portée notamment par les investissements liés à l'intelligence artificielle selon la BCE. Parallèlement, une flambée généralisée des coûts fait craindre une inflation alimentaire inévitable au début de l'année 2027.",
-      "ou_en_est_on_maj_le": "2026-11-30",
+      "ou_en_est_on": "Les dirigeants européens ont formellement acté à Bruxelles la nomination de l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne à compter de février 2027. Auditionné par les eurodéputés, le futur président a prévenu que « la dominance budgétaire n'est pas une option », signifiant que l'institut d'émission ne subordonnera pas ses choix aux contraintes des États les plus endettés. Cette mise au point intervient dans un contexte de surveillance accrue sur la crédibilité financière des pays membres et sur la trajectoire monétaire.",
+      "ou_en_est_on_maj_le": "2026-12-17",
       "evenements": [
         {
           "date": "2026-10-21",
@@ -2421,6 +2442,22 @@
               "titre": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
               "source": "BBC",
               "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "resume": "Les dirigeants européens ont formellement désigné Pablo Hernández de Cos à la tête de la BCE pour février 2027, ce dernier avertissant que la politique monétaire ne sera pas dictée par la dette des États.",
+          "liens": [
+            {
+              "titre": "L’Espagnol Pablo Hernandez de Cos officiellement nommé pour succéder à Christine Lagarde à la tête de la BCE",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/l-espagnol-pablo-hernandez-de-cos-officiellement-nomme-pour-succeder-a-christine-lagarde-a-la-tete-de-la-bce-20261216"
+            },
+            {
+              "titre": "«La dominance budgétaire n’est pas une option» : l’avertissement du futur président de la Banque centrale européenne à la France",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/la-dominance-budgetaire-n-est-pas-une-option-l-avertissement-du-futur-president-de-la-banque-centrale-europeenne-a-la-france-20261216"
             }
           ]
         }
@@ -5108,6 +5145,22 @@
               "url": "https://www.bfmtv.com/economie/video-airbus-peut-il-sauver-la-croissance-francaise_VN-202612150743.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "resume": "L'OFCE et l'Insee confirment l'aggravation des difficultés de l'économie française avec une croissance attendue à seulement 0,1 % aux premier et deuxième trimestres 2027, alors que des dépendances stratégiques subsistent.",
+          "liens": [
+            {
+              "titre": "Économie: \"La France est en difficulté et ça s'est aggravé en 2026\", note Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-economie-la-france-est-en-difficulte-et-ca-s-est-aggrave-en-2026-note-mathieu-plane-directeur-adjoint-du-departement-analyse-et-prevision-de-l-ofce_VN-202612170326.html"
+            },
+            {
+              "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -6229,6 +6282,22 @@
               "titre": "Désinformation : OpenAI, Anthropic et Meta s'unissent pour contrer une opération russe",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/desinformation-openai-anthropic-et-meta-s-unissent-pour-contrer-une-operation-russe-20261215"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "resume": "Google écope d'une amende d'un milliard de dollars pour ses pratiques d'IA auprès des mineurs, tandis que Microsoft et Amazon rejoignent le pacte de Donald Trump face à la hausse des cyberattaques.",
+          "liens": [
+            {
+              "titre": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titre": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
