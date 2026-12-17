@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-17T11:56:17+01:00",
+  "mis_a_jour_le": "2026-12-17T16:13:14+01:00",
   "entrees": [
     {
       "d": "2026-12-17",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-17",
+      "i": "a4d7de1bf452",
+      "t": "La BCE augmente ses prévisions d’inflation dans la zone euro pour 2027 et 2028",
+      "r": "La BCE a relevé sa prévision de croissance pour la zone euro à 1,1% en 2026, tout en anticipant une inflation plus élevée en raison de la crise énergétique.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-17",
       "i": "c573fb2605fe",
       "t": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
       "r": "La France peine à s'affranchir de ses dépendances économiques dans les secteurs clés comme les médicaments, l'intelligence artificielle et l'automobile.",
@@ -117,6 +126,15 @@
       "r": "L'économie cubaine subit une forte pression américaine, tandis que la presse évoque une possible offensive des États-Unis.",
       "c": "mondialisation",
       "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-17",
+      "i": "13d22bf4a63f",
+      "t": "Au Brésil, Lula dégaine sa taxe contre les plateformes numériques",
+      "r": "Le gouvernement brésilien a promulgué une taxe prélevant jusqu'à 5 % des revenus des réseaux sociaux réalisés dans le pays.",
+      "c": "mondialisation",
+      "s": "Le Monde",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-17",
+      "i": "ad7e0a3c9176",
+      "t": "Quels sont les niveaux des taux directeurs de la Banque centrale européenne ?",
+      "r": "Face à une inflation en zone euro restant supérieure à l'objectif de 2% à 3,7% en novembre, la BCE a relevé ses taux directeurs.",
+      "c": "finance",
+      "s": "Toute l'Europe",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-17",
       "i": "2e0134d67b91",
       "t": "Mauvaise surprise pour les salariés en situation de licenciement ou de rupture conventionnelle : le gouvernement veut instaurer une taxe sur les indemnités... et la rendre rétroactive",
       "r": "Le projet de loi de finances prévoit de taxer de manière rétroactive les indemnités de rupture de contrat supérieures à 48 000 euros.",
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-17",
+      "i": "e3ffea3139e5",
+      "t": "Un PIB qui se contracte de 10,8% en 6 mois, une inflation à 80% et une monnaie en chute de 60%: la guerre avec les États-Unis plonge l'Iran dans le chaos économique",
+      "r": "Le blocus naval américain et la guerre plongent l'Iran dans une grave crise économique, marquée par une contraction du PIB de 10,8% en six mois.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-17",
       "i": "28a058448743",
       "t": "Défense : qui sont les pays bénéficiaires des 150 milliards de prêts \"Safe\" ?",
       "r": "La Commission européenne a présenté le dispositif Safe, intégré au plan Readiness 2030 pour renforcer les capacités de défense européennes.",
@@ -217,6 +253,24 @@
       "c": "ue",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-17",
+      "i": "4ddcfc76c36c",
+      "t": "Climat : l'Europe se fracture et l'industrie trinque",
+      "r": "Neuf États membres, menés par l'Italie, ont fait échouer la réforme du marché du carbone à Bruxelles.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-17",
+      "i": "50cb77bb9f37",
+      "t": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
+      "r": "Marine Le Pen prépare son programme pour l'élection présidentielle de 2027, marqué par une vision souverainiste de l'Europe, malgré des incertitudes juridiques.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "presidentielle-2027"
     },
     {
       "d": "2026-12-17",
@@ -252,6 +306,15 @@
       "r": "Saint-Gobain Sekurit a recyclé quinze tonnes de verre de pare-brise en boucle fermée et vise des centaines de tonnes en 2027.",
       "c": "entreprises",
       "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-17",
+      "i": "784c89d89029",
+      "t": "Un \"message à toutes les plateformes\": l'Union européenne inflige une amende de 1,9 milliard d'euros à TikTok",
+      "r": "La Commission européenne a infligé une amende record de 1,91 milliard d'euros à TikTok en raison de l'impact négatif de sa conception addictive.",
+      "c": "entreprises",
+      "s": "BFM Business",
       "f": null
     },
     {
