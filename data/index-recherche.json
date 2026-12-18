@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-17T16:13:14+01:00",
+  "mis_a_jour_le": "2026-12-18T11:29:57+01:00",
   "entrees": [
+    {
+      "d": "2026-12-18",
+      "i": "ba1953298703",
+      "t": "À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB",
+      "r": "À la fin du troisième trimestre 2026, la dette publique française s’établit à 119,6 % du PIB, soit 3 631,2 milliards d’euros, en hausse de 37,4 milliards d’euros par rapport au trimestre précédent.",
+      "c": "desequilibres",
+      "s": "INSEE",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "1fee98f84e92",
+      "t": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
+      "r": "La Banque centrale européenne a porté son taux d’intérêt à 2,75 % pour la troisième fois cette année.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "614140a4e6c6",
+      "t": "La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore",
+      "r": "La Banque de France prévoit une croissance de 0,5 % en 2027 et un solde budgétaire de 5,4 % du PIB l’an prochain.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "b0383dd71aed",
+      "t": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+      "r": "Le projet de loi de finances 2027 prévoit la revalorisation des pensions, le gel des aides au logement (APL) et la suppression de certains avantages fiscaux.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "c123b4c9ef52",
+      "t": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
+      "r": "Stellantis met en pause 40 % de ses usines en Europe et aux États‑Unis, fermant notamment les sites français de Sochaux et Mulhouse pour trois semaines, avec mise au chômage technique des salariés.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "f6d182480fda",
+      "t": "Croissance, emploi, pouvoir d’achat… Le tableau noir de l’économie française",
+      "r": "La croissance française devrait plafonner en raison de la hausse des prix de l'énergie et des taux d'intérêt.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "e032f8d3c561",
+      "t": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+      "r": "Le PDG d'OVHcloud lance ses propres services d'intelligence artificielle pour renforcer l'indépendance technologique de l'Europe.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "065ed1664db5",
+      "t": "Nucléaire ou agriculture ? Le rapport du Plan qui redoute une guerre de l'eau",
+      "r": "Un rapport du Haut-commissariat au Plan avertit que la construction de réacteurs EPR2 en bord de rivière accentuera les tensions sur l'eau en période de sécheresse, notamment avec l'agriculture.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "8859e02ddc36",
+      "t": "Le nouveau système gazier européen résistera-t-il au crash-test de la crise ?",
+      "r": "La guerre au Moyen-Orient provoque une hausse des prix du gaz en Europe, alors que les réserves communautaires se trouvent à des niveaux bas.",
+      "c": "croissance",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "ab6976f43b81",
+      "t": "Etats-Unis : les importations de voitures chinoises officiellement interdites",
+      "r": "Les États-Unis officialisent l'interdiction d'importer des voitures chinoises pour une durée d'au moins quinze ans.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "d57e3cac90b9",
+      "t": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
+      "r": "Howard Lutnick, ministre du commerce, s’est défendu d’avoir été « laxiste » en matière de sécurité nationale lors de son audition sur le scandale Nvidia.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "16dc57122493",
+      "t": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "r": "Les législateurs américains votent un interdiction symbolique des ventes de véhicules chinois jusqu’en 2042, alors que les voitures chinoises sont déjà interdites par de hauts tarifs.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "f5e995be2966",
+      "t": "L'Union européenne multiplie les accords de libre-échange : quels pays sont concernés ?",
+      "r": "L'Union européenne poursuit sa stratégie de libre-échange à travers de nouveaux accords commerciaux, malgré des oppositions internes.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "ddcd54606af3",
+      "t": "La BCE surprend en anticipant une inflation persistante",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "01cd84fd7f07",
+      "t": "Le Japon relève à nouveau ses taux d'intérêt, terminant l'année avec le plus grand nombre de hausses depuis 1989",
+      "r": "La Banque du Japon a relevé ses coûts d'emprunt pour la troisième fois de l'année afin de contrôler l'inflation.",
+      "c": "finance",
+      "s": "BBC",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "f714867d341b",
+      "t": "Le Japon remonte ses taux à un niveau inédit depuis 1995 et suggère une accélération du resserrement monétaire",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "bf4e60dc2c99",
+      "t": "Bourse : l’action ASML «redevient très attractive» selon Auris Gestion, le titan de la high-tech profite d’un monopole",
+      "r": "Bénéficiant d'un monopole dans la lithographie EUV et de profits en forte croissance, l'action ASML est jugée attractive par Auris Gestion.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "3bffc96e2142",
+      "t": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
+      "r": "Le Premier ministre s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "a54ad2f214df",
+      "t": "Emmanuel Moulin au Figaro : « L’ajustement budgétaire passe très largement par des hausses d’impôts, il faut rééquilibrer »",
+      "r": "Le gouverneur de la Banque de France estime que l'ajustement budgétaire doit reposer en grande partie sur des hausses d'impôts.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "ccc17bc46a70",
+      "t": "5% de déficit public en 2027? Atteignable, selon le Haut Conseil des finances publiques, mais les risques de rater la cible sont nombreux",
+      "r": "Le Haut Conseil des finances publiques juge atteignable un déficit public de 5 % en 2027, tout en soulignant de nombreux risques.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "12ee407b5d45",
+      "t": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
+      "r": "Un ancien ministre des finances et quatre économistes proposent dans une tribune de créer un impôt annuel de 0,5 % sur les patrim supérieurs à 5 millions d'euros.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "86262a728d56",
+      "t": "Explosion meurtrière en Serbie : l'UE promet 60 millions d'euros d'aide et réaffirme son soutien à l'adhésion du pays",
+      "r": "La Commission européenne promet une aide financière de 60 millions d'euros à la Serbie après une explosion meurtrière dans une usine.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "94f582c9f805",
+      "t": "Le compromis bancal de l’Europe sur les poids lourds de 44 tonnes",
+      "r": "L'Europe adopte un compromis autorisant les camions thermiques de 44 tonnes à traverser les frontières jusqu'en 2035, avant de réserver cette possibilité aux seuls poids lourds électriques.",
+      "c": "ue",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "4d9564f9830f",
+      "t": "Entre les Vingt-Sept, le poison des visas russes",
+      "r": "La France souhaite diviser par deux les délivrances de visas aux touristes russes, tandis que certains partenaires réclament davantage de fermeté.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "19816abca3e4",
+      "t": "« Les Régions seraient plus puissantes si elles co-pilotaient avec l'État un certain nombre de politiques stratégiques »",
+      "r": "Le président de Bourgogne-Franche-Comté souligne que les régions gagneraient en efficacité avec une autonomie financière accrue.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "115602ac7ffa",
+      "t": "En crise, Stellantis ralentit la production de ses usines dans le monde entier",
+      "r": "Face à la crise et à l'accumulation des stocks chez les concessionnaires, Stellantis ralentit la production de ses usines mondiales.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "47b6f5f41ceb",
+      "t": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+      "r": "Amazon se lance dans la livraison de produits frais en Île-de-France et met un terme à son partenariat historique avec Monoprix.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "c71b35674713",
+      "t": "Forte hausse en glissement annuel des créations d’entreprises de septembre à novembre 2026",
+      "r": "Le nombre de créations d'entreprises enregistre une forte hausse en glissement annuel entre septembre et novembre 2026.",
+      "c": "entreprises",
+      "s": "INSEE",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "51d380a2b82d",
+      "t": "La Société générale prévoit de supprimer 229 postes en France d’ici à la fin de 2028",
+      "r": "La Société générale annonce la suppression de 229 postes en France d'ici fin 2028, sur fond d'externalisation de services informatiques.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "4239aaae5970",
+      "t": "Épargne salariale : comment fonctionne le déblocage exceptionnel jusqu’à 7500 euros voté par le Parlement ?",
+      "r": "Le Parlement a adopté un texte renforçant l'attractivité de l'épargne salariale et instaurant une procédure de déblocage exceptionnel.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-18",
+      "i": "1efb9ef996a6",
+      "t": "«Je sais que ChatGPT ne va pas me juger» : comment l’IA est devenue incontournable pour les investisseurs",
+      "r": "Les agents conversationnels et l'intelligence artificielle prennent une place croissante dans les pratiques des investisseurs particuliers.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "43368ccd09b6",
+      "t": "La Sécu ne rembourse que 19 euros sur une consultation à 30 euros mais près de 4 cadres sur 10 pensent qu'elle prend intégralement en charge les soins essentiels",
+      "r": "Un sondage Elabe pour France Assureurs montre qu'une large part des cadres méconnaît les niveaux de remboursement réels de la Sécurité sociale.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "810818695b63",
+      "t": "DPE 2027 : l'attestation gratuite pour relouer une passoire thermique",
+      "r": "Une réforme du diagnostic de performance énergétique prévue pour 2027 pourrait permettre à près de 300 000 résidences principales de sortir du statut de passoire thermique sans travaux.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-17",
       "i": "a601ed24888b",

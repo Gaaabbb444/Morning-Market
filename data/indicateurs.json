@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-17T16:12:13+01:00",
+  "mis_a_jour_le": "2026-12-18T11:27:33+01:00",
   "indicateurs": [
     {
       "id": "cac40",
@@ -12,13 +12,13 @@
       "source": "Euronext, via Yahoo Finance",
       "source_url": "https://fr.finance.yahoo.com/quote/%5EFCHI/",
       "derniere_valeur": {
-        "periode": "2026-12-17",
-        "valeur": 8054.35
+        "periode": "2026-12-18",
+        "valeur": 8105.4
       },
       "variation": {
-        "valeur": 0.52,
+        "valeur": 0.38,
         "type": "pourcent",
-        "periode_reference": "2026-12-16"
+        "periode_reference": "2026-12-17"
       },
       "historique": [
         [
@@ -463,11 +463,15 @@
         ],
         [
           "2026-12-17",
-          8054.35
+          8074.45
+        ],
+        [
+          "2026-12-18",
+          8105.4
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:16+01:00"
+      "dernier_succes": "2026-12-18T11:27:23+01:00"
     },
     {
       "id": "eurostoxx50",
@@ -479,13 +483,13 @@
       "source": "STOXX, via Yahoo Finance",
       "source_url": "https://fr.finance.yahoo.com/quote/%5ESTOXX50E/",
       "derniere_valeur": {
-        "periode": "2026-12-17",
-        "valeur": 6033.3
+        "periode": "2026-12-18",
+        "valeur": 6077.96
       },
       "variation": {
-        "valeur": 1.42,
+        "valeur": 0.44,
         "type": "pourcent",
-        "periode_reference": "2026-12-16"
+        "periode_reference": "2026-12-17"
       },
       "historique": [
         [
@@ -930,11 +934,15 @@
         ],
         [
           "2026-12-17",
-          6033.3
+          6051.28
+        ],
+        [
+          "2026-12-18",
+          6077.96
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:16+01:00"
+      "dernier_succes": "2026-12-18T11:27:24+01:00"
     },
     {
       "id": "sp500",
@@ -947,10 +955,10 @@
       "source_url": "https://fr.finance.yahoo.com/quote/%5EGSPC/",
       "derniere_valeur": {
         "periode": "2026-12-17",
-        "valeur": 7127.68
+        "valeur": 7196.6
       },
       "variation": {
-        "valeur": 2.2,
+        "valeur": 3.19,
         "type": "pourcent",
         "periode_reference": "2026-12-16"
       },
@@ -1385,11 +1393,11 @@
         ],
         [
           "2026-12-17",
-          7127.68
+          7196.6
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:16+01:00"
+      "dernier_succes": "2026-12-18T11:27:24+01:00"
     },
     {
       "id": "brent",
@@ -1401,13 +1409,13 @@
       "source": "ICE, via Yahoo Finance",
       "source_url": "https://fr.finance.yahoo.com/quote/BZ%3DF/",
       "derniere_valeur": {
-        "periode": "2026-12-17",
-        "valeur": 86.83
+        "periode": "2026-12-18",
+        "valeur": 87.16
       },
       "variation": {
-        "valeur": 0.75,
+        "valeur": -2.79,
         "type": "pourcent",
-        "periode_reference": "2026-12-16"
+        "periode_reference": "2026-12-17"
       },
       "historique": [
         [
@@ -1852,11 +1860,15 @@
         ],
         [
           "2026-12-17",
-          86.83
+          89.66
+        ],
+        [
+          "2026-12-18",
+          87.16
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:16+01:00"
+      "dernier_succes": "2026-12-18T11:27:24+01:00"
     },
     {
       "id": "or",
@@ -1868,13 +1880,13 @@
       "source": "COMEX, via Yahoo Finance",
       "source_url": "https://fr.finance.yahoo.com/quote/GC%3DF/",
       "derniere_valeur": {
-        "periode": "2026-12-17",
-        "valeur": 3688.0
+        "periode": "2026-12-18",
+        "valeur": 3662.3
       },
       "variation": {
-        "valeur": 1.35,
+        "valeur": -1.94,
         "type": "pourcent",
-        "periode_reference": "2026-12-16"
+        "periode_reference": "2026-12-17"
       },
       "historique": [
         [
@@ -2319,11 +2331,15 @@
         ],
         [
           "2026-12-17",
-          3688.0
+          3734.6
+        ],
+        [
+          "2026-12-18",
+          3662.3
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:16+01:00"
+      "dernier_succes": "2026-12-18T11:27:24+01:00"
     },
     {
       "id": "eur-usd",
@@ -2882,7 +2898,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:09:49+01:00"
+      "dernier_succes": "2026-12-18T11:27:27+01:00"
     },
     {
       "id": "taux-depot-bce",
@@ -2894,13 +2910,13 @@
       "source": "BCE",
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "derniere_valeur": {
-        "periode": "2026-12-17",
+        "periode": "2026-12-18",
         "valeur": 2.5
       },
       "variation": {
         "valeur": 0.0,
         "type": "points",
-        "periode_reference": "2026-12-16"
+        "periode_reference": "2026-12-17"
       },
       "historique": [
         [
@@ -3506,10 +3522,14 @@
         [
           "2026-12-17",
           2.5
+        ],
+        [
+          "2026-12-18",
+          2.5
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:11:00+01:00"
+      "dernier_succes": "2026-12-18T11:27:28+01:00"
     },
     {
       "id": "taux-10-ans-france",
@@ -3684,7 +3704,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:12:11+01:00"
+      "dernier_succes": "2026-12-18T11:27:30+01:00"
     },
     {
       "id": "inflation-france",
@@ -3895,7 +3915,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:12:12+01:00"
+      "dernier_succes": "2026-12-18T11:27:31+01:00"
     },
     {
       "id": "inflation-zone-euro",
@@ -4106,7 +4126,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:12:12+01:00"
+      "dernier_succes": "2026-12-18T11:27:31+01:00"
     },
     {
       "id": "chomage-france",
@@ -4313,7 +4333,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:12:12+01:00"
+      "dernier_succes": "2026-12-18T11:27:32+01:00"
     },
     {
       "id": "pib-france",
@@ -4428,7 +4448,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2026-12-17T16:12:13+01:00"
+      "dernier_succes": "2026-12-18T11:27:33+01:00"
     }
   ]
 }

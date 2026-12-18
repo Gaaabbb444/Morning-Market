@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-17T11:56:47+01:00",
+  "mis_a_jour_le": "2026-12-18T11:32:12+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement a engagé deux derniers recours à l'article 49.3 pour faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027, ouvrant la voie au dépôt de motions de censure par les oppositions de gauche. En parallèle, les critiques économiques s'intensifient : le Medef dénonce l'abandon de la politique de l'offre et chiffre à 250 000 les pertes potentielles d'emplois. Le texte intègre également des mesures fiscales contestées, comme la taxation rétroactive d'indemnités de rupture au-delà de 48 000 euros. L'issue parlementaire finale et les recours constitutionnels demeurent décisifs.",
-      "ou_en_est_on_maj_le": "2026-12-17",
+      "ou_en_est_on": "Le gouvernement s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027 à la suite de recours à l'article 49.3. Le texte final, marqué par des mesures fiscales contestées comme la taxation des indemnités de licenciement au-delà de 48 060 euros ou le gel des APL, suscite de vives critiques des oppositions et d'organisations professionnelles. En parallèle, les prévisions macroéconomiques tablent sur un déficit public persistant autour de 5 % du PIB, tandis que les choix budgétaires impactent divers secteurs, de la recherche publique au logement.",
+      "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1247,6 +1247,37 @@
               "url": "https://www.franceinfo.fr/economie/budget/mauvaise-surprise-pour-les-salaries-en-situation-de-licenciement-ou-de-rupture-conventionnelle-le-gouvernement-veut-instaurer-une-taxe-sur-les-indemnites-et-la-rendre-retroactive_8333109.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "Le Premier ministre s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027 grâce à la non-censure du Rassemblement national, malgré les tensions avec la droite sénatoriale.",
+          "liens": [
+            {
+              "titre": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218"
+            },
+            {
+              "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "APL 2027 : le gel confirmé, ce qui change pour les étudiants",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/apl-2027-le-gel-confirme-ce-qui-change-pour-les-etudiants-1532757"
+            },
+            {
+              "titre": "Taxe sur les indemnités de licenciement au-delà de 48 060 euros : \"Beaucoup de gens se sentent concernés, en réalité, 95% ne le sont pas\", assure David Amiel, ministre des Comptes publics",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/politique/taxe-sur-les-indemnites-de-licenciement-au-dela-de-48-060-euros-beaucoup-de-gens-se-sentent-concernes-en-realite-95-ne-le-sont-pas-assure-david-amiel-ministre-des-comptes-publics_8334678.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Le projet de loi logement et le budget 2027 favorisent l'immobilier neuf",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/le-projet-de-loi-logement-et-le-budget-2027-favorisent-limmobilier-neuf"
+            }
+          ]
         }
       ]
     },
@@ -1260,8 +1291,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "Face aux inquiétudes de ses partenaires européens concernant la crédibilité des comptes publics, le gouverneur de la Banque de France s'est efforcé de rassurer en affirmant que le pays ne traverse pas de crise financière, tout en plaidant pour l'adoption rapide d'un budget réduisant le déficit.",
-      "ou_en_est_on_maj_le": "2026-12-07",
+      "ou_en_est_on": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre 2026, s'établissant à 3 631,2 milliards d'euros. Face aux inquiétudes sur les comptes publics et la crédibilité financière du pays, les autorités monétaires appellent à un redressement budgétaire rapide pour stabiliser la trajectoire de la dette et rassurer les partenaires européens.",
+      "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1703,6 +1734,17 @@
               "titre": "«Le seul pays d'Europe…» : ce que les Allemands pensent vraiment de la France, selon Édouard Philippe",
               "source": "Capital",
               "url": "https://www.capital.fr/economie-politique/le-seul-pays-d-europe-ce-que-les-allemands-pensent-vraiment-de-la-france-selon-edouard-philippe-1532616"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "À la fin du troisième trimestre 2026, la dette publique française s'établit à 119,6 % du PIB, atteignant 3 631,2 milliards d'euros.",
+          "liens": [
+            {
+              "titre": "À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB",
+              "source": "INSEE",
+              "url": "https://www.insee.fr/fr/statistiques/9203481"
             }
           ]
         }
@@ -3648,8 +3690,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "Le gouvernement a confirmé son intention d'alléger la fiscalité pesant sur les transmissions en ciblant les dons d'argent consentis au cours de l'année 2027. Cette mesure, destinée à faciliter les transferts de capitaux, s'inscrit au cœur des discussions budgétaires de fin d'année. Elle suscite toutefois des critiques sur l'avantage fiscal ainsi octroyé aux ménages aisés. Le devenir de ces dispositions dépend désormais de l'adoption définitive du texte budgétaire et de son examen constitutionnel.",
-      "ou_en_est_on_maj_le": "2026-12-16",
+      "ou_en_est_on": "Le gouvernement a intégré dans les arbitrages budgétaires des dispositifs favorables aux transmissions patrimoniales, notamment via des exonérations sur les dons d'argent en 2027. En complément, le Parlement a adopté un texte renforçant l'attractivité de l'épargne salariale avec une procédure de déblocage exceptionnel. Ces mesures s'accompagnent de débats récurrents sur la fiscalité pesant sur les hauts patrimoines et l'équité des prélèvements.",
+      "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3903,6 +3945,17 @@
               "titre": "Donations : Sébastien Lecornu soigne les ménages aisés dans le budget 2027",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/economie/67584579474897/donations-sebastien-lecornu-soigne-les-menages-aises-dans-le-budget-2027"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "Le Parlement a adopté un texte renforçant l'attractivité de l'épargne salariale et instaurant une procédure de déblocage exceptionnel.",
+          "liens": [
+            {
+              "titre": "Épargne salariale : comment fonctionne le déblocage exceptionnel jusqu’à 7500 euros voté par le Parlement ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/epargne-salariale-quelle-est-cette-proposition-de-loi-qui-permettrait-un-deblocage-exceptionnel-jusqu-a-7500-euros-20261216"
             }
           ]
         }
