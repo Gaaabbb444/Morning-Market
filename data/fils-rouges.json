@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-18T11:32:12+01:00",
+  "mis_a_jour_le": "2026-12-18T16:09:26+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027 à la suite de recours à l'article 49.3. Le texte final, marqué par des mesures fiscales contestées comme la taxation des indemnités de licenciement au-delà de 48 060 euros ou le gel des APL, suscite de vives critiques des oppositions et d'organisations professionnelles. En parallèle, les prévisions macroéconomiques tablent sur un déficit public persistant autour de 5 % du PIB, tandis que les choix budgétaires impactent divers secteurs, de la recherche publique au logement.",
+      "ou_en_est_on": "Le gouvernement recourt à l'article 49.3 pour faire adopter les budgets de l'État et de la Sécurité sociale pour 2027, intégrant plusieurs mesures fiscales comme la réforme de l'amortissement des LMNP ou la taxation des ruptures conventionnelles. Le Haut Conseil des finances publiques juge atteignable la cible d'un déficit à 5 % du PIB, tout en pointant de nombreux risques et un effort reposant aux deux tiers sur des hausses de prélèvements. Les oppositions et les organisations patronales continuent de critiquer ces orientations et leurs conséquences économiques.",
       "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
@@ -1250,7 +1250,7 @@
         },
         {
           "date": "2026-12-18",
-          "resume": "Le Premier ministre s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027 grâce à la non-censure du Rassemblement national, malgré les tensions avec la droite sénatoriale.",
+          "resume": "Le Haut Conseil des finances publiques estime que l'objectif de ramener le déficit à 5 % du PIB est atteignable mais risqué, soulignant que l'effort repose aux deux tiers sur des hausses d'impôts.",
           "liens": [
             {
               "titre": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
@@ -1760,8 +1760,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Après une contraction de 5 millions de barils par jour en 2026 liée aux perturbations géopolitiques au Moyen-Orient, l'Agence internationale de l'énergie anticipe un redressement de la production mondiale pour 2027. Les tensions sécuritaires dans les détroits stratégiques continuent néanmoins de faire peser une incertitude sur la régularité des flux. Sur le marché, l'équilibre entre détente sur les cours et contraintes d'approvisionnement demeure fragile.",
-      "ou_en_est_on_maj_le": "2026-12-11",
+      "ou_en_est_on": "Malgré les menaces persistantes sur le transit maritime d'hydrocarbures au Moyen-Orient, les prix des carburants enregistrent une accalmie à la pompe en France. Le gazole repasse sous le seuil moyen de deux euros par litre et l'essence s'établit autour de 1,90 euro. Cette détente tarifaire intervient alors que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
+      "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2258,6 +2258,17 @@
               "url": "https://www.lopinion.fr/international/jai-cru-que-jallais-mourir-asphyxie-douze-heures-denfer-a-bord-dun-gazier-frappe-deux-fois-par-liran"
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "Les prix des carburants à la pompe poursuivent leur baisse en France, le gazole repassant sous les deux euros et l'essence autour de 1,90 euro le litre.",
+          "liens": [
+            {
+              "titre": "Pourquoi les carburants coûtent moins cher",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -2271,8 +2282,8 @@
         "finance",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les dirigeants européens ont formellement acté à Bruxelles la nomination de l'Espagnol Pablo Hernández de Cos pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne à compter de février 2027. Auditionné par les eurodéputés, le futur président a prévenu que « la dominance budgétaire n'est pas une option », signifiant que l'institut d'émission ne subordonnera pas ses choix aux contraintes des États les plus endettés. Cette mise au point intervient dans un contexte de surveillance accrue sur la crédibilité financière des pays membres et sur la trajectoire monétaire.",
-      "ou_en_est_on_maj_le": "2026-12-17",
+      "ou_en_est_on": "Alors que la succession à la tête de la BCE est actée pour février 2027, l'institution prévoit une inflation de 3,1 % pour 2026 et 2027 puis de 2,3 % en 2028. Ces projections suscitent toutefois des doutes parmi plusieurs membres du Conseil des gouverneurs, qui contestent notamment le poids et l'exactitude des estimations de la Bundesbank. Les débats s'accentuent également autour du rôle déterminant du chef économiste dans la conduite future de la politique monétaire.",
+      "ou_en_est_on_maj_le": "2026-12-18",
       "evenements": [
         {
           "date": "2026-10-21",
@@ -2500,6 +2511,22 @@
               "titre": "«La dominance budgétaire n’est pas une option» : l’avertissement du futur président de la Banque centrale européenne à la France",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/la-dominance-budgetaire-n-est-pas-une-option-l-avertissement-du-futur-president-de-la-banque-centrale-europeenne-a-la-france-20261216"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "La BCE projette une inflation de 3,1 % pour 2026 et 2027, des prévisions contestées en interne par certains gouverneurs sceptiques face aux données allemandes.",
+          "liens": [
+            {
+              "titre": "La BCE prévoit une inflation de 3,1% cette année et en 2027 et de 2,3% en 2028: certains gouverneurs estiment que ces projections sont exagérées et doutent notamment des chiffres allemands",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/la-bce-prevoit-une-inflation-de-3-1-cette-annee-et-en-2027-et-de-2-3-en-2028-certains-gouverneurs-estiment-que-ces-projections-sont-exagerees-et-doutent-notamment-des-chiffres-allemands_AV-202612180428.html"
+            },
+            {
+              "titre": "Markus Brunnermeier, le nouvel économiste en chef de la BCE : faucon ou colombe ?",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/markus-brunnermeier-le-nouvel-economiste-en-chef-de-la-bce-faucon-ou-colombe_18-12-2026"
             }
           ]
         }
@@ -2748,6 +2775,17 @@
               "titre": "Au G20, Vladimir Poutine défend sa guerre en Ukraine, les Européens lui opposent un front uni",
               "source": "Toute l'Europe",
               "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/au-g20-vladimir-poutine-defend-sa-guerre-en-ukraine-les-europeens-lui-opposent-un-front-uni/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "L'ancien chancelier allemand Gerhard Schröder est contraint de démissionner du conseil de surveillance d'un groupe en Russie en application du nouveau paquet de sanctions de l'UE interdisant ces mandats aux citoyens européens.",
+          "liens": [
+            {
+              "titre": "L'ancien chancelier allemand Gerhard Schröder forcé de quitter ses fonctions dans une entreprise russe après les nouvelles sanctions de l'UE",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-ancien-chancelier-allemand-gerhard-schroder-force-de-quitter-ses-fonctions-dans-une-entreprise-russe-apres-les-nouvelles-sanctions-de-l-ue_AD-202612180529.html"
             }
           ]
         }
@@ -5212,6 +5250,17 @@
               "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "resume": "Le grossiste alimentaire Metro relève un fléchissement des ventes dans le secteur de la restauration depuis l'automne.",
+          "liens": [
+            {
+              "titre": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
             }
           ]
         }

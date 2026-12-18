@@ -98,6 +98,13 @@
         "contexte": "Top 5 du jour"
       },
       {
+        "date": "2026-12-18",
+        "id": "da25ba868518",
+        "titre": "Budget 2027 : 5 % de déficit, c'est possible, mais pas gagné",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
         "date": "2026-12-16",
         "id": "27632072c08b",
         "titre": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
@@ -259,14 +266,81 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "politique-budgetaire": [
+    "regionalisation": [
       {
-        "date": "2026-12-18",
-        "id": "b0383dd71aed",
-        "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
-        "source": "franceinfo",
+        "date": "2026-12-17",
+        "id": "a601ed24888b",
+        "titre": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+        "source": "BBC",
         "contexte": "Top 5 du jour"
       },
+      {
+        "date": "2026-12-16",
+        "id": "a7411203d2e7",
+        "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+        "source": "Toute l'Europe",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "independance-de-la-banque-centrale": [
+      {
+        "date": "2026-12-17",
+        "id": "0cfc3447b36a",
+        "titre": "«La dominance budgétaire n’est pas une option» : l’avertissement du futur président de la Banque centrale européenne à la France",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "2acc7019e4ed",
+        "titre": "\"On dirait presque qu'ils souhaitent la ruine de notre pays\": Trump ne digère pas la hausse des taux décidée par la Fed qu'il accuse de faire chuter la Bourse à cause de sa stratégie \"insensée\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-05",
+        "id": "b8802055b55d",
+        "titre": "Christine Lagarde à la tête du Forum de Davos : les coulisses d’une lutte d’influence pour un poste très convoité",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "ea8619c5b980",
+        "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "d8feb2cc9d10",
+        "titre": "BCE : après Christine Lagarde, un probable trio pour affronter les tempêtes",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-10",
+        "id": "d1d0e7a0952b",
+        "titre": "Succession de Christine Lagarde à la tête de la BCE : Paris pourrait soutenir Pablo Hernandez de Cos face à Klaas Knot dans la course à la présidence",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-09",
+        "id": "f34ac07902e7",
+        "titre": "BCE : qui sont les deux candidats en lice pour remplacer Christine Lagarde ?",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-30",
+        "id": "bcc18e705802",
+        "titre": "Christine Lagarde quittera la présidence de la Banque centrale européenne le 7 février 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "politique-budgetaire": [
       {
         "date": "2026-12-17",
         "id": "267aa12b4777",
@@ -482,80 +556,6 @@
         "id": "6825d2c17a9c",
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "regionalisation": [
-      {
-        "date": "2026-12-17",
-        "id": "a601ed24888b",
-        "titre": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-16",
-        "id": "a7411203d2e7",
-        "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
-        "source": "Toute l'Europe",
-        "contexte": "Concept du jour"
-      }
-    ],
-    "independance-de-la-banque-centrale": [
-      {
-        "date": "2026-12-17",
-        "id": "0cfc3447b36a",
-        "titre": "«La dominance budgétaire n’est pas une option» : l’avertissement du futur président de la Banque centrale européenne à la France",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "2acc7019e4ed",
-        "titre": "\"On dirait presque qu'ils souhaitent la ruine de notre pays\": Trump ne digère pas la hausse des taux décidée par la Fed qu'il accuse de faire chuter la Bourse à cause de sa stratégie \"insensée\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-05",
-        "id": "b8802055b55d",
-        "titre": "Christine Lagarde à la tête du Forum de Davos : les coulisses d’une lutte d’influence pour un poste très convoité",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "ea8619c5b980",
-        "titre": "BCE : l'Espagnol Pablo Hernández de Cos devrait, sauf surprise, succéder à Christine Lagarde en février 2027",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "d8feb2cc9d10",
-        "titre": "BCE : après Christine Lagarde, un probable trio pour affronter les tempêtes",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-10",
-        "id": "d1d0e7a0952b",
-        "titre": "Succession de Christine Lagarde à la tête de la BCE : Paris pourrait soutenir Pablo Hernandez de Cos face à Klaas Knot dans la course à la présidence",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "f34ac07902e7",
-        "titre": "BCE : qui sont les deux candidats en lice pour remplacer Christine Lagarde ?",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-30",
-        "id": "bcc18e705802",
-        "titre": "Christine Lagarde quittera la présidence de la Banque centrale européenne le 7 février 2027",
-        "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       }
     ],

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-18T11:29:57+01:00",
+  "mis_a_jour_le": "2026-12-18T16:08:36+01:00",
   "entrees": [
     {
       "d": "2026-12-18",
@@ -31,11 +31,11 @@
     },
     {
       "d": "2026-12-18",
-      "i": "b0383dd71aed",
-      "t": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
-      "r": "Le projet de loi de finances 2027 prévoit la revalorisation des pensions, le gel des aides au logement (APL) et la suppression de certains avantages fiscaux.",
+      "i": "da25ba868518",
+      "t": "Budget 2027 : 5 % de déficit, c'est possible, mais pas gagné",
+      "r": "Le Haut conseil des finances publiques juge que la réduction du déficit à 5 % du PIB pourrait être atteinte, mais les risques sont nombreux et l’effort repose aux deux tiers sur les hausses d’impôts.",
       "c": "desequilibres",
-      "s": "franceinfo",
+      "s": "L'Opinion",
       "f": "budget-2027"
     },
     {
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-18",
+      "i": "f86d47246117",
+      "t": "Elle ne prévoyait que 0,5% de croissance il y a six mois, elle en attend désormais le double: la Bundesbank croit au réveil de l'économie allemande",
+      "r": "La Bundesbank relève ses prévisions de croissance pour l'Allemagne à partir de 2026, tout en anticipant une remontée de l'inflation en 2027.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-18",
       "i": "ab6976f43b81",
       "t": "Etats-Unis : les importations de voitures chinoises officiellement interdites",
       "r": "Les États-Unis officialisent l'interdiction d'importer des voitures chinoises pour une durée d'au moins quinze ans.",
@@ -117,6 +126,15 @@
       "r": "L'Union européenne poursuit sa stratégie de libre-échange à travers de nouveaux accords commerciaux, malgré des oppositions internes.",
       "c": "mondialisation",
       "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "e8a36168f859",
+      "t": "OPINION - L’Italie, leader mondial de la production d'habillement haut de gamme",
+      "r": "L'Italie s'impose comme le premier producteur mondial d'habillement et de maroquinerie de luxe, assurant entre 50% et 55% de la production.",
+      "c": "mondialisation",
+      "s": "La Tribune",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-18",
+      "i": "7b76b8d12397",
+      "t": "Markus Brunnermeier, le nouvel économiste en chef de la BCE : faucon ou colombe ?",
+      "r": "Le chef économiste de la Banque centrale européenne joue un rôle central dans la formulation des recommandations de politique monétaire.",
+      "c": "finance",
+      "s": "Alternatives Économiques",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-18",
       "i": "3bffc96e2142",
       "t": "EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée",
       "r": "Le Premier ministre s'apprête à faire adopter définitivement les budgets de l'État et de la Sécurité sociale pour 2027.",
@@ -193,6 +220,15 @@
     },
     {
       "d": "2026-12-18",
+      "i": "d6ab87db9b3d",
+      "t": "La BCE prévoit une inflation de 3,1% cette année et en 2027 et de 2,3% en 2028: certains gouverneurs estiment que ces projections sont exagérées et doutent notamment des chiffres allemands",
+      "r": "La BCE prévoit une inflation de 3,1 % cette année et en 2027, mais certains gouverneurs doutent de ces projections et des chiffres allemands.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-18",
       "i": "86262a728d56",
       "t": "Explosion meurtrière en Serbie : l'UE promet 60 millions d'euros d'aide et réaffirme son soutien à l'adhésion du pays",
       "r": "La Commission européenne promet une aide financière de 60 millions d'euros à la Serbie après une explosion meurtrière dans une usine.",
@@ -225,6 +261,15 @@
       "r": "Le président de Bourgogne-Franche-Comté souligne que les régions gagneraient en efficacité avec une autonomie financière accrue.",
       "c": "ue",
       "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "2b9d2d7b0ca2",
+      "t": "Numérique : que sont le DMA et le DSA, les règlements européens qui visent à réguler internet ?",
+      "r": "Le DMA et le DSA visent à réguler les plateformes numériques en Europe.",
+      "c": "ue",
+      "s": "Toute l'Europe",
       "f": null
     },
     {
@@ -265,6 +310,15 @@
     },
     {
       "d": "2026-12-18",
+      "i": "0317143f1de9",
+      "t": "Des salades Florette aux cordons-bleus Père Dodu en passant par les cidres Loïc Raison: un géant français de l'alimentation à 13 milliards d'euros de chiffre d'affaires va voir le jour",
+      "r": "La fusion des coopératives Agrial et Terrena crée Orizera, première coopérative agricole française.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-18",
       "i": "4239aaae5970",
       "t": "Épargne salariale : comment fonctionne le déblocage exceptionnel jusqu’à 7500 euros voté par le Parlement ?",
       "r": "Le Parlement a adopté un texte renforçant l'attractivité de l'épargne salariale et instaurant une procédure de déblocage exceptionnel.",
@@ -298,6 +352,15 @@
       "c": "epargne",
       "s": "Capital",
       "f": null
+    },
+    {
+      "d": "2026-12-18",
+      "i": "ba62851726f1",
+      "t": "Du « petit » au « multi », comment les propriétaires bailleurs défendent leurs intérêts",
+      "r": "La quête de la rente unifie les discours et les pratiques des propriétaires bailleurs malgré leur grande diversité sociale.",
+      "c": "epargne",
+      "s": "Alternatives Économiques",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-17",
