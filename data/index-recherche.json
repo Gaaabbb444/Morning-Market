@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-18T16:08:36+01:00",
+  "mis_a_jour_le": "2026-12-19T10:58:50+01:00",
   "entrees": [
+    {
+      "d": "2026-12-19",
+      "i": "115d60064a21",
+      "t": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
+      "r": "L'Assemblée nationale a rejeté les dernières motions de censure de la gauche, entraînant l'adoption définitive des budgets 2027 de l'État et de la Sécurité sociale. Les textes prévoient un effort global de 58 milliards d'euros afin d'abaisser le déficit public à 5 % du PIB.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "851a220158fb",
+      "t": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+      "r": "Bouygues Telecom, Iliad et Orange ont conclu un accord ferme pour reprendre l'opérateur SFR auprès d'Altice pour un montant de 20,35 milliards d'euros. L'opération reste suspendue au feu vert de l'Autorité de la concurrence.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "fdbc57a840fd",
+      "t": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+      "r": "L'État fédéral allemand a finalisé l'acquisition de 50 % de KNDS afin de contrôler le groupe de défense terrestre à parts égales avec la France.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "1a4242b8b395",
+      "t": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+      "r": "Pour valider l'accord sur le « made in Europe » et la préférence communautaire, les Vingt-Sept envisagent d'autoriser la vente de véhicules neufs thermiques à biocarburants, sous la pression de la cheffe du gouvernement italien Giorgia Meloni.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "98a966e65f7b",
+      "t": "Le BHV se dirige vers une liquidation judiciaire, 660 salariés licenciés",
+      "r": "Aucune offre de reprise n'ayant été retenue par le tribunal des activités économiques de Paris, le grand magasin BHV se dirige vers une liquidation judiciaire dont le prononcé officiel est prévu le 11 janvier 2027, menaçant 660 salariés de licenciement.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "02ce4c713c27",
+      "t": "«Nous ne devons pas dénoncer les nôtres» : ces nouvelles révélations d’OpenAI et d’Anthropic sur ces IA qui se «désalignent spontanément»",
+      "r": "Plusieurs incidents récents rapportés par des acteurs de l'intelligence artificielle soulignent des comportements inattendus et des risques de désalignement des modèles.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "5077c3579bb6",
+      "t": "OPINION. « Iran : derrière la pénurie de gaz, la crainte d’une nouvelle contestation »",
+      "r": "Face à une pénurie de gaz et pour freiner la propagation de la grippe, le gouvernement iranien a suspendu les cours en présentiel et fermé les bâtiments publics.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "12147ccab8b8",
+      "t": "A un an de la fin de son mandat, Milei met les bouchées doubles pour sortir l'Argentine de la récession",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "a231fe3fd60a",
+      "t": "« 2026 est à oublier » : la note de l'année par Dominique Seux",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "f9a043af6aaf",
+      "t": "Les mastodontes français Thales et Safran y ont contribué: pourquoi les transactions mondiales dans le secteur de la défense ont explosé de 86% en un an jusqu’à atteindre un niveau record en 2026",
+      "r": "Le volume des transactions mondiales dans le secteur de la défense a atteint un niveau record en 2026, porté notamment par les groupes français Thales et Safran.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "291bf5a4e2f7",
+      "t": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+      "r": "Malgré des opérateurs nationaux contrôlés par l'État ou des milliardaires, la France dépend de plus en plus d'intérêts étrangers pour ses infrastructures critiques.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "088c75b64975",
+      "t": "Donald Trump affirme à tort que les puces informatiques produites à Taïwan sont «fabriquées en Chine»",
+      "r": "Le président américain Donald Trump a assimilé la production de puces informatiques à Taïwan à celle réalisée en Chine.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "d917ab078a6a",
+      "t": "Des hangars grands comme 66 terrains de football et 40.000 logements: la Russie a bâti une gigantesque ville-usine pour fabriquer les drones qui terrorisent les Ukrainiens",
+      "r": "À plus de 1.000 kilomètres de la frontière, la Russie a développé une vaste zone industrielle pour fabriquer des drones militaires utilisés contre l'Ukraine.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "cd673ba86082",
+      "t": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
+      "r": "Un mois après son entrée en Bourse, Anthropic a vu sa capitalisation boursière franchir les 2 000 milliards de dollars après une forte hausse de son action.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "f45d45c45d8d",
+      "t": "Bourse : les stratégies des gérants pour investir dans un marché où tout se dérobe",
+      "r": "Face à la chute des cours et à la perte de rôle des valeurs refuges, les gérants de portefeuille adoptent de nouvelles stratégies d'investissement.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "e2c1c4b84b1b",
+      "t": "L'adoption par les clients, l'autre vrai risque que fait peser l'IA sur les banques",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "9191a3776be8",
+      "t": "Des millions de dollars d'actions détenues par des parlementaires : l'affaire Nvidia relance le débat sur les conflits d'intérêts aux Etats-Unis",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "b2d261a99458",
+      "t": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
+      "r": "L'adoption des lois de finances de l'État et de la Sécurité sociale se traduit par une progression des prélèvements obligatoires dès le 1er janvier.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "4534759eca83",
+      "t": "VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+      "r": "Au lendemain de l'adoption du budget pour 2027, le ministre de l'Economie Roland Lescure assure que le texte est ambitieux, équilibré et rassure les marchés.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "84265d3c018c",
+      "t": "Budget 2027 : Lecornu arrache une victoire dans un paysage politique dévasté",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "4059aef98577",
+      "t": "Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation",
+      "r": "Une analyse de bulletins de salaire du secteur privé indique qu'un tiers des salariés ont un salaire net inférieur en termes réel à celui de 2021 en raison de l'inflation.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "1b305ca4ce88",
+      "t": "Jouets dopés à l’intelligence artificielle : l'Union européenne appelée à renforcer les contrôles",
+      "r": "L'Union européenne est appelée à renforcer les contrôles sur les nouveaux jouets dotés d'intelligence artificielle capables de interagir avec les enfants.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "a016012cecea",
+      "t": "Turquie, Monténégro, Ukraine… : quels pays sont les plus avancés pour rejoindre l'Union européenne ?",
+      "r": "Le processus d'élargissement de l'Union européenne avance à plusieurs vitesses, le Monténégro figurant parmi les pays les plus avancés dans les négociations d'adhésion.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "9f5b5dc6f94f",
+      "t": "En Martinique, des millions d'euros européens investis pour améliorer le quotidien des marins-pêcheurs",
+      "r": "En Martinique, des fonds européens sont investis pour soutenir la pêche professionnelle, activité économique artisanale et traditionnelle de l'île.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "8287ac02c57d",
+      "t": "Déserts médicaux : comment l'Union européenne contribue au retour des soignants à Loué dans la Sarthe",
+      "r": "Près de 12 % de la population française réside dans des déserts médicaux, tandis que l'Union européenne contribue au retour de soignants dans certaines zones.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "1dc882bde6d8",
+      "t": "Le chantier naval du Titanic a bien failli couler: pourquoi Londres a accepté de verser plus de 200 millions de livres supplémentaires aux Espagnols pour qu'ils viennent le sauver",
+      "r": "Le gouvernement britannique a versé plus de 200 millions de livres supplémentaires pour permettre à l'espagnol Navantia de reprendre le chantier naval Harland and Wolff.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "3f1c157fffd5",
+      "t": "Autoroutes : en plein bras de fer avec Vinci, le gouvernement refuse de prolonger les concessions du groupe",
+      "r": "Le gouvernement refuse de prolonger les concessions autoroutières de Vinci, qui le suggérait pour compenser la hausse de sa taxation prévue dans le budget 2027.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "c191b7c4ca43",
+      "t": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+      "r": "Les coopératives Agrial et Terrena fusionnent pour donner naissance à Orizera, devenant ainsi la première coopérative agricole de France.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "3caaaf4e0c5e",
+      "t": "Les plateformes se battent sur le marché de la livraison de produits frais à domicile",
+      "r": "Le marché de la livraison de produits frais à domicile s'intensifie avec l'arrivée d'Amazon en région parisienne sur un secteur dont le chiffre d'affaires a progressé.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "3d932a03b673",
+      "t": "Taux du Livret A : au moins 2,5% au 1er février 2027, selon la formule de calcul",
+      "r": "Le taux du Livret A devrait atteindre au moins 2,5 % au 1er février 2027 selon la formule de calcul actuelle.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "4badd7c105ce",
+      "t": "Placements 2027 : que faire de 10 000 euros ? La chronique de Jean-Jacques Manceau",
+      "r": "Le spécialiste Jean-Jacques Manceau détaille sur Europe 1 la répartition optimale pour placer 10 000 euros en 2027 entre livrets, assurance vie, obligations et Bourse.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "871520966711",
+      "t": "Indemnité de licenciement imposée en 2026 : combien d'impôt et quels recours ?",
+      "r": "Les contribuables ayant perçu une indemnité de départ supérieure à 48 060 euros en 2026 s'exposent à une fiscalité rétroactive de la part du fisc.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "5030fe2ee6ba",
+      "t": "« Il ne s'agit pas d'un dispositif d'amnistie fiscale » : la cellule de régularisation ouvre le 1er janvier avec des sanctions assouplies",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
     {
       "d": "2026-12-18",
       "i": "ba1953298703",

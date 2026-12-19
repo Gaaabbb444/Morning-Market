@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-18T16:09:26+01:00",
+  "mis_a_jour_le": "2026-12-19T10:59:00+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le gouvernement recourt à l'article 49.3 pour faire adopter les budgets de l'État et de la Sécurité sociale pour 2027, intégrant plusieurs mesures fiscales comme la réforme de l'amortissement des LMNP ou la taxation des ruptures conventionnelles. Le Haut Conseil des finances publiques juge atteignable la cible d'un déficit à 5 % du PIB, tout en pointant de nombreux risques et un effort reposant aux deux tiers sur des hausses de prélèvements. Les oppositions et les organisations patronales continuent de critiquer ces orientations et leurs conséquences économiques.",
-      "ou_en_est_on_maj_le": "2026-12-18",
+      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés après le rejet des dernières motions de censure à l'Assemblée nationale. Le ministre de l'Économie Roland Lescure défend un budget équilibré qui rassure les marchés financiers. Les textes prévoient une progression des prélèvements obligatoires dès le 1er janvier, marquée par une surtaxe sur les grandes entreprises et certains secteurs, accompagnée de quelques assouplissements pour l'agroalimentaire. Le Haut Conseil des finances publiques avait auparavant jugé atteignable mais risquée la cible d'un déficit à 5 % du PIB.",
+      "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1276,6 +1276,32 @@
               "titre": "Le projet de loi logement et le budget 2027 favorisent l'immobilier neuf",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/le-projet-de-loi-logement-et-le-budget-2027-favorisent-limmobilier-neuf"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "resume": "L'Assemblée nationale a rejeté les dernières motions de censure déposées par la gauche, validant l'adoption définitive des budgets de l'État et de la Sécurité sociale pour 2027.",
+          "liens": [
+            {
+              "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/budget-2027-adopte-lecornu-echappe-aux-dernieres-motions-de-censure-1532797"
+            },
+            {
+              "titre": "VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Ce qui change pour les entreprises dans le budget 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/ce-qui-change-pour-les-entreprises-dans-le-budget-2027_8335800.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218"
             }
           ]
         }
@@ -3381,6 +3407,32 @@
               "url": "https://www.lopinion.fr/economie/la-peche-francaise-espere-se-relancer-a-loccasion-de-la-presidentielle"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "resume": "À quatre mois du premier tour prévu en avril 2027, le débat politique s'intensifie entre prétendants déclarés et pressentis sur les propositions fiscales et sociales.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : qui sont les principaux candidats déjà déclarés ?",
+              "source": "Toute l'Europe",
+              "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/"
+            },
+            {
+              "titre": "Face à Lisnard, François Hollande veut afficher sur la déclaration d’impôts ce que les Français reçoivent de la Sécurité sociale",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218"
+            },
+            {
+              "titre": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Présidentielle 2027 : jusqu’où les candidats peuvent-ils dompter leur visibilité sur les réseaux sociaux ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jusqu-ou-les-candidats-peuvent-ils-dompter-leur-visibilite-sur-les-reseaux-sociaux-20261218"
+            }
+          ]
         }
       ]
     },
@@ -3395,8 +3447,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "null",
-      "ou_en_est_on_maj_le": "2026-12-14",
+      "ou_en_est_on": "Les négociations de l'Union européenne sur le projet « accélérateur industriel » visant à soutenir le « Made in Europe » face à la concurrence des véhicules électriques chinois achoppent sur la question des motorisations thermiques. Le gouvernement italien conditionne son accord à l'autorisation de vente de voitures neuves équipées de moteurs thermiques alimentés aux biocarburants. Ce blocage retarde l'adoption d'un dispositif commun destiné à protéger et relocaliser la filière automobile continentale.",
+      "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3585,6 +3637,17 @@
               "titre": "Pour Xi Jinping, « la Chine n'est pas la source des problèmes de l'Europe »",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/pour-xi-jinping-la-chine-nest-pas-la-source-des-problemes-de-leurope"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "resume": "L'Italie réclame des dérogations européennes en faveur des moteurs thermiques utilisant des biocarburants comme condition pour approuver le projet sur la préférence industrielle européenne.",
+          "liens": [
+            {
+              "titre": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html"
             }
           ]
         }
@@ -4010,8 +4073,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'Insee confirme le ralentissement de l'économie française avec une croissance attendue à 0,2 % au quatrième trimestre 2026, puis limitée à 0,1 % par trimestre début 2027. L'activité reste freinée par un déficit public supérieur à 5 % du PIB ainsi que par l'attentisme des ménages et des entreprises dans l'attente des échéances politiques. Dans l'immobilier neuf, la crise s'aggrave avec un recul de plus de 20 % des transactions sur trois mois.",
-      "ou_en_est_on_maj_le": "2026-12-16",
+      "ou_en_est_on": "L'activité économique française demeure morose, avec une croissance attendue à 0,1 % par trimestre début 2027 par l'Insee. Le paysage des entreprises enregistre des bouleversements majeurs, marqués par le projet de rachat de SFR par ses trois concurrents et la liquidation judiciaire annoncée du BHV menaçant 660 emplois. Parallèlement, une étude révèle qu'un tiers des salariés du secteur privé ont vu leur salaire net réel reculer par rapport à 2021 sous l'effet de l'inflation.",
+      "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5263,6 +5326,27 @@
               "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "resume": "Bouygues Telecom, Iliad et Orange ont conclu un accord engageant pour racheter SFR, tandis que l'enseigne parisienne Le BHV s'oriente vers une liquidation judiciaire menaçant 660 emplois.",
+          "liens": [
+            {
+              "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/vers-un-marche-des-telecoms-a-3-operateurs-bouygues-iliad-et-orange-signent-avec-altice-un-accord-engageant-pour-la-vente-de-sfr-qui-pourrait-etre-concretisee-d-ici-fin-2027_AD-202612190160.html"
+            },
+            {
+              "titre": "Le BHV se dirige vers une liquidation judiciaire, 660 salariés licenciés",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-le-bhv-se-dirige-vers-une-liquidation-judiciaire-660-salaries-licencies_VN-202612190076.html"
+            },
+            {
+              "titre": "Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -5277,8 +5361,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "L'expansion des infrastructures d'IA s'accélère avec le partenariat industriel entre STMicroelectronics et Amazon ainsi que la demande du Pentagone de mobiliser 50 milliards de dollars pour des centres de données. Néanmoins, le secteur subit des pressions financières liées au coût du capital et à la hausse des taux d'intérêt. Sur le plan juridique, des États américains ont engagé des poursuites contre les principaux concepteurs de modèles afin de faire reconnaître leur responsabilité pour d'éventuels dommages.",
-      "ou_en_est_on_maj_le": "2026-12-16",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle poursuit sa trajectoire de valorisation financière spectaculaire, illustrée par le franchissement du seuil des 2 000 milliards de dollars de capitalisation pour Anthropic. Dans le même temps, les questions de sécurité et de fiabilité des modèles émergent à travers des signalements d'incidents de désalignement spontané. Ces enjeux industriels et techniques s'ajoutent aux défis de financement des infrastructures et aux actions en justice en cours aux États-Unis.",
+      "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6400,6 +6484,22 @@
               "titre": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
               "source": "BBC",
               "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "resume": "La valorisation boursière du créateur d'IA Anthropic a dépassé les 2 000 milliards de dollars, un mois après son introduction à Wall Street.",
+          "liens": [
+            {
+              "titre": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/23387485154998/ia-anthropic-franchit-les-2-000-milliards-de-dollars-de-capitalisation-boursiere"
+            },
+            {
+              "titre": "«Nous ne devons pas dénoncer les nôtres» : ces nouvelles révélations d’OpenAI et d’Anthropic sur ces IA qui se «désalignent spontanément»",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/nous-ne-devons-pas-denoncer-les-notres-ces-nouvelles-revelations-d-openai-et-d-anthropic-sur-ces-ia-qui-se-desalignent-spontanement-20261218"
             }
           ]
         }
