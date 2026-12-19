@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-19T10:59:00+01:00",
+  "mis_a_jour_le": "2026-12-19T15:18:15+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés après le rejet des dernières motions de censure à l'Assemblée nationale. Le ministre de l'Économie Roland Lescure défend un budget équilibré qui rassure les marchés financiers. Les textes prévoient une progression des prélèvements obligatoires dès le 1er janvier, marquée par une surtaxe sur les grandes entreprises et certains secteurs, accompagnée de quelques assouplissements pour l'agroalimentaire. Le Haut Conseil des finances publiques avait auparavant jugé atteignable mais risquée la cible d'un déficit à 5 % du PIB.",
+      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés après le rejet des dernières motions de censure à l'Assemblée nationale. Le gouvernement a publié un arrêté actant une baisse de prise en charge par l'Assurance maladie de certains médicaments, soins dentaires et transports sanitaires dès le 1er janvier 2027. Parallèlement, des voix s'élèvent contre les réductions de crédits, notamment celle du président des chambres de commerce et d'industrie qui dénonce la baisse de leur dotation budgétaire. Le gouvernement défend quant à lui un budget équilibré destiné à rassurer les marchés.",
       "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
@@ -1281,7 +1281,7 @@
         },
         {
           "date": "2026-12-19",
-          "resume": "L'Assemblée nationale a rejeté les dernières motions de censure déposées par la gauche, validant l'adoption définitive des budgets de l'État et de la Sécurité sociale pour 2027.",
+          "resume": "Le gouvernement publie un arrêté actant des déremboursements de l'Assurance maladie dès le 1er janvier 2027, tandis que le président des chambres de commerce et d'industrie critique la baisse des crédits alloués à ces établissements.",
           "liens": [
             {
               "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
@@ -1302,6 +1302,11 @@
               "titre": "« Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218"
+            },
+            {
+              "titre": "\"On réglera nos comptes à la rentrée\": le budget de l'État à peine adopté est une \"catastrophe\" selon le président des chambres de commerce et d'industrie, qui anticipe un \"raz-de-marée social\"",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/on-reglera-nos-comptes-a-la-rentree-le-budget-de-l-etat-a-peine-adopte-est-une-catastrophe-selon-le-president-des-chambres-de-commerce-et-d-industrie-qui-anticipe-un-raz-de-maree-social_AD-202612190198.html"
             }
           ]
         }
@@ -4073,7 +4078,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française demeure morose, avec une croissance attendue à 0,1 % par trimestre début 2027 par l'Insee. Le paysage des entreprises enregistre des bouleversements majeurs, marqués par le projet de rachat de SFR par ses trois concurrents et la liquidation judiciaire annoncée du BHV menaçant 660 emplois. Parallèlement, une étude révèle qu'un tiers des salariés du secteur privé ont vu leur salaire net réel reculer par rapport à 2021 sous l'effet de l'inflation.",
+      "ou_en_est_on": "L'activité économique française demeure contrastée, avec des perspectives de croissance trimestrielle limitées à 0,1 % au début de 2027 selon l'Insee. Si l'industrie aéronautique maintient ses projets industriels, illustrés par le projet d'usine d'Airbus à Cornebarrieu, des secteurs comme la restauration subissent une baisse de fréquentation attribuée aux mouvements sociaux et de vives difficultés d'embauche. Le tissu d'entreprises reste également marqué par les restructurations majeures dans les télécoms et la grande distribution.",
       "ou_en_est_on_maj_le": "2026-12-19",
       "evenements": [
         {
@@ -5329,7 +5334,7 @@
         },
         {
           "date": "2026-12-19",
-          "resume": "Bouygues Telecom, Iliad et Orange ont conclu un accord engageant pour racheter SFR, tandis que l'enseigne parisienne Le BHV s'oriente vers une liquidation judiciaire menaçant 660 emplois.",
+          "resume": "Alors qu'Airbus projette une nouvelle usine près de Toulouse pour honorer son carnet de commandes, les restaurateurs parisiens signalent une baisse d'activité liée aux mobilisations et le secteur fait face à d'importantes tensions de recrutement.",
           "liens": [
             {
               "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
@@ -5345,6 +5350,16 @@
               "titre": "Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
+            },
+            {
+              "titre": "\"L'État délègue sur nous son rôle de contrôle de l'immigration\": ils risquent 5 ans de prison mais face aux 250.000 postes non pourvus dans la restauration, ces patrons n'ont pas d'autre choix que d'embaucher des sans-papiers",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/l-etat-delegue-sur-nous-son-role-de-controle-de-l-immigration-ils-risquent-5-ans-de-prison-mais-face-aux-250-000-postes-non-pourvus-dans-la-restauration-ces-patrons-n-ont-pas-d-autre-choix-que-d-embaucher-des-sans-papiers_AD-202612190226.html"
             }
           ]
         }
@@ -6489,7 +6504,7 @@
         },
         {
           "date": "2026-12-19",
-          "resume": "La valorisation boursière du créateur d'IA Anthropic a dépassé les 2 000 milliards de dollars, un mois après son introduction à Wall Street.",
+          "resume": "L'Administration fédérale de l'aviation américaine envisage de confier à des systèmes d'intelligence artificielle certaines missions de contrôle du trafic aérien à haute altitude.",
           "liens": [
             {
               "titre": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
@@ -6500,6 +6515,11 @@
               "titre": "«Nous ne devons pas dénoncer les nôtres» : ces nouvelles révélations d’OpenAI et d’Anthropic sur ces IA qui se «désalignent spontanément»",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/nous-ne-devons-pas-denoncer-les-notres-ces-nouvelles-revelations-d-openai-et-d-anthropic-sur-ces-ia-qui-se-desalignent-spontanement-20261218"
+            },
+            {
+              "titre": "L'intelligence artificielle pourrait \"diriger les avions à haute altitude\": les États-Unis veulent un rôle pour l'IA dans le contrôle aérien",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intelligence-artificielle-pourrait-diriger-les-avions-a-haute-altitude-les-etats-unis-veulent-un-role-pour-l-ia-dans-le-controle-aerien_AD-202612190250.html"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-19T10:58:50+01:00",
+  "mis_a_jour_le": "2026-12-19T15:17:16+01:00",
   "entrees": [
     {
       "d": "2026-12-19",
@@ -82,6 +82,15 @@
       "c": "croissance",
       "s": "Les Echos",
       "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
+      "i": "b05e794622f8",
+      "t": "L'intelligence artificielle pourrait \"diriger les avions à haute altitude\": les États-Unis veulent un rôle pour l'IA dans le contrôle aérien",
+      "r": "L'Administration fédérale américaine de l'aviation envisage de confier à l'intelligence artificielle certaines tâches de contrôle aérien.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-12-19",
@@ -193,6 +202,15 @@
     },
     {
       "d": "2026-12-19",
+      "i": "33ae3136d5b9",
+      "t": "\"L'État délègue sur nous son rôle de contrôle de l'immigration\": ils risquent 5 ans de prison mais face aux 250.000 postes non pourvus dans la restauration, ces patrons n'ont pas d'autre choix que d'embaucher des sans-papiers",
+      "r": "De nombreux employeurs font face à des tensions de recrutement et recourent à l'embauche de travailleurs sans-papiers.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-19",
       "i": "1b305ca4ce88",
       "t": "Jouets dopés à l’intelligence artificielle : l'Union européenne appelée à renforcer les contrôles",
       "r": "L'Union européenne est appelée à renforcer les contrôles sur les nouveaux jouets dotés d'intelligence artificielle capables de interagir avec les enfants.",
@@ -262,6 +280,15 @@
       "c": "entreprises",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-19",
+      "i": "20b48b46446a",
+      "t": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
+      "r": "Airbus souhaite étendre ses capacités de production et projette de construire une nouvelle usine à Cornebarrieu.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
     },
     {
       "d": "2026-12-19",
