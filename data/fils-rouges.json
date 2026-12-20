@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-19T15:18:15+01:00",
+  "mis_a_jour_le": "2026-12-20T11:03:57+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés après le rejet des dernières motions de censure à l'Assemblée nationale. Le gouvernement a publié un arrêté actant une baisse de prise en charge par l'Assurance maladie de certains médicaments, soins dentaires et transports sanitaires dès le 1er janvier 2027. Parallèlement, des voix s'élèvent contre les réductions de crédits, notamment celle du président des chambres de commerce et d'industrie qui dénonce la baisse de leur dotation budgétaire. Le gouvernement défend quant à lui un budget équilibré destiné à rassurer les marchés.",
-      "ou_en_est_on_maj_le": "2026-12-19",
+      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés. Le gouvernement envisage toutefois de geler de nouveaux crédits début 2027 si la situation économique se dégrade, tandis que les collectivités locales dénoncent un effort budgétaire inédit de 5,4 milliards d'euros. Parallèlement, des mesures de déremboursement par l'Assurance maladie sont actées pour le 1er janvier 2027.",
+      "ou_en_est_on_maj_le": "2026-12-20",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1309,6 +1309,22 @@
               "url": "https://www.bfmtv.com/economie/economie-social/on-reglera-nos-comptes-a-la-rentree-le-budget-de-l-etat-a-peine-adopte-est-une-catastrophe-selon-le-president-des-chambres-de-commerce-et-d-industrie-qui-anticipe-un-raz-de-maree-social_AD-202612190198.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "Le ministre des Comptes publics indique que le gouvernement pourrait geler de nouveaux crédits début 2027, tandis que l'Association des maires de France dénonce un effort budgétaire inédit pour les collectivités.",
+          "liens": [
+            {
+              "titre": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-ministre-de-l-action-et-des-comptes-publics-annonce-que-le-gouvernement-pourrait-geler-les-nouveaux-credits-debut-2027_AD-202612190314.html"
+            },
+            {
+              "titre": "Leur effort est relevé à 5,4 milliards d'euros: les collectivités locales dénoncent un budget 2027 \"inédit\" par ses coupes",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/leur-effort-est-releve-a-5-4-milliards-d-euros-les-collectivites-locales-denoncent-un-budget-2027-inedit-par-ses-coupes_AD-202612190268.html"
+            }
+          ]
         }
       ]
     },
@@ -1776,6 +1792,17 @@
               "titre": "À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB",
               "source": "INSEE",
               "url": "https://www.insee.fr/fr/statistiques/9203481"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "Une tribune de trente-deux économistes estime que l'endettement de la France doit moins inquiéter que la crainte irrationnelle et la recherche de rendements par les rentiers.",
+          "liens": [
+            {
+              "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
             }
           ]
         }
@@ -3438,6 +3465,17 @@
               "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jusqu-ou-les-candidats-peuvent-ils-dompter-leur-visibilite-sur-les-reseaux-sociaux-20261218"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "Le CAC 40 cherche une option libérale pour l'élection présidentielle de 2027 afin d'éviter un duel entre Marine Le Pen et Jean-Luc Mélenchon.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -4078,8 +4116,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française demeure contrastée, avec des perspectives de croissance trimestrielle limitées à 0,1 % au début de 2027 selon l'Insee. Si l'industrie aéronautique maintient ses projets industriels, illustrés par le projet d'usine d'Airbus à Cornebarrieu, des secteurs comme la restauration subissent une baisse de fréquentation attribuée aux mouvements sociaux et de vives difficultés d'embauche. Le tissu d'entreprises reste également marqué par les restructurations majeures dans les télécoms et la grande distribution.",
-      "ou_en_est_on_maj_le": "2026-12-19",
+      "ou_en_est_on": "L'activité économique française reste confrontée à une consommation atone et à des perspectives de croissance limitées au début de 2027. Les mouvements sociaux pèsent lourdement sur l'activité des commerçants et de la restauration dans les centres-villes, tandis que la confiance des actifs s'érode face aux transformations du marché du travail.",
+      "ou_en_est_on_maj_le": "2026-12-20",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5362,6 +5400,37 @@
               "url": "https://www.bfmtv.com/economie/economie-social/l-etat-delegue-sur-nous-son-role-de-controle-de-l-immigration-ils-risquent-5-ans-de-prison-mais-face-aux-250-000-postes-non-pourvus-dans-la-restauration-ces-patrons-n-ont-pas-d-autre-choix-que-d-embaucher-des-sans-papiers_AD-202612190226.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "La consommation demeure atone et les commerçants déplorent une baisse d'activité liée aux mobilisations sociales, tandis que la confiance des actifs s'érode.",
+          "liens": [
+            {
+              "titre": "Dominique Schelcher, PDG de Coopérative U : « La raclette et la fondue remplaceront les plats de fête traditionnels »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/64467727488365/dominique-schelcher-pdg-de-cooperative-u-la-raclette-et-la-fondue-remplaceront-les-plats-de-fete-traditionnels"
+            },
+            {
+              "titre": "Les actifs sont nettement moins confiants dans leur avenir professionnel",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-actifs-sont-nettement-moins-confiants-dans-leur-avenir-professionnel_8294282.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Repas de Noël : un panier moyen plus cher",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/repas-de-noel-un-panier-moyen-plus-cher_8337249.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Mobilisation du 19 décembre : \"C'est une journée de commerce complètement gâchée à Paris\", déplore l'Umih",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -6522,6 +6591,27 @@
               "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intelligence-artificielle-pourrait-diriger-les-avions-a-haute-altitude-les-etats-unis-veulent-un-role-pour-l-ia-dans-le-controle-aerien_AD-202612190250.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "Un expert souligne que le déploiement de l'intelligence artificielle dans le service public rend atteignable l'objectif de non-remplacement de 450 000 agents publics.",
+          "liens": [
+            {
+              "titre": "OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/39806753985939/opinion-450-000-agents-publics-non-remplaces-avec-l-ia-un-objectif-deja-caduc-par-xavier-schaellebaum-enseignant-en-ia-et-gestion-des-crises"
+            },
+            {
+              "titre": "Les data centers gagnent progressivement du terrain en France",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-les-data-centers-gagnent-progressivement-du-terrain-en-france_VN-202612200047.html"
+            },
+            {
+              "titre": "I asked an AI bot to make my phone calls. Here's what happened",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ]
     },
@@ -6725,6 +6815,17 @@
               "titre": "Bertrand Martinot : « Nous ne connaissons pas le montant que les jeunes toucheront à la retraite »",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/bertrand-martinot-nous-ne-connaissons-pas-le-montant-que-les-jeunes-toucheront-a-la-retraite-20261211"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "resume": "Le barème de la CSG sur les pensions sera revalorisé de 0,9% en 2027, faisant basculer certains seniors dans une tranche supérieure.",
+          "liens": [
+            {
+              "titre": "La mauvaise surprise qui attend certains retraités en janvier 2027, deux ans après la revalorisation de leur pension",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219"
             }
           ]
         }

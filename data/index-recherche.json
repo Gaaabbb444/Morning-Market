@@ -1,7 +1,187 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-19T15:17:16+01:00",
+  "mis_a_jour_le": "2026-12-20T11:03:11+01:00",
   "entrees": [
+    {
+      "d": "2026-12-20",
+      "i": "3aec8e2eec77",
+      "t": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027",
+      "r": "Selon le ministre David Amiel, les dépenses ministérielles en 2026 seront inférieures d'un milliard d'euros aux autorisations initiales. Le gouvernement envisage toutefois de geler de nouveaux crédits début 2027 en cas de dégradation économique.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "a92c7dab80da",
+      "t": "Leur effort est relevé à 5,4 milliards d'euros: les collectivités locales dénoncent un budget 2027 \"inédit\" par ses coupes",
+      "r": "L'Association des maires de France dénonce les coupes de 5,4 milliards d'euros imposées aux collectivités locales dans le budget 2027. L'organisation accuse le gouvernement de vouloir aggraver la récession.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "60d2cd6a1bf1",
+      "t": "Ce n'est qu'en début d'année que l'Iran va vraiment ressentir les effets de la guerre sur ses recettes pétrolières: forgée par des décennies d'isolement, son \"économie de résistance\" risque de s'effondrer",
+      "r": "Les exportations pétrolières iraniennes ont chuté depuis le conflit avec les États-Unis, entraînant une forte réduction à venir des recettes extérieures. Le pays fait déjà face à une récession et à une forte inflation.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "d9c45d098e18",
+      "t": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+      "r": "Trente-deux économistes affirment dans une tribune que la crainte irrationnelle d'une crise de la dette souveraine en France permet aux détenteurs de titres d'obtenir des rendements plus élevés.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "f953ad55c6b0",
+      "t": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+      "r": "Selon Le Monde, le bilan des plans d'action post-Covid pour regagner en autonomie sur les approvisionnements en médicaments et produits critiques apparaît contrasté en France.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "4f47c870024e",
+      "t": "OPINION. « 450.000 agents publics non remplacés : avec l’IA, un objectif déjà caduc » : Par Xavier Schällebaum, enseignant en IA et gestion des crises",
+      "r": "L'intelligence artificielle déployée dans le service public rend atteignable l'objectif de non-remplacement de 450 000 agents publics, selon un expert.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "53ffce7cc8b6",
+      "t": "Les data centers gagnent progressivement du terrain en France",
+      "r": "L'implantation des data centers s'accélère en France malgré les réticences locales face à la croissance de ces infrastructures.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "75b354342bd1",
+      "t": "J'ai demandé à un robot IA de passer mes appels téléphoniques. Voici ce qui s'est passé",
+      "r": "Des millions d'utilisateurs ont recours à des agents conversationnels basés sur l'intelligence artificielle pour passer des appels téléphoniques à leur place.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "ab477b913865",
+      "t": "Le marché américain, îlot de prospérité pour les géants du luxe",
+      "r": "Les géants européens du luxe voient leurs ventes progresser sur le marché américain tout en affrontant la concurrence de marques locales.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "9cf99eb9b114",
+      "t": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
+      "r": "Giancarlo Devasini, fondateur de Tether, devance Giovanni Ferrero au classement des plus grandes fortunes italiennes.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "aeb9dce97381",
+      "t": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
+      "r": "Un économiste analyse les différences entre la crise grecque de 2010 et la situation économique actuelle de la France.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "cb2eb320e592",
+      "t": "« Il sera une sorte de Raymond Barre » : Lecornu soigne sa trace",
+      "r": "Après sa victoire sur le budget, le Premier ministre cherche à mettre en valeur son bilan et sa gestion économique.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "54205fdc332f",
+      "t": "Dominique Schelcher, PDG de Coopérative U : « La raclette et la fondue remplaceront les plats de fête traditionnels »",
+      "r": "Le PDG de Coopérative U alerte sur une consommation atone et anticipe une hausse des prix en rayons dès mars 2027.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "5f05fe653695",
+      "t": "Manifestations du 19 décembre : journée sous haute tension avant Noël",
+      "r": "Un dispositif de sécurité important est déployé face aux appels à manifester contre la vie chère formulés par divers mouvements.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "317a0d2d8663",
+      "t": "Équipes, activités, projets… Alstom se transforme pour enfin livrer à l’heure",
+      "r": "Le groupe Alstom simplifie son organisation afin de réduire ses coûts, respecter ses délais de livraison et améliorer sa rentabilité.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "22385bcb6f2e",
+      "t": "« Le mauvais contexte économique et politique ne favorise pas la vente de véhicules » : l’inquiétude de Stellantis pour 2027",
+      "r": "Le constructeur Stellantis s'inquiète pour ses ventes en 2027 en raison d'un contexte économique et politique défavorable, ajustant son dispositif industriel en Europe.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "7e75acfe20fb",
+      "t": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+      "r": "Le CAC 40 cherche une option libérale pour l'élection présidentielle de 2027 afin d'éviter un duel entre Marine Le Pen et Jean-Luc Mélenchon.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-20",
+      "i": "2080c9f9655b",
+      "t": "Le groupe veut \"placer le livre d'occasion au coeur du modèle\": les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver une solution économique et financière favorable",
+      "r": "Le tribunal des activités économiques de Paris a accordé six mois supplémentaires au groupe de librairies Gibert en redressement judiciaire pour trouver des investisseurs.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "e36af0c59454",
+      "t": "PTZ, LMNP, MaPrimeRénov' : tout ce qui change dans l'immobilier en 2027",
+      "r": "Le budget 2027 introduit plusieurs modifications concernant l'immobilier, incluant le prêt à taux zéro, la location meublée et les aides à la rénovation.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "296f8b8488af",
+      "t": "Femmes et Bourse : pourquoi elles investissent moins que les hommes",
+      "r": "L'AMF indique que seules 24% des femmes investissent en Bourse ou en crypto-actifs, contre 41% des hommes.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-19",
       "i": "115d60064a21",

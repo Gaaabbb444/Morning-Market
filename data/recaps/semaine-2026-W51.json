@@ -1,0 +1,90 @@
+{
+  "version_schema": 1,
+  "type": "semaine",
+  "periode": "2026-W51",
+  "libelle": "Semaine du 14 décembre au 20 décembre 2026",
+  "du": "2026-12-14",
+  "au": "2026-12-20",
+  "genere_le": "2026-12-20T11:04:12+01:00",
+  "accroche": "Budget 2027 adopté, prélèvements obligatoires record, accord UE‑Inde, dette publique à 119,6 % du PIB, hausse du taux BCE",
+  "synthese": "La semaine a été dominée par l’avancement du budget 2027, avec plusieurs recours à l’article 49.3 et le rejet de motions de censure avant son adoption définitive. Le poids des prélèvements obligatoires a atteint 46 % du PIB, plaçant la France en tête de la zone euro en matière de fiscalité. Sur le plan international, l’Union européenne a signé un accord de libre‑échange avec l’Inde, créant la plus grande zone de libre‑échange mondiale. La dette publique a culminé à 119,6 % du PIB, tandis que la BCE a relevé son taux directeur à 2,75 %, accentuant les pressions sur la conjoncture. Enfin, les débats sur la concurrence dans les transports et les télécoms ont illustré les tensions sectorielles liées aux réformes économiques.",
+  "faits_marquants": [
+    {
+      "date": "2026-12-14",
+      "titre": "Budget 2027 : Sébastien Lecornu surmonte quatre nouvelles motions de censure et déclenche deux nouveaux 49.3",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "aa581f2e411b",
+      "a_retenir": "Le budget 2027 progresse grâce à l’usage du 49.3, illustrant le rôle des procédures parlementaires en cas de blocage"
+    },
+    {
+      "date": "2026-12-15",
+      "titre": "Comment la France est-elle devenue la championne d'Europe des prélèvements obligatoires ?",
+      "titre_fr": null,
+      "source": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/impots/comment-la-france-est-elle-devenue-la-championne-d-europe-des-prelevements-obligatoires_8329413.html#xtor=RSS-3-%5Beconomie%5D",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "ad336d3eaa4d",
+      "a_retenir": "Les prélèvements obligatoires représentent 46 % du PIB, un indicateur clé de la charge fiscale et de la compétitivité"
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/l-ue-et-l-inde-signent-un-accord-commercial-creant-la-plus-grande-zone-de-libre-echange-au-monde/",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "a7411203d2e7",
+      "a_retenir": "Signature d’un accord UE‑Inde, élargissant le cadre du libre‑échange et influençant les flux commerciaux"
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB",
+      "titre_fr": null,
+      "source": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9203481",
+      "categorie": "desequilibres",
+      "fil_rouge": "dette-marches",
+      "article_id": "ba1953298703",
+      "a_retenir": "Le ratio dette/PIB atteint 119,6 %, signalant un risque de confiance des marchés et de financement public"
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
+      "titre_fr": null,
+      "source": "Capital",
+      "url": "https://www.capital.fr/economie-politique/budget-2027-adopte-lecornu-echappe-aux-dernieres-motions-de-censure-1532797",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "115d60064a21",
+      "a_retenir": "Adoption définitive du budget 2027, fixant un déficit cible de 5 % du PIB et mobilisant 58 milliards d’euros d’ajustements"
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le texte budgétaire passe du débat parlementaire avec recours au 49.3 à son adoption définitive, intégrant des hausses d’impôts pour atteindre 5 % de déficit"
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "Le ratio dette publique grimpe à 119,6 % du PIB, renforçant les inquiétudes des investisseurs sur la soutenabilité de la dette"
+    },
+    {
+      "id": "inflation-bce",
+      "evolution": "La BCE relève son taux directeur à 2,75 %, illustrant la lutte contre l’inflation mais risquant d’étouffer la croissance"
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "Débats internationaux sur la régulation de l’IA, avec positions contrastées entre les États‑Unis et l’Europe"
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "Le statut des fonctionnaires devient un sujet central de la campagne présidentielle, reflétant les enjeux de la fonction publique dans le débat électoral"
+    }
+  ]
+}

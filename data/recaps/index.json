@@ -2,6 +2,14 @@
   "version_schema": 1,
   "recaps": [
     {
+      "fichier": "recaps/semaine-2026-W51.json",
+      "type": "semaine",
+      "periode": "2026-W51",
+      "libelle": "Semaine du 14 décembre au 20 décembre 2026",
+      "du": "2026-12-14",
+      "au": "2026-12-20"
+    },
+    {
       "fichier": "recaps/semaine-2026-W50.json",
       "type": "semaine",
       "periode": "2026-W50",

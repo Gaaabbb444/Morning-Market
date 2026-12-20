@@ -3,6 +3,13 @@
   "notions": {
     "politique-budgetaire": [
       {
+        "date": "2026-12-20",
+        "id": "3aec8e2eec77",
+        "titre": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
         "date": "2026-12-19",
         "id": "115d60064a21",
         "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
@@ -227,44 +234,118 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "politique-europeenne-de-concurrence": [
+    "cycle-economique-et-recession": [
       {
-        "date": "2026-12-19",
-        "id": "851a220158fb",
-        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+        "date": "2026-12-20",
+        "id": "a92c7dab80da",
+        "titre": "Leur effort est relevé à 5,4 milliards d'euros: les collectivités locales dénoncent un budget 2027 \"inédit\" par ses coupes",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-14",
-        "id": "2dfc4e59b963",
-        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+        "date": "2026-11-04",
+        "id": "225e71a6c917",
+        "titre": "Récession française : la consommation tient mais l’industrie plonge",
+        "source": "L'Opinion",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-31",
+        "id": "f2444713c4aa",
+        "titre": "Croissance en berne et inflation en hausse : ce spectre de la récession qui plane sur la France",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "stagflation": [
+      {
+        "date": "2026-12-20",
+        "id": "60d2cd6a1bf1",
+        "titre": "Ce n'est qu'en début d'année que l'Iran va vraiment ressentir les effets de la guerre sur ses recettes pétrolières: forgée par des décennies d'isolement, son \"économie de résistance\" risque de s'effondrer",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "soutenabilite-de-la-dette-publique": [
+      {
+        "date": "2026-12-20",
+        "id": "d9c45d098e18",
+        "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
         "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "4b218d4461cd",
-        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "20a2b66b7aa3",
-        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
-        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-11-26",
-        "id": "3bafa49ee210",
-        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
+        "id": "5552ebbf2442",
+        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "7e636f38e472",
+        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "25b1b03574fb",
+        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-14",
+        "id": "e2d482a25b7f",
+        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "074e2f263f31",
+        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "f05fd09f8d8d",
+        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "6d9f67eeb539",
+        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "b09456b32b0d",
+        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "6825d2c17a9c",
+        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
       }
     ],
     "politique-industrielle": [
+      {
+        "date": "2026-12-20",
+        "id": "f953ad55c6b0",
+        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-19",
         "id": "fdbc57a840fd",
@@ -340,6 +421,80 @@
         "id": "66580453350e",
         "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
         "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "autonomie-strategique-europeenne": [
+      {
+        "date": "2026-12-20",
+        "id": "f953ad55c6b0",
+        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-10",
+        "id": "8a70da0a3d16",
+        "titre": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "c8ebaf15e479",
+        "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "33d5e4297faa",
+        "titre": "\"Ce résultat est avant tout important pour notre front\" : l’Ukraine retrouve une connexion stable à Starlink après plusieurs jours de tensions avec Washington",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "aeaf62698138",
+        "titre": "Après l'accord franco-allemand sur la voiture, le « made in Europe » avance à pas comptés",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "politique-europeenne-de-concurrence": [
+      {
+        "date": "2026-12-19",
+        "id": "851a220158fb",
+        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-14",
+        "id": "2dfc4e59b963",
+        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-07",
+        "id": "4b218d4461cd",
+        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "20a2b66b7aa3",
+        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "3bafa49ee210",
+        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
+        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1372,36 +1527,6 @@
         "contexte": "Concept du jour"
       }
     ],
-    "autonomie-strategique-europeenne": [
-      {
-        "date": "2026-12-10",
-        "id": "8a70da0a3d16",
-        "titre": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-03",
-        "id": "c8ebaf15e479",
-        "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "33d5e4297faa",
-        "titre": "\"Ce résultat est avant tout important pour notre front\" : l’Ukraine retrouve une connexion stable à Starlink après plusieurs jours de tensions avec Washington",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "aeaf62698138",
-        "titre": "Après l'accord franco-allemand sur la voiture, le « made in Europe » avance à pas comptés",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "politique-monetaire": [
       {
         "date": "2026-12-10",
@@ -1973,71 +2098,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "soutenabilite-de-la-dette-publique": [
-      {
-        "date": "2026-11-26",
-        "id": "5552ebbf2442",
-        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "7e636f38e472",
-        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "25b1b03574fb",
-        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-14",
-        "id": "e2d482a25b7f",
-        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "074e2f263f31",
-        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "f05fd09f8d8d",
-        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "6d9f67eeb539",
-        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "b09456b32b0d",
-        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "6825d2c17a9c",
-        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      }
-    ],
     "paradoxe-de-solow-paradoxe-de-la-productivite": [
       {
         "date": "2026-11-22",
@@ -2306,22 +2366,6 @@
         "id": "45292f2dc21f",
         "titre": "\"Une décision qui viole les règles de la démocratie\": le gouvernement veut puiser jusqu'à 60 milliards d'euros dans le Livret A pour financer ses futurs réacteurs nucléaires, la gauche s'insurge",
         "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "cycle-economique-et-recession": [
-      {
-        "date": "2026-11-04",
-        "id": "225e71a6c917",
-        "titre": "Récession française : la consommation tient mais l’industrie plonge",
-        "source": "L'Opinion",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-10-31",
-        "id": "f2444713c4aa",
-        "titre": "Croissance en berne et inflation en hausse : ce spectre de la récession qui plane sur la France",
-        "source": "Le Figaro",
         "contexte": "Top 5 du jour"
       }
     ],
