@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-20T11:03:57+01:00",
+  "mis_a_jour_le": "2026-12-20T15:38:00+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1312,7 +1312,7 @@
         },
         {
           "date": "2026-12-20",
-          "resume": "Le ministre des Comptes publics indique que le gouvernement pourrait geler de nouveaux crédits début 2027, tandis que l'Association des maires de France dénonce un effort budgétaire inédit pour les collectivités.",
+          "resume": "Le projet de « taxe lapin », visant à sanctionner financièrement les rendez-vous médicaux non honorés pour répondre aux 27 millions de consultations perdues chaque année, a refait surface lors de l'adoption du budget de la Sécurité sociale.",
           "liens": [
             {
               "titre": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027",
@@ -1323,6 +1323,11 @@
               "titre": "Leur effort est relevé à 5,4 milliards d'euros: les collectivités locales dénoncent un budget 2027 \"inédit\" par ses coupes",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/leur-effort-est-releve-a-5-4-milliards-d-euros-les-collectivites-locales-denoncent-un-budget-2027-inedit-par-ses-coupes_AD-202612190268.html"
+            },
+            {
+              "titre": "\"Taxe lapin\" : faudra-t-il bientôt payer si l'on ne se rend pas à un rendez-vous médical ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-lapin-faudra-t-il-bientot-payer-si-l-on-ne-se-rend-pas-a-un-rendez-vous-medical_8337597.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -4116,7 +4121,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste confrontée à une consommation atone et à des perspectives de croissance limitées au début de 2027. Les mouvements sociaux pèsent lourdement sur l'activité des commerçants et de la restauration dans les centres-villes, tandis que la confiance des actifs s'érode face aux transformations du marché du travail.",
+      "ou_en_est_on": "L'activité économique française subit un net ralentissement à l'approche des fêtes de fin d'année. Les commerçants enregistrent une chute de 40 % de leur chiffre d'affaires le dernier samedi avant Noël en raison des manifestations, d'après CCI France. Parallèlement, la consommation des ménages reste contrainte : selon un baromètre Ipsos BVA, 54 % des Français prévoient de réduire leurs dépenses pour les cadeaux de Noël. Ce contexte confirme l'atonie persistante de la demande intérieure et les difficultés accrues pour le commerce de détail.",
       "ou_en_est_on_maj_le": "2026-12-20",
       "evenements": [
         {
@@ -5403,7 +5408,7 @@
         },
         {
           "date": "2026-12-20",
-          "resume": "La consommation demeure atone et les commerçants déplorent une baisse d'activité liée aux mobilisations sociales, tandis que la confiance des actifs s'érode.",
+          "resume": "Selon CCI France, les commerçants ont enregistré une baisse de 40 % de leur chiffre d'affaires lors du dernier samedi avant Noël en raison des manifestations, tandis que 54 % des Français prévoient de réduire leurs dépenses de cadeaux selon un sondage Ipsos BVA.",
           "liens": [
             {
               "titre": "Dominique Schelcher, PDG de Coopérative U : « La raclette et la fondue remplaceront les plats de fête traditionnels »",

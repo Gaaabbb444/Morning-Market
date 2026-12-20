@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-20T11:03:11+01:00",
+  "mis_a_jour_le": "2026-12-20T15:37:28+01:00",
   "entrees": [
     {
       "d": "2026-12-20",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-20",
+      "i": "6534751037d4",
+      "t": "\"Maintenant, c'est l'Inde qui sert de dépotoir\": l'Europe veut se débarrasser des polluants éternels des poêles antiadhésives, l'Inde en profite pour en faire un business",
+      "r": "Alors que l'UE prépare un projet pour restreindre les polluants éternels, l'Inde devient un fournisseur mondial de ces substances (PFAS).",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
       "i": "9cf99eb9b114",
       "t": "Giovanni Ferrero n'est plus l'homme le plus riche d'Italie: lui, ses rochers, ses Kinder et son Nutella se font détrôner par Giancarlo Devasini, fondateur de la cryptomonnaie Tether",
       "r": "Giancarlo Devasini, fondateur de Tether, devance Giovanni Ferrero au classement des plus grandes fortunes italiennes.",
@@ -130,6 +139,15 @@
     },
     {
       "d": "2026-12-20",
+      "i": "5ccc8166324f",
+      "t": "« L'impact ne se limite pas à la boutique pillée ou cassée » : les commerçants ont vu leur chiffre d'affaires chuter de 40 % par rapport à Noël 2025",
+      "r": "Selon CCI France, les manifestations ont entraîné une chute de 40 % du chiffre d'affaires des commerçants pour le dernier samedi avant Noël par rapport à l'an dernier.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-20",
       "i": "317a0d2d8663",
       "t": "Équipes, activités, projets… Alstom se transforme pour enfin livrer à l’heure",
       "r": "Le groupe Alstom simplifie son organisation afin de réduire ses coûts, respecter ses délais de livraison et améliorer sa rentabilité.",
@@ -160,6 +178,15 @@
       "i": "2080c9f9655b",
       "t": "Le groupe veut \"placer le livre d'occasion au coeur du modèle\": les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver une solution économique et financière favorable",
       "r": "Le tribunal des activités économiques de Paris a accordé six mois supplémentaires au groupe de librairies Gibert en redressement judiciaire pour trouver des investisseurs.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-20",
+      "i": "6906af7db945",
+      "t": "La France commande une nouvelle version de son missile de croisière mais pas le Royaume-Uni: pourquoi Londres préfère finalement un autre programme à un achat groupé avec Paris comme prévu",
+      "r": "Le ministère des Armées a annoncé le développement et la production d'une nouvelle version du missile de croisière SCALP.",
       "c": "entreprises",
       "s": "BFM Business",
       "f": null
