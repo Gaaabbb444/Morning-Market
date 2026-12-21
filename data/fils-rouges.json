@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-21T12:47:29+01:00",
+  "mis_a_jour_le": "2026-12-21T19:01:53+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés via l'article 49.3 de la Constitution, maintenant des hausses de prélèvements sur certaines indemnités. Toutefois, Bercy prévient déjà que ces textes pourraient s'avérer insuffisants et n'exclut pas de nouvelles économies dès le début de l'année. Parallèlement, une cellule de régularisation fiscale temporaire ouvrira ses portes le 1er janvier 2027 pour permettre aux contribuables de mettre en conformité leur situation. Les collectivités locales et certains secteurs professionnels continuent de leur côté de critiquer l'ampleur des efforts financiers exigés.",
+      "ou_en_est_on": "Bien que le budget 2027 ait été définitivement adopté par le recours à l'article 49.3, plusieurs dispositions relatives au logement font l'objet de contestations devant le Conseil constitutionnel. L'agence de notation Fitch a prévenu que ce texte ne suffira pas à réduire le déficit public, pointant le poids grandissant des charges d'intérêts et les dépenses de santé liées au vieillissement. Le Premier ministre Sébastien Lecornu fait également face à des critiques internes au camp présidentiel sur l'orientation donnée aux comptes publics. Les débats se poursuivent sur l'efficacité des mesures fiscales et d'économies retenues.",
       "ou_en_est_on_maj_le": "2026-12-21",
       "evenements": [
         {
@@ -1333,7 +1333,7 @@
         },
         {
           "date": "2026-12-21",
-          "resume": "Après l'adoption définitive des budgets de l'État et de la Sécurité sociale via le 49.3, Bercy prévient que ces mesures pourraient être insuffisantes et n'exclut pas de nouvelles économies dès le début d'année, tandis qu'une cellule de régularisation fiscale ouvrira le 1er janvier 2027.",
+          "resume": "L'agence Fitch estime que le budget 2027 ne réduira pas le déficit en raison des charges d'intérêts et des dépenses liées au vieillissement, tandis que plusieurs mesures sur le logement font l'objet de recours devant le Conseil constitutionnel.",
           "liens": [
             {
               "titre": "Le budget 2027 à peine adopté, Bercy n’exclut pas de nouvelles économies dès le début de l’année",
@@ -1349,6 +1349,16 @@
               "titre": "OPINION. « Budget 2027 : le sacrifice des autres » (Michel Santi)",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/idees/71137083896085/opinion-budget-2027-le-sacrifice-des-autres-michel-santi"
+            },
+            {
+              "titre": "L'agence Fitch salue l'adoption du budget 2027 qui éloigne \"l'incertitude politique\" mais trouve que la France ne baisse pas assez ses dépenses et a trop recours à la fiscalité",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/l-agence-fitch-salue-l-adoption-du-budget-2027-qui-eloigne-l-incertitude-politique-mais-trouve-que-la-france-ne-baisse-pas-assez-ses-depenses-et-a-trop-recours-a-la-fiscalite_AD-202612210519.html"
+            },
+            {
+              "titre": "APL 2027 : le gel contesté devant le Conseil constitutionnel",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/apl-2027-le-gel-conteste-devant-le-conseil-constitutionnel-1532834"
             }
           ]
         }
@@ -4175,7 +4185,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française subit de fortes secousses sectorielles en cette fin d'année. Sur le plan industriel et de l'emploi, Stellantis met des salariés au chômage partiel sur ses sites de Sochaux, Mulhouse et Rennes face à la chute de ses ventes, tandis que la Fédération française du bâtiment recense 20 000 destructions de postes en 2026. Du côté du commerce, la fréquentation de fin d'année est pénalisée par des baisses d'activité constatées lors des manifestations et des arbitrages de consommation prudents de la part des ménages.",
+      "ou_en_est_on": "L'activité économique française subit de fortes secousses sectorielles en cette fin d'année, avec le recours au chômage partiel chez Stellantis et de lourdes pertes d'emplois dans la construction. Les opérateurs publics sont également touchés par la rigueur, les syndicats dénonçant 900 suppressions d'emplois attendues chez France Travail en 2027 alors que l'Insee anticipe une augmentation du chômage. Du côté des commerces de centre-ville, les baisses d'activité consécutives aux manifestations de décembre pénalisent fortement les ventes à quelques jours de Noël. Quelques signaux d'investissement industriel subsistent néanmoins, à l'image du rapatriement d'activité opéré par Virbac.",
       "ou_en_est_on_maj_le": "2026-12-21",
       "evenements": [
         {
@@ -5493,7 +5503,7 @@
         },
         {
           "date": "2026-12-21",
-          "resume": "L'activité industrielle et le secteur de la construction subissent d'importants reculs, avec la suspension d'activité et le recours au chômage partiel chez Stellantis ainsi que la perte de 20 000 postes dans le bâtiment en 2026.",
+          "resume": "Les syndicats alertent sur 900 suppressions de postes prévues chez France Travail en 2027 sur fond de prévisions de hausse du chômage par l'Insee, alors que les commerçants peinent à faire revenir les clients après les manifestations de fin d'année.",
           "liens": [
             {
               "titre": "\"On devait produire 100 000 véhicules sur l'année, on n'en produira que 70 000\" : les salariés d'usines Stellantis mis au chômage partiel jusqu'en janvier",
@@ -5504,6 +5514,21 @@
               "titre": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "\"On s'attendait à un coup de rabot, on a pris un coup de massue\": des syndicats déplorent les 900 suppressions de postes attendues chez France Travail en 2027 alors que le chômage augmente",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/on-s-attendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-des-syndicats-deplorent-les-900-suppressions-de-postes-attendues-chez-france-travail-en-2027-alors-que-le-chomage-augmente_AD-202612210516.html"
+            },
+            {
+              "titre": "Après les manifestations, la course contre la montre des commerçants pour faire revenir les clients à quelques jours de Noël",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/apres-les-manifestations-la-course-contre-la-montre-des-commercants-pour-faire-revenir-les-clients-a-quelques-jours-de-noel_8338661.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Comment Virbac renforce son empreinte industrielle en France tout en se déployant aux États-Unis",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/entreprises-finance/29608184199776/comment-virbac-renforce-son-empreinte-industrielle-en-france-tout-en-se-deployant-aux-etats-unis"
             }
           ]
         }

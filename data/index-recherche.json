@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-21T12:43:35+01:00",
+  "mis_a_jour_le": "2026-12-21T19:00:49+01:00",
   "entrees": [
     {
       "d": "2026-12-21",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-21",
+      "i": "d91bc228fba0",
+      "t": "Courses, mails, voyages… Le Figaro a testé Muse, l’assistant IA de Meta qui promet de tout faire à notre place",
+      "r": "Le Figaro a testé Muse, le nouvel assistant IA de Meta capable d'automatiser diverses tâches du quotidien en accédant aux données personnelles.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-21",
       "i": "f7441a4e3642",
       "t": "Le Sénat américain adopte des restrictions à l'exportation de puces après le scandale Nvidia",
       "r": "Le Sénat américain adopte des restrictions sur l'exportation de puces, une mesure susceptible de raviver les tensions commerciales avec la Chine.",
@@ -115,6 +124,15 @@
       "i": "f327a6a58ae6",
       "t": "\"L'Europe réglemente mais n'a pas les moyens de faire respecter ses règles\": les industriels jugent l'Union européenne trop désarmée face aux centaines de millions de bien importés chaque année",
       "r": "Plusieurs fédérations professionnelles dénombrent l'insuffisance des contrôles douaniers aux frontières européennes face à des centaines de millions d'importations, notamment chinoises.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "54bacccd688c",
+      "t": "Les constructeurs automobiles vont éviter une \"facture de 1,8 milliard d'euros\": l'UE et le Royaume-Uni s'entendent pour encore reporter les droits de douane post-Brexit sur les voitures électriques",
+      "r": "L'UE et le Royaume-Uni reportent les droits de douane post-Brexit sur les voitures électriques pour éviter une facture de 1,8 milliard d'euros aux constructeurs.",
       "c": "mondialisation",
       "s": "BFM Business",
       "f": null
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-21",
+      "i": "4e4c532df5f5",
+      "t": "Les incidents informatiques dans les banques ont doublé en 2026: la BCE conseille de garder de l'argent liquide chez soi face à la hausse des cyberattaques",
+      "r": "Face à la hausse des cyberattaques bancaires en 2026, la BCE conseille aux consommateurs de conserver une réserve d'argent liquide.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
       "i": "e92062472e60",
       "t": "« 2026 restera l'année où la dette française s'est imposée au coeur des préoccupations »",
       "r": "",
@@ -190,6 +217,15 @@
       "c": "desequilibres",
       "s": "franceinfo",
       "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "cef36b7313ee",
+      "t": "L'agence Fitch salue l'adoption du budget 2027 qui éloigne \"l'incertitude politique\" mais trouve que la France ne baisse pas assez ses dépenses et a trop recours à la fiscalité",
+      "r": "L'agence Fitch salue l'adoption du budget 2027 mais estime qu'il ne réduira pas le déficit en raison des charges d'intérêts et des dépenses de santé.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
     },
     {
       "d": "2026-12-21",
@@ -229,6 +265,15 @@
     },
     {
       "d": "2026-12-21",
+      "i": "85c8b5aeebbe",
+      "t": "« Made in Europe » et avenir de l’automobile : le constat d’échec des Vingt-Sept",
+      "r": "Les représentants européens ont échoué à se mettre d'accord sur une définition du « made in Europe » pour l'automobile, reportant les décisions à 2027.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-21",
       "i": "36df72103859",
       "t": "SAMP/T et missiles Aster au Danemark : une commande globale estimée à sept milliards d'euros environ",
       "r": "Le Danemark commande huit batteries de systèmes sol-air SAMP/T pour un contrat global estimé à environ sept milliards d'euros.",
@@ -265,6 +310,15 @@
     },
     {
       "d": "2026-12-21",
+      "i": "1c3f1b8f0f06",
+      "t": "Après les manifestations, la course contre la montre des commerçants pour faire revenir les clients à quelques jours de Noël",
+      "r": "Les commerçants s'inquiètent d'une baisse de leur chiffre d'affaires à l'approche de Noël après la désertion des centres-villes suite à des manifestations.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-21",
       "i": "db69d71f7032",
       "t": "Leasing immobilier : fonctionnement, coût réel et risques si la banque dit non",
       "r": "Le leasing immobilier permet aux ménages ayant des difficultés d'emprunt d'occuper un logement tout en disposant de deux ans pour obtenir un financement.",
@@ -298,6 +352,15 @@
       "c": "epargne",
       "s": "BFM Business",
       "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "40f6151d5884",
+      "t": "Livrets sans risques, assurance vie, Bourse, or… En 2027, faut-il se ruer sur les valeurs refuge ?",
+      "r": "Face aux incertitudes budgétaires et géopolitiques en 2027, les épargnants s'orientent vers les placements sans risque, la diversification et les métaux précieux.",
+      "c": "epargne",
+      "s": "La Tribune",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-20",
