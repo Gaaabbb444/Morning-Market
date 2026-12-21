@@ -1,7 +1,304 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-20T15:37:28+01:00",
+  "mis_a_jour_le": "2026-12-21T12:43:35+01:00",
   "entrees": [
+    {
+      "d": "2026-12-21",
+      "i": "c75e490b0964",
+      "t": "Le budget 2027 à peine adopté, Bercy n’exclut pas de nouvelles économies dès le début de l’année",
+      "r": "Les budgets de l’État et de la Sécurité sociale, définitivement adoptés vendredi via l’article 49.3, pourraient s’avérer rapidement insuffisants, a averti David Amiel.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "b2f84eaa64f8",
+      "t": "Dette : après l’adoption du budget, les marchés accordent un répit à la France mais restent sur leurs gardes",
+      "r": "Les taux à dix ans ont reflué depuis leur pic d’octobre, mais le coût de l’endettement reste élevé et les investisseurs attendent des garanties sur la réduction du déficit.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "a93864a164ab",
+      "t": "\"On devait produire 100 000 véhicules sur l'année, on n'en produira que 70 000\" : les salariés d'usines Stellantis mis au chômage partiel jusqu'en janvier",
+      "r": "Stellantis a suspendu son activité dans 40 % de ses usines aux États-Unis et en Europe, touchant les sites français de Sochaux, Rennes et Mulhouse, avec plusieurs semaines de fermeture et des salariés placés en chômage partiel jusqu’en janvier.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "6a17acad210d",
+      "t": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
+      "r": "Malgré un accord franco-allemand, les Vingt-Sept peinent à s’entendre sur l’avenir de l’automobile et le « made in Europe », dossiers renvoyés au début de l’année prochaine, et la réforme du marché du carbone a été repoussée.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "ac4be0a24a9f",
+      "t": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
+      "r": "L’État allemand a officiellement pris 50 % du capital du fabricant de canons et de chars KNDS, au même niveau que la France, relançant le projet d’introduction en Bourse, mais les conditions de marché restent défavorables.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "f37851f4c57a",
+      "t": "400 milliards d'euros vers les Etats-Unis : « L'Europe finance déjà la tech. Celle des autres »",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "2f5b1eb9067e",
+      "t": "En Allemagne, les entreprises construisent leur raccordement ou leur centrale elles-mêmes, faute d'infrastructures électriques suffisantes",
+      "r": "En Allemagne, les insuffisances d'infrastructures électriques, les pénuries de transformateurs et les délais de raccordement pénalisent les investisseurs et l'industrie.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "9ab78660ce19",
+      "t": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
+      "r": "L'intelligence artificielle consomme des ressources considérables en énergie et en eau, posant la question de sa compatibilité avec la sobriété climatique.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "d343eb23f3f1",
+      "t": "Levée d'AMI Labs, acquisitions de Mistral, licorne robotique… La folle année de l'IA dans la French Tech",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "f7441a4e3642",
+      "t": "Le Sénat américain adopte des restrictions à l'exportation de puces après le scandale Nvidia",
+      "r": "Le Sénat américain adopte des restrictions sur l'exportation de puces, une mesure susceptible de raviver les tensions commerciales avec la Chine.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "0dfcf228bded",
+      "t": "Comment Nvidia a fait fortune en Chine à coups d’entorses à la réglementation",
+      "r": "Nvidia a développé ses ventes sur le marché chinois en contournant certaines réglementations en vigueur.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "28a1b3b04d77",
+      "t": "La Chine menace de \"mesures\" contre les lois américaines restreignant les exportations de puces d'IA",
+      "r": "La Chine réagit aux restrictions américaines sur l'exportation de semi-conducteurs destinés à l'intelligence artificielle.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "f327a6a58ae6",
+      "t": "\"L'Europe réglemente mais n'a pas les moyens de faire respecter ses règles\": les industriels jugent l'Union européenne trop désarmée face aux centaines de millions de bien importés chaque année",
+      "r": "Plusieurs fédérations professionnelles dénombrent l'insuffisance des contrôles douaniers aux frontières européennes face à des centaines de millions d'importations, notamment chinoises.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "04e12cdd669f",
+      "t": "Philip R. Lane: The December 2026 monetary policy decision",
+      "r": "",
+      "c": "finance",
+      "s": "BCE",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "462ec4034e1b",
+      "t": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "r": "",
+      "c": "finance",
+      "s": "BCE",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "9c6e067d520c",
+      "t": "Le chèque est-il un moyen de paiement en voie de disparition ?",
+      "r": "Concurrencé par la carte bancaire et délaissé par les banques en raison de ses coûts et des fraudes, le chéquier voit sa disparition s'annoncer.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "b75dfad02add",
+      "t": "Défense, actions de semi-conducteurs, Royaume-Uni… 3 investissements en Bourse à potentiel selon BNP Paribas AM",
+      "r": "Selon BNP Paribas AM, les secteurs de la défense, des semi-conducteurs et les actions britanniques offrent des perspectives d'investissement intéressantes en Bourse.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "e92062472e60",
+      "t": "« 2026 restera l'année où la dette française s'est imposée au coeur des préoccupations »",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "13187b7f7458",
+      "t": "OPINION. « Budget 2027 : le sacrifice des autres » (Michel Santi)",
+      "r": "Confronté à un déficit public et sans majorité, le gouvernement a eu recours au 49.3 pour rétablir des hausses de prélèvements sur les indemnités.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "2efdd6f8bead",
+      "t": "« Une crise profonde » : la Cour des comptes appelle à refonder l'enseignement supérieur",
+      "r": "Face aux difficultés financières des universités, la Cour des comptes enjoint à l'État de refondre les cursus de l'enseignement supérieur.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "e4a8f1b6c18c",
+      "t": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
+      "r": "La Fédération française du bâtiment indique que le secteur a perdu 20 000 postes en 2026, portant la chute totale à près de 110 000 postes depuis 2022.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "3a04a5cc18c0",
+      "t": "Elections, industrie et climat : les calculs de Giorgia Meloni",
+      "r": "L'Italie fait échouer la réforme du marché du carbone européen pour répondre aux pressions patronales et préparer l'échéance électorale.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "24b4bc69a827",
+      "t": "OPINION. « La France dans le viseur de Moscou : l'enjeu d'une défense européenne plus intégrée »",
+      "r": "Les pressions russes sur la France interrogent sur l'enjeu d'une défense européenne plus intégrée et autonome.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "e250a6da2e98",
+      "t": "La posture européenne de défense à l’épreuve des attaques russes",
+      "r": "Des incidents récents interrogent la posture européenne de défense face aux attaques et tensions rapportées aux frontières de l'Union.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "6f91ca6b1bbd",
+      "t": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "r": "",
+      "c": "ue",
+      "s": "BCE",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "36df72103859",
+      "t": "SAMP/T et missiles Aster au Danemark : une commande globale estimée à sept milliards d'euros environ",
+      "r": "Le Danemark commande huit batteries de systèmes sol-air SAMP/T pour un contrat global estimé à environ sept milliards d'euros.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "0f98ea50c594",
+      "t": "\"Il y a toujours quelqu'un prêt à vendre à n'importe quel prix pour déstocker\": face à la crise, le vignoble bordelais met en place des prix conseillés",
+      "r": "Confronté à une crise et à des logiques de déstockage, le vignoble bordelais instaure des prix d'orientation basés sur les coûts de production.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "d392f9c80efe",
+      "t": "Dans l’agroalimentaire, la fusion entre Agrial et Terrena donne naissance à une coopérative agricole géante qui bouscule les groupements paysans",
+      "r": "Le rapprochement entre Agrial et Terrena donne naissance à Orizera, première coopérative agricole du pays, bousculant un modèle en quête de compétitivité.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "d2bc75852efc",
+      "t": "Commerces : la double casse sociale",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "db69d71f7032",
+      "t": "Leasing immobilier : fonctionnement, coût réel et risques si la banque dit non",
+      "r": "Le leasing immobilier permet aux ménages ayant des difficultés d'emprunt d'occuper un logement tout en disposant de deux ans pour obtenir un financement.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-21",
+      "i": "b1b6de96d034",
+      "t": "ETF de la semaine : émergents et monde entier à 0,15% de frais dans le PEA",
+      "r": "De nouveaux ETF éligibles au PEA sont lancés par WisdomTree et BlackRock, utilisant des mécanismes de swap pour s'ouvrir à l'international.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "689027fbdb8d",
+      "t": "Assurance-vie, PEA, compte-titres : les épargnants vont-ils enfin payer moins de frais grâce à une directive européenne",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-21",
+      "i": "ce000dd34dee",
+      "t": "e-PER Generali : l'offre à saisir avant la fin de l'année",
+      "r": "Une offre commerciale sur l'e-PER Generali permet de bénéficier de bons d'achat et d'une baisse de l'impôt sur le revenu pour les versements effectués avant fin décembre.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
     {
       "d": "2026-12-20",
       "i": "3aec8e2eec77",
