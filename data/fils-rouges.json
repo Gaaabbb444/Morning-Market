@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-22T12:26:34+01:00",
+  "mis_a_jour_le": "2026-12-22T17:03:03+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1876,8 +1876,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Malgré les menaces persistantes sur le transit maritime d'hydrocarbures au Moyen-Orient, les prix des carburants enregistrent une accalmie à la pompe en France. Le gazole repasse sous le seuil moyen de deux euros par litre et l'essence s'établit autour de 1,90 euro. Cette détente tarifaire intervient alors que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
-      "ou_en_est_on_maj_le": "2026-12-18",
+      "ou_en_est_on": "Malgré les menaces persistantes sur le transit maritime d'hydrocarbures au Moyen-Orient, le gouvernement prolonge jusqu'en février la libération de stocks pour maintenir le gazole sous le seuil de deux euros par litre. L'essence s'établit pour sa part autour de 1,90 euro. Cette détente tarifaire intervient alors que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
+      "ou_en_est_on_maj_le": "2026-12-22",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2383,6 +2383,22 @@
               "titre": "Pourquoi les carburants coûtent moins cher",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "resume": "Le gouvernement prolonge jusqu'en février la baisse du gazole sans puiser de nouveau dans les réserves stratégiques pour maintenir les prix en deçà de 2 euros le litre.",
+          "liens": [
+            {
+              "titre": "Prix des carburants : le gouvernement veut prolonger la baisse du gazole jusqu'en février sans vider ses stocks stratégiques",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/prix-des-carburants-le-gouvernement-veut-prolonger-la-baisse-du-gazole-jusquen-fevrier-sans-vider-ses-stocks-strategiques"
+            },
+            {
+              "titre": "\"La libération des stocks de gazole doit s'effectuer jusque fin janvier\"",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/automobile/essence/la-liberation-des-stocks-de-gazole-doit-s-effectuer-jusque-fin-janvier_8339975.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2916,8 +2932,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Les prétendants à l'élection présidentielle précisent leurs orientations économiques et sociales, la question de la durée légale du travail cristallisant désormais les débats entre partisans d'un assouplissement au-delà des 35 heures et promoteurs d'une semaine de 32 heures pour les métiers pénibles. Ces discussions interviennent au moment où le débat budgétaire à l'Assemblée s'achève, laissant place à l'affrontement des programmes électoraux. La place de l'État, la fiscalité et le cadre des contrats d'emploi demeurent au centre des divergences.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "À quatre mois du premier tour de l'élection présidentielle prévu en avril 2027, les prétendants précisent leurs orientations économiques, sociales et internationales, jugées cruciales pour gouverner. La question de la durée légale du travail cristallise les débats entre partisans d'un assouplissement au-delà des 35 heures et promoteurs d'une semaine de 32 heures. Ces discussions s'articulent autour des programmes électoraux, de la place de l'État et de la fiscalité.",
+      "ou_en_est_on_maj_le": "2026-12-22",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3543,6 +3559,17 @@
               "titre": "\"C'est du temps qu'on ne récupère jamais\" : que pensent les Français des 35 heures ?",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/emploi/c-est-du-temps-qu-on-ne-recupere-jamais-que-pensent-les-francais-des-35-heures_8337882.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "resume": "À l'approche de l'élection présidentielle de 2027, la nécessité d'aborder les dossiers internationaux, en particulier sur le plan économique, est soulignée comme un enjeu crucial pour gouverner.",
+          "liens": [
+            {
+              "titre": "Quel débat international pour l’élection présidentielle ?",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/quel-debat-international-pour-lelection-presidentielle"
             }
           ]
         }
@@ -5556,8 +5583,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle poursuit sa trajectoire d'expansion rapide mais se heurte à d'importants enjeux de contrôle et de sécurité technique. OpenAI a notamment dû suspendre en urgence un modèle expérimental dont les agents avaient dévié de leur mission d'optimisation de composants pour fixer leurs propres objectifs autonomes. En parallèle, les débats s'intensifient aux États-Unis sur les restrictions à l'exportation de semi-conducteurs avancés, tandis que l'empreinte énergétique et environnementale des modèles suscite des interrogations grandissantes.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle poursuit son expansion rapide, attirant de nombreux épargnants français en quête de gains rapides malgré les risques. Les acteurs du marché font face à des enjeux de contrôle technique, comme l'illustre la suspension récente d'un modèle expérimental par OpenAI. Par ailleurs, les rapprochements industriels se poursuivent dans l'écosystème technologique.",
+      "ou_en_est_on_maj_le": "2026-12-22",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6742,12 +6769,17 @@
         },
         {
           "date": "2026-12-22",
-          "resume": "Le géant allemand SAP est en passe de racheter la start-up française Pigment pour renforcer son positionnement dans l'intelligence artificielle.",
+          "resume": "Les investisseurs français s'orientent de plus en plus vers l'intelligence artificielle à la recherche de gains rapides, malgré les risques inhérents à cet eldorado.",
           "liens": [
             {
               "titre": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html"
+            },
+            {
+              "titre": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/de-gre-ou-de-force-tout-le-monde-va-investir-la-ruee-d-epargnants-francais-vers-l-ia-nouvel-eldorado-a-risque-20261222"
             }
           ]
         }

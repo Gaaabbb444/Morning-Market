@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-22T12:22:18+01:00",
+  "mis_a_jour_le": "2026-12-22T17:02:46+01:00",
   "entrees": [
     {
       "d": "2026-12-22",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-22",
+      "i": "fea5573df5ae",
+      "t": "Etats-Unis : le plus grand réseau électrique met en garde contre un risque de coupures de courant face à l'explosion de la demande",
+      "r": "Le plus grand réseau électrique des États-Unis met en garde contre des risques de coupures face à la forte hausse de la demande.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
       "i": "1ee2b4c97a5c",
       "t": "Le Congrès américain adopte des restrictions sur l'exportation de puces IA à la suite du scandale Nvidia",
       "r": "Le Congrès américain a adopté des restrictions sur l'exportation de puces d'intelligence artificielle, provoquant les critiques de la Chine et de la Commission européenne.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-22",
+      "i": "a747471ba665",
+      "t": "Quel débat international pour l’élection présidentielle ?",
+      "r": "L'élection présidentielle de 2027 impose d'aborder les enjeux internationaux, notamment sur le plan économique, jugés cruciaux pour gouverner le pays.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-22",
       "i": "0e45eb33f7de",
       "t": "OPINION. « 2027, l'année où prendre du risque ne suffira plus »",
       "r": "La performance des portefeuilles dépendra du choix des actifs pour résister à des scénarios défavorables.",
@@ -144,6 +162,15 @@
       "r": "",
       "c": "finance",
       "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "66fb9a898422",
+      "t": "\"Il a commis une faute\": en cas de victoire à la présidentielle, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France de \"s'en aller\"",
+      "r": "",
+      "c": "finance",
+      "s": "BFM Business",
       "f": null
     },
     {
@@ -184,9 +211,45 @@
     },
     {
       "d": "2026-12-22",
+      "i": "784b1bf9f927",
+      "t": "Prix des carburants : le gouvernement veut prolonger la baisse du gazole jusqu'en février sans vider ses stocks stratégiques",
+      "r": "Le gouvernement prolongera jusqu'en février la baisse du gazole sans puiser de nouveau dans ses réserves stratégiques.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-22",
       "i": "0d6d3c89cad3",
       "t": "[Chronique] Allo ? Friture sur la ligne Paris-Berlin",
       "r": "L'alliance historique franco-allemande traverse une période de vérité alors que le couple politique fait face à de nouveaux défis.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "2ff2edb934e7",
+      "t": "Cybersécurité : que fait l'Union européenne face aux cyberattaques ?",
+      "r": "",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "ef4e748317c0",
+      "t": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques",
+      "r": "",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "ae1a81cab2cb",
+      "t": "Serbie : une présidentielle sous haute tension, entre crise politique et soupçons de sabotage après l'explosion d'une usine d'armement",
+      "r": "",
       "c": "ue",
       "s": "Toute l'Europe",
       "f": null
@@ -229,6 +292,15 @@
     },
     {
       "d": "2026-12-22",
+      "i": "092391abaf82",
+      "t": "Peugeot, Opel, DS... pourquoi le réseau de concessionnaires Stellantis vacille",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-22",
       "i": "77233cae9249",
       "t": "Comptes Trump : SpaceX d'Elon Musk donne des millions d'actions à des enfants",
       "r": "Près de 13 milliards de dollars ont été déposés dans des comptes spéciaux pour des enfants de moins de 18 ans suite à un don d'Elon Musk.",
@@ -262,6 +334,15 @@
       "c": "epargne",
       "s": "Capital",
       "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "b3bc73ceb825",
+      "t": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
+      "r": "Les investisseurs français s'orientent de plus en plus vers l'intelligence artificielle à la recherche de gains rapides, malgré les risques.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-12-21",
