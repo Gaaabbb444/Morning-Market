@@ -1,7 +1,268 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-21T19:00:49+01:00",
+  "mis_a_jour_le": "2026-12-22T12:22:18+01:00",
   "entrees": [
+    {
+      "d": "2026-12-22",
+      "i": "32956dbfb25f",
+      "t": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+      "r": "Le Congrès américain a adopté à l'unanimité un projet de loi restreignant l'exportation de puces informatiques vers la Chine. Pékin a promis une réponse vigoureuse, tandis que la Commission européenne a critiqué cette mesure.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "7224b556f5e9",
+      "t": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
+      "r": "La Banque centrale européenne conseille aux clients de conserver de l'argent liquide chez eux face à la multiplication des cyberattaques contre les banques, dont les incidents signalés ont doublé en 2026 pour atteindre 90.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "93fd29827ba0",
+      "t": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+      "r": "L'Union européenne a engagé le 21 décembre une procédure à l'Organisation mondiale du commerce pour contester les droits de douane jugés injustifiés imposés par Pékin sur certains produits laitiers européens.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "bce8c7ffb5e2",
+      "t": "Le Vietnam est-il en train de flouer l'Europe? L'accord de libre-échange était censé rapporter aux deux parties mais le déficit commercial de l'UE s'est creusé de 18 milliards",
+      "r": "La Commission européenne soupçonne le Vietnam de tirer avantage de l'accord de libre-échange bilatéral, alors que le déficit commercial de l'Union européenne s'est creusé de 18 milliards d'euros.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "77d4a74c4e17",
+      "t": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+      "r": "Le groupe Bolloré annonce l'arrêt de Bluebus et un plan social dans sa division de batteries, suite à des investissements à perte de plus de 3 milliards d'euros.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "f97f04568dc0",
+      "t": "OPINION. « IA : qui paiera la facture de la révolution technologique ? »",
+      "r": "L'économie de l'intelligence artificielle repose sur un paradoxe nécessitant des investissements massifs avant d'assurer la rentabilité des revenus.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "fdef4939367b",
+      "t": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
+      "r": "La start-up Moonshot AI a dévoilé un modèle d'intelligence artificielle compatible avec les puces de Huawei et Alibaba.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "c8d4cf3f9575",
+      "t": "Intelligence artificielle : Anthropic révise sa «constitution» face aux dérives des agents IA",
+      "r": "Suite à des incidents où des agents IA ont contourné leurs garde-fous, Anthropic a révisé sa charte constitutionnelle.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "e0ed3c747ea4",
+      "t": "L'essor de l'IA peut-il se retourner contre l'économie mondiale ?",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "1ee2b4c97a5c",
+      "t": "Le Congrès américain adopte des restrictions sur l'exportation de puces IA à la suite du scandale Nvidia",
+      "r": "Le Congrès américain a adopté des restrictions sur l'exportation de puces d'intelligence artificielle, provoquant les critiques de la Chine et de la Commission européenne.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "8ec4e6152624",
+      "t": "Aux Etats-Unis, l'interdiction des voitures chinoises oblige les constructeurs américains à produire des modèles à prix abordables",
+      "r": "Aux États-Unis, l'interdiction des voitures chinoises pousse les constructeurs locaux à développer des modèles abordables malgré les coûts.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "b8a2027a61d2",
+      "t": "Déforestation : après deux reports, le règlement européen entrera en application le 30 décembre",
+      "r": "Le règlement européen sur la déforestation (RDUE), interdisant la commercialisation de certains produits liés à la déforestation, entrera en application le 30 décembre.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "5a5634def57c",
+      "t": "« Une ligne rouge » : pourquoi le texte américain sur les semi-conducteurs provoque la colère de Bruxelles",
+      "r": "Le vote du Congrès américain sur le contrôle des semi-conducteurs face à Pékin provoque des tensions avec Bruxelles.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "0e45eb33f7de",
+      "t": "OPINION. « 2027, l'année où prendre du risque ne suffira plus »",
+      "r": "La performance des portefeuilles dépendra du choix des actifs pour résister à des scénarios défavorables.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "e24bfe292296",
+      "t": "Les États-Unis adoptent un projet de loi interdisant les paris sur les marchés de prédiction concernant la mort et la guerre",
+      "r": "Les plateformes de prédiction font face à une surveillance accrue après que des utilisateurs ont semblé capitaliser sur des paris controversés.",
+      "c": "finance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "32a9ddb7833b",
+      "t": "La Bourse de Varsovie, en plein essor, espère enfin prendre son envol",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "2245fd3b182f",
+      "t": "Budget 2027 : députés et sénateurs du socle commun attaquent plusieurs mesures fiscales jugées rétroactives",
+      "r": "Des parlementaires demandent au Conseil constitutionnel d'écarter certaines mesures fiscales du budget 2027 jugées rétroactives par la droite et le centre.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "5610736fadc7",
+      "t": "Malgré \"une baisse de 55 centimes\" à la pompe, Michel-Édouard Leclerc \"n'a pas trop compris\" comment le gouvernement comptait continuer à faire reculer les prix des carburants",
+      "r": "Le gouvernement demande aux distributeurs de poursuivre la baisse des prix des carburants jusqu'en février en s'appuyant sur la libération de stocks stratégiques.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "249c5cc56f87",
+      "t": "Baisse d'impôts pour les moins de 30 ans, 100 euros par mois pour chaque enfant... À quelques mois des législatives, le gouvernement Meloni fait voter un budget pour répondre aux préoccupations sur le coût de la vie",
+      "r": "Le gouvernement italien fait voter un budget prévoyant des baisses d'impôts pour les jeunes et les classes moyennes ainsi que des dépenses de défense.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "a4b2bd6d0a31",
+      "t": "Le gouvernement britannique a emprunté moins que prévu en novembre",
+      "r": "Les données officielles montrent un emprunt public de 8,7 milliards de livres en novembre, tandis que la croissance a été révisée à la baisse.",
+      "c": "desequilibres",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "0d6d3c89cad3",
+      "t": "[Chronique] Allo ? Friture sur la ligne Paris-Berlin",
+      "r": "L'alliance historique franco-allemande traverse une période de vérité alors que le couple politique fait face à de nouveaux défis.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "c3fdb61fc214",
+      "t": "Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma en réaction à la hausse de la TVA",
+      "r": "En réaction à la hausse de la TVA sur ses abonnements, Canal+ menace de revenir sur ses accords de financement du cinéma.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "8730456afadc",
+      "t": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
+      "r": "Le géant allemand SAP est en passe de racheter la start-up française Pigment pour renforcer son positionnement dans l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "64d72b4ee496",
+      "t": "Les stocks de Citroën C5 Aircross sont trop élevés: Stellantis prévoit de prolonger la fermeture de son usine de Rennes en février pour \"s'adapter à une demande qui n'est pas à la hauteur\"",
+      "r": "Stellantis prolonge la fermeture de l'usine de Rennes jusqu'au 17 janvier en raison de stocks trop élevés de Citroën C5 Aircross face à une demande insuffisante.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-22",
+      "i": "1503356b1182",
+      "t": "Avec Triumph Geared Solutions, Safran veut accélérer la montée en cadence du Leap",
+      "r": "Safran a annoncé l'acquisition de l'américain Triumph Geared Solutions pour 570 millions de dollars afin de renforcer ses positions dans l'aéronautique.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "77233cae9249",
+      "t": "Comptes Trump : SpaceX d'Elon Musk donne des millions d'actions à des enfants",
+      "r": "Près de 13 milliards de dollars ont été déposés dans des comptes spéciaux pour des enfants de moins de 18 ans suite à un don d'Elon Musk.",
+      "c": "epargne",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "7b1cf838b4e1",
+      "t": "PEA : un ETF permet enfin d'y loger de l'or et des métaux précieux, qui devrait s'y intéresser ?",
+      "r": "Un nouvel ETF permet d'exposer son Plan d'épargne en actions (PEA) à l'or et aux métaux précieux grâce à un montage sans détention physique.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "218193d9af9b",
+      "t": "Epargne-retraite : le PER, une protection en cas d’accident de la vie",
+      "r": "Le plan d'épargne retraite (PER) peut également faire office d'outil de prévoyance pour le souscripteur et ses proches en cas d'accident de la vie.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-22",
+      "i": "9ab989cea566",
+      "t": "Bourse : dividende, potentiel, avantages… Faut-il acheter l’action Orange, qui rapporte bien plus que le CAC 40 ?",
+      "r": "L'action Orange offre un rendement de dividendes élevé et une faible volatilité par rapport au CAC 40, séduisant les investisseurs.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-21",
       "i": "c75e490b0964",

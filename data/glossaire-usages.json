@@ -1,6 +1,198 @@
 {
   "version_schema": 1,
   "notions": {
+    "protectionnisme": [
+      {
+        "date": "2026-12-22",
+        "id": "32956dbfb25f",
+        "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-16",
+        "id": "7b961169a884",
+        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-24",
+        "id": "fc3047a3f321",
+        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "5458919a91fe",
+        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "62751b6eb3f6",
+        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "preteur-en-dernier-ressort": [
+      {
+        "date": "2026-12-22",
+        "id": "7224b556f5e9",
+        "titre": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "droits-de-douane": [
+      {
+        "date": "2026-12-22",
+        "id": "93fd29827ba0",
+        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "e0d9ddcbfd20",
+        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "7c310b46dc8e",
+        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92391b6e1d8e",
+        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "a344deb0b7ae",
+        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "balance-courante": [
+      {
+        "date": "2026-12-22",
+        "id": "bce8c7ffb5e2",
+        "titre": "Le Vietnam est-il en train de flouer l'Europe? L'accord de libre-échange était censé rapporter aux deux parties mais le déficit commercial de l'UE s'est creusé de 18 milliards",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "politique-industrielle": [
+      {
+        "date": "2026-12-22",
+        "id": "77d4a74c4e17",
+        "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-21",
+        "id": "6a17acad210d",
+        "titre": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-20",
+        "id": "f953ad55c6b0",
+        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-19",
+        "id": "fdbc57a840fd",
+        "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-04",
+        "id": "7d5aae4db7fb",
+        "titre": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "2dbdf75743ee",
+        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "6dd5339e436e",
+        "titre": "L’Union européenne veut se doter d’une stratégie industrielle sur l’informatique quantique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "d490ac203a58",
+        "titre": "Les Européens face au mur du financement de l’IA",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "fd1c06c6dbc1",
+        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ff4fb338c009",
+        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ae95fd4c8c98",
+        "titre": "L’Allemagne va entrer au capital de KNDS et contrôlera le géant de l’armement terrestre à parité avec la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-28",
+        "id": "ee8bc342e83a",
+        "titre": "France 2030 : le grand plan d’Emmanuel Macron face à un « mur budgétaire », alerte la Cour des comptes",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-20",
+        "id": "ced71c54d04c",
+        "titre": "Intelligence artificielle : l’Allemagne scelle un partenariat avec Nvidia visant à accélérer son déploiement dans l’industrie",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-18",
+        "id": "66580453350e",
+        "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "politique-budgetaire": [
       {
         "date": "2026-12-21",
@@ -346,99 +538,6 @@
         "date": "2026-10-26",
         "id": "aefc29f5f987",
         "titre": "Malgré un taux de chômage au plus haut, \"44% des entreprises ont des difficultés de recrutement\", constate le directeur général de France Travail",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-industrielle": [
-      {
-        "date": "2026-12-21",
-        "id": "6a17acad210d",
-        "titre": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-20",
-        "id": "f953ad55c6b0",
-        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-19",
-        "id": "fdbc57a840fd",
-        "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "7d5aae4db7fb",
-        "titre": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs modulaires",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-03",
-        "id": "2dbdf75743ee",
-        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
-        "source": "Capital",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "6dd5339e436e",
-        "titre": "L’Union européenne veut se doter d’une stratégie industrielle sur l’informatique quantique",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "d490ac203a58",
-        "titre": "Les Européens face au mur du financement de l’IA",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "fd1c06c6dbc1",
-        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ff4fb338c009",
-        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ae95fd4c8c98",
-        "titre": "L’Allemagne va entrer au capital de KNDS et contrôlera le géant de l’armement terrestre à parité avec la France",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-28",
-        "id": "ee8bc342e83a",
-        "titre": "France 2030 : le grand plan d’Emmanuel Macron face à un « mur budgétaire », alerte la Cour des comptes",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-20",
-        "id": "ced71c54d04c",
-        "titre": "Intelligence artificielle : l’Allemagne scelle un partenariat avec Nvidia visant à accélérer son déploiement dans l’industrie",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-18",
-        "id": "66580453350e",
-        "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
@@ -1091,36 +1190,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "protectionnisme": [
-      {
-        "date": "2026-12-16",
-        "id": "7b961169a884",
-        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-24",
-        "id": "fc3047a3f321",
-        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "5458919a91fe",
-        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-29",
-        "id": "62751b6eb3f6",
-        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "effets-de-reseau-marches-bifaces": [
       {
         "date": "2026-12-16",
@@ -1536,36 +1605,6 @@
         "id": "741a41e59dec",
         "titre": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
         "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "droits-de-douane": [
-      {
-        "date": "2026-12-11",
-        "id": "e0d9ddcbfd20",
-        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "7c310b46dc8e",
-        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92391b6e1d8e",
-        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "a344deb0b7ae",
-        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "source": "BBC",
         "contexte": "Top 5 du jour"
       }
     ],
