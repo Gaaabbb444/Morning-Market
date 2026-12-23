@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-23T12:25:14+01:00",
+  "mis_a_jour_le": "2026-12-23T16:53:38+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment par des députés qui qualifient le texte de récessif. Pour faire face aux exigences de maîtrise des comptes publics, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères. L'agence de notation Fitch a par ailleurs prévenu que ce budget ne suffira pas à réduire le déficit public, accentuant les critiques sur l'orientation retenue.",
+      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment par le Rassemblement national qui espère obtenir la censure de certaines mesures après son adoption via le 49.3. Pour faire face aux exigences de maîtrise des comptes publics et laisser des marges de manœuvre, le gouvernement renforce le gel des crédits des ministères à 10,9 milliards d'euros, dans un contexte où la France devra emprunter 340 milliards d'euros.",
       "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
@@ -1375,7 +1375,7 @@
         },
         {
           "date": "2026-12-23",
-          "resume": "Le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères dans le cadre du budget 2027, tandis que le texte est qualifié de récessif par l'opposition qui saisit le Conseil constitutionnel.",
+          "resume": "Le Rassemblement national saisit le Conseil constitutionnel contre le budget 2027 adopté après de multiples recours au 49.3, tandis que le gouvernement renforce le gel de crédits à 10,9 milliards d'euros et que la France devra emprunter 340 milliards d'euros.",
           "liens": [
             {
               "titre": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
@@ -1386,6 +1386,21 @@
               "titre": "Le budget 2027 est \"mauvais\", et \"récessif\", estime Agnès Pannier-Runacher, députée EPR, dont le groupe saisit le Conseil constitutionnel",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/budget/le-budget-2027-est-mauvais-et-recessif-estime-agnes-pannier-runacher-deputee-epr-dont-le-groupe-saisit-le-conseil-constitutionnel_8341199.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "En 2027, la France va encore vivre à découvert en empruntant 340 milliards d'euros",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/finances-publiques/12490603840996/en-2027-la-france-va-encore-vivre-a-decouvert-en-empruntant-340-milliards-deuros"
+            },
+            {
+              "titre": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223"
+            },
+            {
+              "titre": "\"Rendre des comptes bien tenus\": le gouvernement renforce le gel de crédits pour laisser des marges de manoeuvre budgétaires au vainqueur de la présidentielle",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/rendre-des-comptes-bien-tenus-le-gouvernement-renforce-le-gel-de-credits-pour-laisser-des-marges-de-manoeuvre-budgetaires-au-vainqueur-de-la-presidentielle_AD-202612230349.html"
             }
           ]
         }
@@ -1882,12 +1897,17 @@
         },
         {
           "date": "2026-12-23",
-          "resume": "L'Agence France Trésor confirme que la France devrait emprunter un montant record de 340 milliards d'euros en 2027.",
+          "resume": "La France devra emprunter un montant record de 340 milliards d'euros en 2027 malgré un effort budgétaire prévu de 58 milliards d'euros.",
           "liens": [
             {
               "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
+            },
+            {
+              "titre": "En 2027, la France va encore vivre à découvert en empruntant 340 milliards d'euros",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/finances-publiques/12490603840996/en-2027-la-france-va-encore-vivre-a-decouvert-en-empruntant-340-milliards-deuros"
             }
           ]
         }

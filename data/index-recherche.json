@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-23T12:24:51+01:00",
+  "mis_a_jour_le": "2026-12-23T16:52:51+01:00",
   "entrees": [
     {
       "d": "2026-12-23",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-23",
+      "i": "dd80871be8f2",
+      "t": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "r": "L'utilisation massive d'outils d'attaque dopés à l'intelligence artificielle explique la flambée récente des cyberattaques et des fuites de données.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-23",
       "i": "e0358021e04d",
       "t": "Pourquoi les nouveaux contrôles américains sur les puces seront presque impossibles à appliquer",
       "r": "Des experts avertissent que des failles juridiques et des difficultés douanières risquent de compromettre les restrictions américaines sur les ventes de puces à la Chine.",
@@ -117,6 +126,15 @@
       "r": "L'absence de règles internationales strictes sur les fréquences satellitaires fait craindre une domination de grands acteurs comme Starlink dans les communications spatiales.",
       "c": "mondialisation",
       "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "e1ce9d4a695e",
+      "t": "Défense américaine : comment des puces Nvidia se sont retrouvées dans des missiles iraniens",
+      "r": "Des puces Nvidia ont alimenté drones iraniens malgré embargos, via filières asiatiques, défiant le Congrès américain.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-23",
+      "i": "1f4285e91cc7",
+      "t": "La baisse des prix du carburant ne suffit pas à réduire l'inflation aux États-Unis qui reste proche des 4% sur un an en novembre",
+      "r": "Inflation US 3,8% sur un an, hausse 0,1 point malgré baisse carburant.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
       "i": "6892a9e4d20d",
       "t": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
       "r": "Le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères dans le cadre du budget 2027.",
@@ -190,6 +217,33 @@
       "c": "desequilibres",
       "s": "franceinfo",
       "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "15f8b1e25f05",
+      "t": "En 2027, la France va encore vivre à découvert en empruntant 340 milliards d'euros",
+      "r": "En 2027, la France devra emprunter 340 milliards d'euros malgré un effort budgétaire prévu de 58 milliards.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "0d6738aea39f",
+      "t": "Mobiliser l'épargne privée, unifier les marchés de capitaux, financer la puissance européenne : les chantiers colossaux de Maria Luís Albuquerque",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "d313d8d147fe",
+      "t": "Nouvelle voie de transit pour les céréales russes, les pays Baltes divisés en appellent à l'Union européenne",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
     },
     {
       "d": "2026-12-23",
@@ -229,6 +283,15 @@
     },
     {
       "d": "2026-12-23",
+      "i": "69bc4e7bb086",
+      "t": "Faute d'accord sur les prix, des produits Danone, Magnum, Mondelez et Kronenbourg ne seront bientôt plus disponibles dans les rayons d'Intermarché",
+      "r": "Intermarché suspend commandes de produits Danone, Magnum, Mondelez, Kronenbourg pour désaccords prix avec centrale d’achat européenne Everest.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
       "i": "8b7e25f11734",
       "t": "Prime ou augmentation de salaire : laquelle rapporte le plus ? Le calcul",
       "r": "Entre prime exceptionnelle et augmentation de salaire, le calcul de rentabilité à long terme s'avère déterminant pour les salariés avant de négocier.",
@@ -243,6 +306,15 @@
       "r": "La gestion sous mandat du plan d'épargne en actions permet d'investir en Bourse via un professionnel, avec des frais et performances variables selon les établissements.",
       "c": "epargne",
       "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "bbc6e21fb78c",
+      "t": "Bourse : voici les 4 types d'ETF qui attirent de plus en plus les investisseurs",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
       "f": null
     },
     {
