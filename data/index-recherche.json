@@ -1,7 +1,250 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-22T17:02:46+01:00",
+  "mis_a_jour_le": "2026-12-23T12:24:51+01:00",
   "entrees": [
+    {
+      "d": "2026-12-23",
+      "i": "2cc34a44e73c",
+      "t": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+      "r": "L'Agence France Trésor confirme que la France devrait émettre un montant record de 340 milliards d'euros de dette en 2027, surpassant le niveau déjà inédit de 310 milliards d'euros atteint en 2026.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "504e3f39b049",
+      "t": "La France va subventionner l’achat d’électricité pour 900 sites industriels",
+      "r": "La France va consacrer un milliard d'euros, avec l'accord de la Commission européenne, pour subventionner de plusieurs dizaines d'euros par mégawattheure l'électricité de 900 sites industriels énergo-intensifs.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "7d0d08fc557d",
+      "t": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+      "r": "Le Livret A a enregistré 590 millions d'euros de décollecte nette en novembre, son taux de 1,7 % étant inférieur aux rendements offerts par des supports alternatifs comme l'assurance-vie.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "7974ca6c5d1e",
+      "t": "Stellantis, les raisons d’un krach boursier",
+      "r": "Le cours de l'action Stellantis est tombé sous le seuil des 3 euros sur fond de baisse des ventes de véhicules et de fermetures temporaires de sites industriels.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "530d9725fe64",
+      "t": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+      "r": "Le budget et les effectifs de France Travail subissent des coupes pour la deuxième année consécutive, alors que le chômage augmente et que l'opérateur doit intégrer les allocataires du RSA.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "91ffa995df07",
+      "t": "Face à OpenAI et Anthropic, Mistral crée une nouvelle équipe pour peser dans les sciences fondamentales",
+      "r": "La startup Mistral crée une nouvelle équipe dédiée aux sciences fondamentales et aux mathématiques pour concurrencer les modèles d'intelligence artificielle américains.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "981884479b5b",
+      "t": "OPINION. « Une vision pour le système énergétique européen: des factures moins élevées, des crises moins nombreuses, de meilleures connexions »",
+      "r": "L'Europe doit renforcer son indépendance énergétique à travers de meilleures connexions pour limiter l'impact des crises et réduire les factures.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "8b7fb568ca51",
+      "t": "L’UE allège son marché du carbone… et son effort climatique ?",
+      "r": "L'Union européenne prévoit d'adopter en 2027 une réforme de son marché du CO2 pour alléger la contrainte sur les industriels et encourager leurs investissements verts.",
+      "c": "croissance",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "449a52cba003",
+      "t": "Grand Paris Express : la mise en service de la ligne 18 désormais espérée au premier trimestre de l’année 2027",
+      "r": "La mise en service du premier tronçon de la ligne 18 du Grand Paris Express est désormais espérée au premier trimestre 2027.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "e0358021e04d",
+      "t": "Pourquoi les nouveaux contrôles américains sur les puces seront presque impossibles à appliquer",
+      "r": "Des experts avertissent que des failles juridiques et des difficultés douanières risquent de compromettre les restrictions américaines sur les ventes de puces à la Chine.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "260068096c35",
+      "t": "OPINION. « Pékin orchestre, l'Europe improvise : comment les industriels européens peuvent reprendre la main sur leurs filières stratégiques »",
+      "r": "Les candidats à l'élection présidentielle s'accordent sur la nécessité de réindustrialiser la France face à la concurrence internationale.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "c16138b9232e",
+      "t": "Des puces Nvidia retrouvées dans des drones iraniens",
+      "r": "Des puces du fabricant américain Nvidia ont été découvertes dans des drones iraniens acheminés via l'Asie malgré un embargo.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "80fc76bdda4a",
+      "t": "Fréquences satellitaires : sans règles internationales, Starlink pourrait « émettre un peu plus fort et écraser tout le monde » (Eric Fournier, UIT)",
+      "r": "L'absence de règles internationales strictes sur les fréquences satellitaires fait craindre une domination de grands acteurs comme Starlink dans les communications spatiales.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "9c87712ebef8",
+      "t": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
+      "r": "Jean-Luc Mélenchon renouvelle ses critiques contre le gouverneur de la Banque de France et conteste l'indépendance de l'institution.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "79ff1c89b049",
+      "t": "Ombre de la Corée du Nord, IA : les vols de cryptomonnaies ont atteint des records en 2026",
+      "r": "Les pertes liées aux vols de cryptomonnaies ont atteint un montant record de 9 milliards de dollars en 2026, selon la firme TRM Labs.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "b13da3e37ef6",
+      "t": "Argent liquide : pourquoi la BCE recommande-t-elle d'en garder chez soi ?",
+      "r": "Face aux cyberattaques visant les banques, la Banque centrale européenne conseille aux citoyens de conserver environ 100 euros d'argent liquide chez eux.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "e578fe3a6812",
+      "t": "Dassault Aviation, Thales, Safran… En Bourse, les actions de la défense ont-elles du potentiel pour 2027 ?",
+      "r": "Le secteur de la défense, incluant Dassault Aviation, Thales et Safran, affiche une croissance accélérée et une rentabilité en hausse en Bourse.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "6892a9e4d20d",
+      "t": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
+      "r": "Le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères dans le cadre du budget 2027.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "890d8fbf77fb",
+      "t": "Le budget 2027 est \"mauvais\", et \"récessif\", estime Agnès Pannier-Runacher, députée EPR, dont le groupe saisit le Conseil constitutionnel",
+      "r": "La députée Agnès Pannier-Runacher qualifie le budget 2027 de récessif et annonce que son groupe va le saisir auprès du Conseil constitutionnel.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "a2fe1fbdfb97",
+      "t": "Comptes publics : le plan à 270 milliards de Lisnard",
+      "r": "L'impact budgétaire du plan de baisse massive des impôts et des dépenses du candidat de Nouvelle Energie est évalué face à la maîtrise des déficits.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "de1ee33c82d3",
+      "t": "Avec un litre d'essence ou de diesel autour de 2 euros, la baisse des carburants est-elle durable ?",
+      "r": "Le prix du carburant a baissé de 40 centimes depuis fin septembre, porté par la chute des cours mondiaux et la libération de stocks stratégiques.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-23",
+      "i": "f462fa399d8f",
+      "t": "\"Une entreprise qui produit une pièce servant à un équipement joue un rôle majeur\": la ministre des Armées appelle toute l'industrie de la défense à prendre garde à la menace hybride russe",
+      "r": "La ministre des Armées appelle l'industrie de la défense et ses sous-traitants à renforcer leur vigilance face à la menace hybride russe.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "1a0ce7e12694",
+      "t": "Les actionnaires du CAC 40 vivent des années fastes",
+      "r": "Les dividendes versés par les entreprises du CAC 40 ont atteint un niveau record en 2025, tout en représentant une part croissante de leurs bénéfices.",
+      "c": "entreprises",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "f9d889d3afbc",
+      "t": "1,5 milliard d’euros et 700 kilomètres de longueur : Vinci fait l'acquisition de neuf autoroutes en concession en Inde",
+      "r": "Vinci a fait l'acquisition de Safeway Concessions en Inde pour 1,5 milliard d'euros, intégrant un portefeuille de neuf concessions autoroutières.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "e3622830b8ba",
+      "t": "Hausse de la TVA sur les chaînes de télévision payantes : Canal+ va augmenter ses tarifs en février",
+      "r": "Canal+ va augmenter ses tarifs en février 2027 après une hausse de la TVA, ce qui pourrait réduire ses investissements dans le cinéma.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "8b7e25f11734",
+      "t": "Prime ou augmentation de salaire : laquelle rapporte le plus ? Le calcul",
+      "r": "Entre prime exceptionnelle et augmentation de salaire, le calcul de rentabilité à long terme s'avère déterminant pour les salariés avant de négocier.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-23",
+      "i": "59129fb524ba",
+      "t": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
+      "r": "La gestion sous mandat du plan d'épargne en actions permet d'investir en Bourse via un professionnel, avec des frais et performances variables selon les établissements.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2026-12-22",
       "i": "32956dbfb25f",

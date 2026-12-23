@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-22T17:03:03+01:00",
+  "mis_a_jour_le": "2026-12-23T12:25:14+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Bien que le budget 2027 ait été définitivement adopté par le recours à l'article 49.3, plusieurs dispositions relatives au logement font l'objet de contestations devant le Conseil constitutionnel. L'agence de notation Fitch a prévenu que ce texte ne suffira pas à réduire le déficit public, pointant le poids grandissant des charges d'intérêts et les dépenses de santé liées au vieillissement. Le Premier ministre Sébastien Lecornu fait également face à des critiques internes au camp présidentiel sur l'orientation donnée aux comptes publics. Les débats se poursuivent sur l'efficacité des mesures fiscales et d'économies retenues.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment par des députés qui qualifient le texte de récessif. Pour faire face aux exigences de maîtrise des comptes publics, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères. L'agence de notation Fitch a par ailleurs prévenu que ce budget ne suffira pas à réduire le déficit public, accentuant les critiques sur l'orientation retenue.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1372,6 +1372,22 @@
               "url": "https://www.lopinion.fr/politique/budget-2027-deputes-et-senateurs-du-socle-commun-attaquent-plusieurs-mesures-fiscales-jugees-retroactives"
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "Le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères dans le cadre du budget 2027, tandis que le texte est qualifié de récessif par l'opposition qui saisit le Conseil constitutionnel.",
+          "liens": [
+            {
+              "titre": "Dans son budget 2027, le gouvernement impose un gel de près de deux milliards d'euros supplémentaires aux ministères",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Le budget 2027 est \"mauvais\", et \"récessif\", estime Agnès Pannier-Runacher, députée EPR, dont le groupe saisit le Conseil constitutionnel",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/le-budget-2027-est-mauvais-et-recessif-estime-agnes-pannier-runacher-deputee-epr-dont-le-groupe-saisit-le-conseil-constitutionnel_8341199.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -1385,8 +1401,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre 2026, s'établissant à 3 631,2 milliards d'euros. Après l'adoption définitive du budget 2027, les taux d'emprunt à dix ans ont reflué par rapport à leur pic d'octobre, accordant un répit à la France sur les marchés obligataires. Les investisseurs demeurent toutefois sur leurs gardes et réclament des garanties tangibles sur la réduction effective des déficits, maintenant la charge de la dette à un niveau élevé.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre 2026, s'établissant à 3 631,2 milliards d'euros, et l'Agence France Trésor confirme un montant record d'emprunts de 340 milliards d'euros pour 2027. Après l'adoption définitive du budget, les taux d'emprunt à dix ans ont reflué, accordant un répit temporaire à la France sur les marchés obligataires. Les investisseurs demeurent toutefois attentifs aux garanties sur la réduction effective des déficits.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1863,6 +1879,17 @@
               "url": "https://www.lefigaro.fr/conjoncture/dette-apres-l-adoption-du-budget-les-marches-accordent-un-repit-a-la-france-mais-restent-sur-leurs-gardes-20261221"
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "L'Agence France Trésor confirme que la France devrait emprunter un montant record de 340 milliards d'euros en 2027.",
+          "liens": [
+            {
+              "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
+            }
+          ]
         }
       ]
     },
@@ -1876,8 +1903,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Malgré les menaces persistantes sur le transit maritime d'hydrocarbures au Moyen-Orient, le gouvernement prolonge jusqu'en février la libération de stocks pour maintenir le gazole sous le seuil de deux euros par litre. L'essence s'établit pour sa part autour de 1,90 euro. Cette détente tarifaire intervient alors que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
-      "ou_en_est_on_maj_le": "2026-12-22",
+      "ou_en_est_on": "Malgré les tensions sur le transit maritime au Moyen-Orient, le prix du gazole et de l'essence s'établit autour de 2 euros le litre, marquant une baisse de 40 centimes depuis fin septembre grâce à la chute des cours mondiaux et à la libération de stocks stratégiques. Le gouvernement a prolongé ces mesures de soutien pour contenir les tarifs, tandis que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2399,6 +2426,17 @@
               "titre": "\"La libération des stocks de gazole doit s'effectuer jusque fin janvier\"",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/automobile/essence/la-liberation-des-stocks-de-gazole-doit-s-effectuer-jusque-fin-janvier_8339975.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "Le prix du carburant en France a baissé de 40 centimes depuis fin septembre, porté par la chute des cours mondiaux et la libération de stocks stratégiques.",
+          "liens": [
+            {
+              "titre": "Avec un litre d'essence ou de diesel autour de 2 euros, la baisse des carburants est-elle durable ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/avec-un-litre-d-essence-ou-de-diesel-en-dessous-de-2-euros-la-baisse-des-carburants-est-elle-durable_8341262.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }
@@ -2932,8 +2970,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À quatre mois du premier tour de l'élection présidentielle prévu en avril 2027, les prétendants précisent leurs orientations économiques, sociales et internationales, jugées cruciales pour gouverner. La question de la durée légale du travail cristallise les débats entre partisans d'un assouplissement au-delà des 35 heures et promoteurs d'une semaine de 32 heures. Ces discussions s'articulent autour des programmes électoraux, de la place de l'État et de la fiscalité.",
-      "ou_en_est_on_maj_le": "2026-12-22",
+      "ou_en_est_on": "À l'approche de l'élection présidentielle de 2027, les prétendants continuent de préciser leurs orientations économiques et fiscales, notamment en matière de temps de travail et de réindustrialisation. Les propositions des candidats, qu'il s'agisse de baisses massives d'impôts ou de modifications du temps de travail, font l'objet d'évaluations budgétaires pour mesurer leur compatibilité avec la maîtrise des comptes publics. Ces débats s'articulent autour de la place de l'État et des enjeux internationaux jugés cruciaux pour gouverner.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3570,6 +3608,17 @@
               "titre": "Quel débat international pour l’élection présidentielle ?",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/quel-debat-international-pour-lelection-presidentielle"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "L'impact budgétaire du plan de baisse des impôts et des dépenses d'un candidat à l'élection présidentielle est évalué face à l'objectif de maîtrise des déficits.",
+          "liens": [
+            {
+              "titre": "Comptes publics : le plan à 270 milliards de Lisnard",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/comptes-publics-le-plan-a-270-milliards-de-lisnard"
             }
           ]
         }
@@ -4223,8 +4272,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française subit de fortes secousses sectorielles en cette fin d'année, avec le recours au chômage partiel chez Stellantis et de lourdes pertes d'emplois dans la construction. Les opérateurs publics sont également touchés par la rigueur, les syndicats dénonçant 900 suppressions d'emplois attendues chez France Travail en 2027 alors que l'Insee anticipe une augmentation du chômage. Du côté des commerces de centre-ville, les baisses d'activité consécutives aux manifestations de décembre pénalisent fortement les ventes à quelques jours de Noël. Quelques signaux d'investissement industriel subsistent néanmoins, à l'image du rapatriement d'activité opéré par Virbac.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "L'activité économique française subit des difficultés sectorielles, aggravées par l'impact des manifestations et des actes de vandalisme sur le chiffre d'affaires des commerçants à l'approche de Noël. Du côté du marché du travail, France Travail voit ses effectifs et son budget réduits alors que l'Insee anticipe une hausse du chômage et que l'opérateur se voit confier de nouvelles missions. Les tensions sociales et sectorielles persistent ainsi dans un contexte de ralentissement de la consommation.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5569,6 +5618,22 @@
               "url": "https://www.latribune.fr/article/entreprises-finance/29608184199776/comment-virbac-renforce-son-empreinte-industrielle-en-france-tout-en-se-deployant-aux-etats-unis"
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "France Travail subit des baisses de budget et d'effectifs sur fond de hausse du chômage, tandis que les commerçants pâtissent des manifestations de fin d'année.",
+          "liens": [
+            {
+              "titre": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/france-travail-plus-de-monde-a-suivre-moins-d-argent-pour-le-faire_23-12-2026"
+            },
+            {
+              "titre": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/commerce/je-n-avais-jamais-vu-un-week-end-aussi-pourri-noel-peut-il-aider-les-commerces-vandalises-a-se-relever_8340731.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -5583,8 +5648,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle poursuit son expansion rapide, attirant de nombreux épargnants français en quête de gains rapides malgré les risques. Les acteurs du marché font face à des enjeux de contrôle technique, comme l'illustre la suspension récente d'un modèle expérimental par OpenAI. Par ailleurs, les rapprochements industriels se poursuivent dans l'écosystème technologique.",
-      "ou_en_est_on_maj_le": "2026-12-22",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle combine expansion rapide, investissements accrus des épargnants et évolutions techniques majeures. Face aux géants américains comme OpenAI et Anthropic, qui font face à des questions de gouvernance et de conscience artificielle, l'écosystème européen se structure avec la création d'équipes de recherche dédiées aux sciences fondamentales par Mistral. Les enjeux de régulation, de souveraineté et de contrôle de ces technologies restent centraux.",
+      "ou_en_est_on_maj_le": "2026-12-23",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6780,6 +6845,22 @@
               "titre": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/de-gre-ou-de-force-tout-le-monde-va-investir-la-ruee-d-epargnants-francais-vers-l-ia-nouvel-eldorado-a-risque-20261222"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "resume": "La startup française Mistral crée une équipe dédiée aux sciences fondamentales pour concurrencer les modèles d'intelligence artificielle américains, tandis qu'Anthropic publie une nouvelle Constitution évoquant des marqueurs de conscience pour son IA.",
+          "liens": [
+            {
+              "titre": "Face à OpenAI et Anthropic, Mistral crée une nouvelle équipe pour peser dans les sciences fondamentales",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/61576194121083/face-a-openai-et-anthropic-mistral-cree-une-nouvelle-equipe-pour-peser-dans-les-sciences-fondamentales"
+            },
+            {
+              "titre": "Claude est-il conscient ? Anthropic lève le voile sur les mystères de la «vie» artificielle dans la nouvelle «Constitution» de son IA",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/claude-est-il-conscient-anthropic-leve-le-voile-sur-les-mysteres-de-la-vie-artificielle-dans-la-nouvelle-constitution-de-son-ia-20261222"
             }
           ]
         }

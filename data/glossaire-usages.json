@@ -1,99 +1,93 @@
 {
   "version_schema": 1,
   "notions": {
-    "protectionnisme": [
+    "soutenabilite-de-la-dette-publique": [
       {
-        "date": "2026-12-22",
-        "id": "32956dbfb25f",
-        "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+        "date": "2026-12-23",
+        "id": "2cc34a44e73c",
+        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-16",
-        "id": "7b961169a884",
-        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
+        "date": "2026-12-20",
+        "id": "d9c45d098e18",
+        "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "5552ebbf2442",
+        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "7e636f38e472",
+        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "25b1b03574fb",
+        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
         "source": "L'Opinion",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-24",
-        "id": "fc3047a3f321",
-        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "5458919a91fe",
-        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
+        "date": "2026-11-14",
+        "id": "e2d482a25b7f",
+        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-10-29",
-        "id": "62751b6eb3f6",
-        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "preteur-en-dernier-ressort": [
-      {
-        "date": "2026-12-22",
-        "id": "7224b556f5e9",
-        "titre": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "droits-de-douane": [
-      {
-        "date": "2026-12-22",
-        "id": "93fd29827ba0",
-        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "e0d9ddcbfd20",
-        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "7c310b46dc8e",
-        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+        "date": "2026-11-08",
+        "id": "074e2f263f31",
+        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
         "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92391b6e1d8e",
-        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
-        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-10-24",
-        "id": "a344deb0b7ae",
-        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "balance-courante": [
-      {
-        "date": "2026-12-22",
-        "id": "bce8c7ffb5e2",
-        "titre": "Le Vietnam est-il en train de flouer l'Europe? L'accord de libre-échange était censé rapporter aux deux parties mais le déficit commercial de l'UE s'est creusé de 18 milliards",
+        "id": "f05fd09f8d8d",
+        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "6d9f67eeb539",
+        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "b09456b32b0d",
+        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "6825d2c17a9c",
+        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
       }
     ],
     "politique-industrielle": [
+      {
+        "date": "2026-12-23",
+        "id": "504e3f39b049",
+        "titre": "La France va subventionner l’achat d’électricité pour 900 sites industriels",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-22",
         "id": "77d4a74c4e17",
@@ -193,7 +187,116 @@
         "contexte": "Top 5 du jour"
       }
     ],
+    "epargne-reglementee": [
+      {
+        "date": "2026-12-23",
+        "id": "7d0d08fc557d",
+        "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-04",
+        "id": "7eeb90e397dd",
+        "titre": "Le Royaume-Uni et l’Union européenne actent un projet d’accord, levant plusieurs barrières commerciales issues du Brexit",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "45292f2dc21f",
+        "titre": "\"Une décision qui viole les règles de la démocratie\": le gouvernement veut puiser jusqu'à 60 milliards d'euros dans le Livret A pour financer ses futurs réacteurs nucléaires, la gauche s'insurge",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "competitivite-prix-et-hors-prix": [
+      {
+        "date": "2026-12-23",
+        "id": "7974ca6c5d1e",
+        "titre": "Stellantis, les raisons d’un krach boursier",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "4c2b99d83911",
+        "titre": "US signs trade deals with Vietnam and India at G20",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-08",
+        "id": "53d05d4650d4",
+        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
+        "source": "L'Opinion",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-06",
+        "id": "852e30a83b9d",
+        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "f042ad99a768",
+        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "82d2b5b7a69a",
+        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "468d0b159145",
+        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ff4fb338c009",
+        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "36f95db9f57b",
+        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "d58b6e3c608d",
+        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "156d6c0b32a1",
+        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "politique-budgetaire": [
+      {
+        "date": "2026-12-23",
+        "id": "530d9725fe64",
+        "titre": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+        "source": "Alternatives Économiques",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-21",
         "id": "c75e490b0964",
@@ -433,6 +536,98 @@
         "contexte": "Top 5 du jour"
       }
     ],
+    "protectionnisme": [
+      {
+        "date": "2026-12-22",
+        "id": "32956dbfb25f",
+        "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-16",
+        "id": "7b961169a884",
+        "titre": "Face aux déséquilibres commerciaux qu'il reconnaît, Xi Jinping défend le libre-échange",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-24",
+        "id": "fc3047a3f321",
+        "titre": "L’UE limite les importations de voitures hybrides en provenance de Chine, comme convenu le mois dernier avec Pékin",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "5458919a91fe",
+        "titre": "Deux semaines avant les retrouvailles entre Donald Trump et Xi Jinping, les États-Unis mettent la pression sur la Chine pour qu'elle respecte l'accord commercial \"immédiatement\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "62751b6eb3f6",
+        "titre": "Toyota, Hyundai, Stellantis… Comment Donald Trump a gagné son bras de fer avec les constructeurs automobiles",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "preteur-en-dernier-ressort": [
+      {
+        "date": "2026-12-22",
+        "id": "7224b556f5e9",
+        "titre": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "droits-de-douane": [
+      {
+        "date": "2026-12-22",
+        "id": "93fd29827ba0",
+        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "e0d9ddcbfd20",
+        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "7c310b46dc8e",
+        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92391b6e1d8e",
+        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "a344deb0b7ae",
+        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "balance-courante": [
+      {
+        "date": "2026-12-22",
+        "id": "bce8c7ffb5e2",
+        "titre": "Le Vietnam est-il en train de flouer l'Europe? L'accord de libre-échange était censé rapporter aux deux parties mais le déficit commercial de l'UE s'est creusé de 18 milliards",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "dette-publique": [
       {
         "date": "2026-12-21",
@@ -611,78 +806,6 @@
         "titre": "Ce n'est qu'en début d'année que l'Iran va vraiment ressentir les effets de la guerre sur ses recettes pétrolières: forgée par des décennies d'isolement, son \"économie de résistance\" risque de s'effondrer",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
-      }
-    ],
-    "soutenabilite-de-la-dette-publique": [
-      {
-        "date": "2026-12-20",
-        "id": "d9c45d098e18",
-        "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "5552ebbf2442",
-        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "7e636f38e472",
-        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "25b1b03574fb",
-        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-14",
-        "id": "e2d482a25b7f",
-        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "074e2f263f31",
-        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "f05fd09f8d8d",
-        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "6d9f67eeb539",
-        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "b09456b32b0d",
-        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "6825d2c17a9c",
-        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
       }
     ],
     "autonomie-strategique-europeenne": [
@@ -1232,78 +1355,6 @@
         "date": "2026-11-19",
         "id": "f40b2eda78ae",
         "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "competitivite-prix-et-hors-prix": [
-      {
-        "date": "2026-12-15",
-        "id": "4c2b99d83911",
-        "titre": "US signs trade deals with Vietnam and India at G20",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-08",
-        "id": "53d05d4650d4",
-        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
-        "source": "L'Opinion",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-12-06",
-        "id": "852e30a83b9d",
-        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "f042ad99a768",
-        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "82d2b5b7a69a",
-        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "468d0b159145",
-        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ff4fb338c009",
-        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "36f95db9f57b",
-        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "d58b6e3c608d",
-        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "156d6c0b32a1",
-        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
@@ -2440,22 +2491,6 @@
         "id": "3d446df8273f",
         "titre": "[Carte] Le déficit public des États de l'Union européenne",
         "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "epargne-reglementee": [
-      {
-        "date": "2026-11-04",
-        "id": "7eeb90e397dd",
-        "titre": "Le Royaume-Uni et l’Union européenne actent un projet d’accord, levant plusieurs barrières commerciales issues du Brexit",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "45292f2dc21f",
-        "titre": "\"Une décision qui viole les règles de la démocratie\": le gouvernement veut puiser jusqu'à 60 milliards d'euros dans le Livret A pour financer ses futurs réacteurs nucléaires, la gauche s'insurge",
-        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
     ],
