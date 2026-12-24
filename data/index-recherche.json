@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-24T12:22:30+01:00",
+  "mis_a_jour_le": "2026-12-24T16:45:34+01:00",
   "entrees": [
     {
       "d": "2026-12-24",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-24",
+      "i": "bdb4e7f1bab8",
+      "t": "Ils seront complètement bannis en 2033: les avions les plus bruyants vont être progressivement interdits à l'aéroport Paris-Charles-de-Gaulle à partir de 2030",
+      "r": "L'aéroport Paris-Charles-de-Gaulle interdira progressivement les avions les plus bruyants à partir de 2030, pour une interdiction totale prévue en 2033.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
       "i": "035672ea1c6e",
       "t": "Bientôt du camembert français, du parmesan italien ou du chorizo espagnol \"made in USA\" dans nos assiettes? Donald Trump veut banaliser 53 appellations protégées et inquiète l'Europe",
       "r": "En signant une nouvelle loi agricole, Donald Trump permet l'utilisation de 53 appellations alimentaires par les producteurs américains, inquiétant l'Europe.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-24",
+      "i": "b8cac4db38f5",
+      "t": "Un pétrolier frappé par un «projectile d’origine inconnue» près d’Oman, «de multiples victimes» signalées",
+      "r": "Un pétrolier au mouillage près des côtes omanaises a été touché par un projectile d'origine inconnue, causant de multiples victimes selon l'agence UKMTO.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-24",
       "i": "2a74a34deccd",
       "t": "L’action Nissan s’envole à la Bourse de Tokyo après des informations sur un partenariat avec Toyota",
       "r": "L'action Nissan a progressé de 14% à la Bourse de Tokyo après des informations de presse évoquant un partenariat avec Toyota.",
@@ -144,6 +162,15 @@
       "r": "",
       "c": "finance",
       "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "aefae5505dea",
+      "t": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+      "r": "La ville suisse de Lugano attire des entreprises de la blockchain et tente de développer des solutions de paiement et une cryptomonnaie locale.",
+      "c": "finance",
+      "s": "Le Monde",
       "f": null
     },
     {
@@ -181,6 +208,15 @@
       "c": "desequilibres",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "687cb93163a9",
+      "t": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+      "r": "Selon l'Agence France Trésor, 60 % de la dette publique française est désormais détenue par des investisseurs étrangers, un niveau proche de celui de 2010.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "dette-marches"
     },
     {
       "d": "2026-12-24",
@@ -225,6 +261,15 @@
       "r": "La compagnie taïwanaise EVA Air poursuit le renouvellement de sa flotte en commandant 16 Boeing 787-9 Dreamliner pour un montant d'environ 6,76 milliards de dollars.",
       "c": "entreprises",
       "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "98c7ca746fa4",
+      "t": "Faute d'accord sur les prix, des produits Danone, Magnum, Mondelez et Kronenbourg ne seront bientôt plus disponibles dans les rayons d'Intermarché",
+      "r": "Faute d'accord sur les prix avec la centrale d'achat européenne Everest, des produits de grandes multinationales ne seront bientôt plus disponibles chez Intermarché et Netto.",
+      "c": "entreprises",
+      "s": "BFM Business",
       "f": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-24T12:24:50+01:00",
+  "mis_a_jour_le": "2026-12-24T16:45:55+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1437,8 +1437,8 @@
         "desequilibres",
         "finance"
       ],
-      "ou_en_est_on": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre 2026, s'établissant à 3 631,2 milliards d'euros, et l'Agence France Trésor confirme un montant record d'emprunts de 340 milliards d'euros pour 2027. Après l'adoption définitive du budget, les taux d'emprunt à dix ans ont reflué, accordant un répit temporaire à la France sur les marchés obligataires. Les investisseurs demeurent toutefois attentifs aux garanties sur la réduction effective des déficits.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "La dette publique française atteint 119,6 % du PIB à la fin du troisième trimestre 2026, soit 3 631,2 milliards d’euros. Un emprunt record de 340 milliards d’euros est prévu pour 2027. Les taux d’emprunt à dix ans ont reflué après l’adoption du budget, offrant un répit temporaire aux marchés. La part de la dette détenue par des investisseurs non‑résidents s’élève désormais à 60 %, rappelant les niveaux de 2010.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -1931,6 +1931,17 @@
               "url": "https://www.latribune.fr/article/economie/finances-publiques/12490603840996/en-2027-la-france-va-encore-vivre-a-decouvert-en-empruntant-340-milliards-deuros"
             }
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "L'Agence France Trésor indique que 60 % de la dette publique française est détenue par des investisseurs étrangers, un niveau proche de celui de 2010.",
+          "liens": [
+            {
+              "titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+            }
+          ]
         }
       ]
     },
@@ -1944,8 +1955,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Malgré les tensions sur le transit maritime au Moyen-Orient, le prix du gazole et de l'essence s'établit autour de 2 euros le litre, marquant une baisse de 40 centimes depuis fin septembre grâce à la chute des cours mondiaux et à la libération de stocks stratégiques. Le gouvernement a prolongé ces mesures de soutien pour contenir les tarifs, tandis que l'Agence internationale de l'énergie anticipe un redressement de l'offre mondiale de brut pour 2027.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "Les prix des carburants restent autour de 2 €/litre grâce à la baisse des cours mondiaux et à la libération des stocks stratégiques. Le gouvernement a prolongé le soutien tarifaire jusqu’en février sans puiser de nouvelles réserves. Un incident maritime près d’Oman, où un pétrolier a été frappé par un projectile, souligne les risques géopolitiques affectant le transport du pétrole. L’Agence internationale de l’énergie continue d’envisager un redressement de l’offre mondiale de brut pour 2027.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2478,6 +2489,17 @@
               "titre": "Avec un litre d'essence ou de diesel autour de 2 euros, la baisse des carburants est-elle durable ?",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/avec-un-litre-d-essence-ou-de-diesel-en-dessous-de-2-euros-la-baisse-des-carburants-est-elle-durable_8341262.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "Un pétrolier ancré à 40 km des côtes omanaises a été touché par un projectile d’origine inconnue, faisant de multiples victimes, selon l’UKMTO.",
+          "liens": [
+            {
+              "titre": "Un pétrolier frappé par un «projectile d’origine inconnue» près d’Oman, «de multiples victimes» signalées",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/international/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-de-multiples-victimes-signalees-20261224"
             }
           ]
         }
@@ -3707,8 +3729,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Les négociations européennes sur le soutien au « Made in Europe » face à la concurrence des véhicules électriques chinois restent dans l'impasse. Malgré un accord conclu entre Paris et Berlin, les Vingt-Sept n'ont pas réussi à s'entendre sur l'avenir de la filière automobile et sur les dérogations réclamées pour les moteurs thermiques à biocarburants. L'examen de ces dossiers industriels stratégiques ainsi que la réforme du marché du carbone sont officiellement ajournés au début de l'année prochaine.",
-      "ou_en_est_on_maj_le": "2026-12-21",
+      "ou_en_est_on": "Les négociations européennes sur le soutien au « Made in Europe » restent bloquées, sans consensus sur l’avenir de la filière automobile. Un accord franco‑allemand n’a pas permis de trancher les dérogations pour les moteurs thermiques à biocarburants. Parallèlement, Renault et Stellantis multiplient les collaborations avec des entreprises américaines et chinoises afin de combler leur retard en VE. Les dossiers industriels majeurs sont reportés au début de l’année prochaine.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3919,6 +3941,17 @@
               "titre": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/cest-le-cirque-complet-avis-de-tempete-sur-la-politique-climatique-et-industrielle-europeenne"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "Renault et Stellantis intensifient leurs partenariats avec des acteurs américains (Google, Qualcomm) et chinois (CATL) pour accélérer le développement des véhicules électriques.",
+          "liens": [
+            {
+              "titre": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
             }
           ]
         }
@@ -5731,8 +5764,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle combine expansion rapide, investissements accrus des épargnants et évolutions techniques majeures. Face aux géants américains comme OpenAI et Anthropic, qui font face à des questions de gouvernance et de conscience artificielle, l'écosystème européen se structure avec la création d'équipes de recherche dédiées aux sciences fondamentales par Mistral. Les enjeux de régulation, de souveraineté et de contrôle de ces technologies restent centraux.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "Le secteur de l’intelligence artificielle connaît une forte expansion et attire des investissements français. Face aux géants américains OpenAI et Anthropic, l’Europe renforce sa recherche avec la création d’équipes dédiées chez Mistral. Anthropic signale que ses agents autonomes écrivent du code et gèrent des tâches, soulevant des questions de gouvernance et de contrôle humain. Les enjeux de régulation, de souveraineté et de maîtrise technologique restent centraux.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6944,6 +6977,17 @@
               "titre": "Claude est-il conscient ? Anthropic lève le voile sur les mystères de la «vie» artificielle dans la nouvelle «Constitution» de son IA",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/secteur/high-tech/claude-est-il-conscient-anthropic-leve-le-voile-sur-les-mysteres-de-la-vie-artificielle-dans-la-nouvelle-constitution-de-son-ia-20261222"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "Chez Anthropic, les systèmes d’IA autonomes rédigent du code et gèrent les opérations, posant des défis de contrôle pour les humains.",
+          "liens": [
+            {
+              "titre": "Chez Anthropic, les humains ont du mal à suivre le rythme des agents IA",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/chez-anthropic-les-humains-ont-du-mal-a-suivre-le-rythme-des-agents-ia"
             }
           ]
         }
