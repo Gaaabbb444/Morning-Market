@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-23T16:53:38+01:00",
+  "mis_a_jour_le": "2026-12-24T12:24:50+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment par le Rassemblement national qui espère obtenir la censure de certaines mesures après son adoption via le 49.3. Pour faire face aux exigences de maîtrise des comptes publics et laisser des marges de manœuvre, le gouvernement renforce le gel des crédits des ministères à 10,9 milliards d'euros, dans un contexte où la France devra emprunter 340 milliards d'euros.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment sur des mesures fiscales et l'indexation des retraites. Pour faire face aux exigences de maîtrise des comptes publics, le gouvernement s'oriente vers un nouvel emprunt record de 340 milliards d'euros, tandis que l'opposition critique sévèrement les choix budgétaires retenus.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1401,6 +1401,27 @@
               "titre": "\"Rendre des comptes bien tenus\": le gouvernement renforce le gel de crédits pour laisser des marges de manoeuvre budgétaires au vainqueur de la présidentielle",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/rendre-des-comptes-bien-tenus-le-gouvernement-renforce-le-gel-de-credits-pour-laisser-des-marges-de-manoeuvre-budgetaires-au-vainqueur-de-la-presidentielle_AD-202612230349.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "Le budget 2027 prévoit un nouvel emprunt record de 340 milliards d'euros et suscite de vives critiques de l'opposition concernant la fiscalité et les retraites.",
+          "liens": [
+            {
+              "titre": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/avec-un-nouvel-emprunt-de-340-milliards-d-euros-la-dette-francaise-va-battre-un-nouveau-record-en-2027_8314548.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/politique/budget-peut-etre-aurait-on-pu-resister-au-rn-sur-les-retraites-declare-agnes-pannier-runacher_8341826.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Impôt 2027 : ce que le budget final change pour trois foyers types",
+              "source": "Capital",
+              "url": "https://www.capital.fr/votre-argent/impot-2027-ce-que-le-budget-final-change-pour-trois-foyers-types-1532866"
             }
           ]
         }
@@ -2990,8 +3011,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l'approche de l'élection présidentielle de 2027, les prétendants continuent de préciser leurs orientations économiques et fiscales, notamment en matière de temps de travail et de réindustrialisation. Les propositions des candidats, qu'il s'agisse de baisses massives d'impôts ou de modifications du temps de travail, font l'objet d'évaluations budgétaires pour mesurer leur compatibilité avec la maîtrise des comptes publics. Ces débats s'articulent autour de la place de l'État et des enjeux internationaux jugés cruciaux pour gouverner.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "À l'approche de l'élection présidentielle de 2027, les candidats précisent leurs orientations économiques face à la rupture perçue du pacte fiscal et à l'accélération de la fuite des capitaux. Les débats s'organisent autour du pouvoir d'achat, du logement, de la dette, des retraites et de la nécessité de stimuler l'investissement dans l'éducation et l'innovation pour concilier justice sociale et efficacité économique.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3639,6 +3660,37 @@
               "titre": "Comptes publics : le plan à 270 milliards de Lisnard",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/politique/comptes-publics-le-plan-a-270-milliards-de-lisnard"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "À l'approche de l'élection présidentielle de 2027, les débats économiques s'articulent autour du clivage libéral, du pouvoir d'achat et des investissements dans l'éducation et l'innovation.",
+          "liens": [
+            {
+              "titre": "Pour 2027, dépassons l'opposition entre justice sociale et efficacité économique",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/pour-2027-depassons-l-opposition-entre-justice-sociale-et-efficacite-economique_24-12-2026"
+            },
+            {
+              "titre": "OPINION. « La fuite des capitaux français : quand l'épargne devient vote de défiance »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance"
+            },
+            {
+              "titre": "Protection contre émancipation, le nouveau clivage de 2027",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/protection-contre-emancipation-le-nouveau-clivage-de-2027"
+            },
+            {
+              "titre": "Pouvoir d'achat, logement, dette, retraite, candidats... Pour Noël, le menu des sujets qui fâchent",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/pouvoir-dachat-logement-dette-retraite-candidats-pour-noel-le-menu-des-sujets-qui-fachent"
+            },
+            {
+              "titre": "OPINION. « La santé est une affaire d'État : que la présidentielle la traite comme telle ! »",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
             }
           ]
         }
@@ -4292,8 +4344,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française subit des difficultés sectorielles, aggravées par l'impact des manifestations et des actes de vandalisme sur le chiffre d'affaires des commerçants à l'approche de Noël. Du côté du marché du travail, France Travail voit ses effectifs et son budget réduits alors que l'Insee anticipe une hausse du chômage et que l'opérateur se voit confier de nouvelles missions. Les tensions sociales et sectorielles persistent ainsi dans un contexte de ralentissement de la consommation.",
-      "ou_en_est_on_maj_le": "2026-12-23",
+      "ou_en_est_on": "L'activité économique française subit des difficultés sectorielles, aggravées par le ralentissement de la consommation et la situation du secteur automobile, à l'image du constructeur Stellantis qui annonce la fermeture de son site de Rennes en février face à la chute de ses ventes. Du côté du marché du travail, France Travail voit ses effectifs et son budget réduits alors que l'Insee anticipe une hausse du chômage.",
+      "ou_en_est_on_maj_le": "2026-12-24",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5652,6 +5704,17 @@
               "titre": "\"Je n'avais jamais vu un week-end aussi pourri\" : Noël peut-il aider les commerces vandalisés à se relever ?",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/commerce/je-n-avais-jamais-vu-un-week-end-aussi-pourri-noel-peut-il-aider-les-commerces-vandalises-a-se-relever_8340731.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "resume": "Confronté à une chute de ses ventes et à des difficultés persistantes, le constructeur automobile Stellantis annonce la fermeture de son site de Rennes pendant tout le mois de février.",
+          "liens": [
+            {
+              "titre": "Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes pendant tout le mois de février",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-le-constructeur-automobile-stellantis-confronte-a-une-chute-de-ses-ventes-va-fermer-son-site-de-rennes-pendant-tout-le-mois-de-fevrier_VN-202612240274.html"
             }
           ]
         }

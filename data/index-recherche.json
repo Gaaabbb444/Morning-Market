@@ -1,7 +1,268 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-23T16:52:51+01:00",
+  "mis_a_jour_le": "2026-12-24T12:22:30+01:00",
   "entrees": [
+    {
+      "d": "2026-12-24",
+      "i": "07b01d7bec9d",
+      "t": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+      "r": "Les États-Unis et la Chine ont prolongé leur trêve sur les droits de douane jusqu'au 10 juillet. Selon le secrétaire américain au Trésor Scott Bessent, l'objectif est d'éviter des interruptions évitables de l'économie pendant la reconstruction des industries critiques.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "4ba5085c7112",
+      "t": "EDF et Orano sécurisent l’approvisionnement du parc nucléaire français jusqu’en 2040, en signant un contrat de plus de 10 milliards d’euros",
+      "r": "EDF et Orano ont conclu des contrats de plus de 10 milliards d'euros pour sécuriser l'approvisionnement en combustible et préparer de nouvelles installations industrielles jusqu'en 2040 et au-delà.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "34d64abbe847",
+      "t": "Donald Trump promulgue un vaste plan d’aide aux agriculteurs",
+      "r": "Le président américain a promulgué un plan d'aide agricole adopté à une large majorité au Congrès, engageant 1 374 milliards de dollars de dépenses fédérales sur dix ans pour les agriculteurs et l'aide alimentaire aux ménages démunis.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "28746d7767d3",
+      "t": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
+      "r": "La France s'apprête à emprunter 340 milliards d'euros en 2027, établissant un nouveau record d'émission obligataire dans un contexte de remontée des taux d'intérêt.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "62ba2d7fbba6",
+      "t": "La cinquième offre pourrait être la bonne: le producteur de cigarettes Imperial Brands est prêt à soutenir un rachat à plus de 30 milliards de livres par ses rivaux Altria et Japan Tobacco",
+      "r": "Le fabricant britannique de cigarettes Imperial Brands se dit prêt à recommander l'offre de rachat de ses concurrents Altria et Japan Tobacco pour un montant de 30,2 milliards de livres.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "767767723ea5",
+      "t": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
+      "r": "L'intelligence artificielle s'affirme comme un enjeu clé de prépondérance stratégique pour les États malgré les incertitudes.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "e50763a6288e",
+      "t": "Menacés par l’IA, Wikipédia et son modèle d’encyclopédie en ligne peuvent-ils survivre en 2027 ?",
+      "r": "En 2026, la fréquentation de Wikipédia a chuté en France, l'intelligence artificielle impactant à la fois ses ressources et ses contenus.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "d2e51211962c",
+      "t": "IA : « Nous avons perdu la bataille des modèles, gagnons celle des services »",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "14232cf419bc",
+      "t": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+      "r": "L'implantation des éoliennes et des installations solaires présente des disparités territoriales marquées selon les régions françaises.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "035672ea1c6e",
+      "t": "Bientôt du camembert français, du parmesan italien ou du chorizo espagnol \"made in USA\" dans nos assiettes? Donald Trump veut banaliser 53 appellations protégées et inquiète l'Europe",
+      "r": "En signant une nouvelle loi agricole, Donald Trump permet l'utilisation de 53 appellations alimentaires par les producteurs américains, inquiétant l'Europe.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "46d73c7ec340",
+      "t": "Les États-Unis et la Chine conviennent de prolonger la trêve commerciale de six mois",
+      "r": "Les États-Unis et la Chine s'accordent pour prolonger leur trêve commerciale de six mois, alors que Washington envisage de nouvelles restrictions sur les puces.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "1cf20adb139c",
+      "t": "Souveraineté économique de la France : le temps des arbitrages",
+      "r": "La recherche de coûts de production bas à l'étranger n'a pas assez intégré le risque d'interruption des approvisionnements, soulignant les enjeux de souveraineté.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "cb3817da6c2a",
+      "t": "Comment un informaticien de 26 ans a découvert que des puces Nvidia étaient utilisées en Chine",
+      "r": "Un entrepreneur a découvert par hasard des fichiers attestant que le groupe chinois Alibaba disposait de matériel technologique de pointe de type Nvidia.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "2a74a34deccd",
+      "t": "L’action Nissan s’envole à la Bourse de Tokyo après des informations sur un partenariat avec Toyota",
+      "r": "L'action Nissan a progressé de 14% à la Bourse de Tokyo après des informations de presse évoquant un partenariat avec Toyota.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "a936c6afd891",
+      "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "r": "",
+      "c": "finance",
+      "s": "BCE",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "0a099ba49e8c",
+      "t": "Eurazeo, le piège du bilan",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "51045126530a",
+      "t": "Pour 2027, dépassons l'opposition entre justice sociale et efficacité économique",
+      "r": "Les inégalités se creusent en France sans gain d'efficacité économique, pénalisées par le sous-investissement dans l'éducation et l'innovation, un enjeu pour la présidentielle.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "8275ed8cb7ff",
+      "t": "Budget : \"peut-être aurait-on pu résister au RN sur les retraites\", déclare Agnès Pannier-Runacher",
+      "r": "Agnès Pannier-Runacher qualifie le budget 2027 de très mauvais, pointant notamment la fiscalité sur les indemnités de licenciement et l'indexation des retraites.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "dc8623937392",
+      "t": "En moins d'un an, ils auront augmenté de 15, 45, voire même 50%: le gouvernement va (encore) augmenter différents forfaits à la charge des personnes malades à l'hôpital",
+      "r": "Le gouvernement prévoit d'augmenter les forfaits hospitaliers et d'urgences à la charge des patients, suscitant l'indignation des syndicats et associations.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "bc6098888416",
+      "t": "De l'Argentine au Brésil, l'Amérique latine à l'heure de la rigueur budgétaire",
+      "r": "De l'Argentine au Brésil, la réduction des dépenses publiques et la rigueur budgétaire s'imposent au cœur des débats économiques en Amérique latine.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "4d3da0d9f2d4",
+      "t": "Portefeuille numérique : pourquoi l'Europe va rater son rendez-vous du 24 décembre",
+      "r": "",
+      "c": "ue",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "27d3ae5b33b6",
+      "t": "Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?",
+      "r": "Stellantis fait face à une chute de son action, à des ventes en berne et à des arrêts de production, inquiétant les syndicats sur ses partenariats.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "3bfc66152497",
+      "t": "Le constructeur automobile Stellantis, confronté à une chute de ses ventes, va fermer son site de Rennes pendant tout le mois de février",
+      "r": "Confronté à une chute de ses ventes, le constructeur Stellantis va fermer son site de Rennes pendant tout le mois de février.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "f9472cca0cf4",
+      "t": "Pourquoi Vinci investit dans des autoroutes en Inde et non en France",
+      "r": "Le groupe Vinci finalise l'acquisition de l'indien Safeway pour 1,5 milliard d'euros, comprenant un portefeuille de neuf concessions autoroutières.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "b99160703388",
+      "t": "EVA Air approuve l’achat de 16 Boeing 787-9 Dreamliner pour près de 7 milliards de dollars",
+      "r": "La compagnie taïwanaise EVA Air poursuit le renouvellement de sa flotte en commandant 16 Boeing 787-9 Dreamliner pour un montant d'environ 6,76 milliards de dollars.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "0b6ea365b1ba",
+      "t": "OPINION. « La fuite des capitaux français : quand l'épargne devient vote de défiance »",
+      "r": "Face aux incertitudes politiques et économiques, la fuite des capitaux français s'accélère, traduisant une défiance des ménages et des entreprises.",
+      "c": "epargne",
+      "s": "La Tribune",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-24",
+      "i": "0aa082c810f3",
+      "t": "«En cas de problème, c’est le moyen de paiement le plus fiable» : qui sont ces Français qui conservent encore de l’argent liquide ?",
+      "r": "Face aux cyberattaques bancaires, certains Français conservent du liquide, une pratique recommandée par la BCE en cas de perturbations.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "5a5b6a2bddfc",
+      "t": "Le PER, success-story de l'épargne française à l'épreuve de sa généralisation",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-24",
+      "i": "affd143d20e9",
+      "t": "Assurance-vie : les différentes couches de frais des contrats luxembourgeois",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
     {
       "d": "2026-12-23",
       "i": "2cc34a44e73c",

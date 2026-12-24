@@ -1,86 +1,58 @@
 {
   "version_schema": 1,
   "notions": {
-    "soutenabilite-de-la-dette-publique": [
+    "droits-de-douane": [
       {
-        "date": "2026-12-23",
-        "id": "2cc34a44e73c",
-        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+        "date": "2026-12-24",
+        "id": "07b01d7bec9d",
+        "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-20",
-        "id": "d9c45d098e18",
-        "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "5552ebbf2442",
-        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "7e636f38e472",
-        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
+        "date": "2026-12-22",
+        "id": "93fd29827ba0",
+        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
         "source": "Le Figaro",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "25b1b03574fb",
-        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
-        "source": "L'Opinion",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-14",
-        "id": "e2d482a25b7f",
-        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
-        "source": "BFM Business",
+        "date": "2026-12-11",
+        "id": "e0d9ddcbfd20",
+        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "source": "BBC",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-08",
-        "id": "074e2f263f31",
-        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
+        "date": "2026-11-25",
+        "id": "7c310b46dc8e",
+        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
         "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92391b6e1d8e",
+        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-10-24",
-        "id": "f05fd09f8d8d",
-        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
-        "source": "BFM Business",
+        "id": "a344deb0b7ae",
+        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
+        "source": "BBC",
         "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "6d9f67eeb539",
-        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "b09456b32b0d",
-        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "6825d2c17a9c",
-        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
-        "source": "Le Figaro",
-        "contexte": "Concept du jour"
       }
     ],
     "politique-industrielle": [
+      {
+        "date": "2026-12-24",
+        "id": "4ba5085c7112",
+        "titre": "EDF et Orano sécurisent l’approvisionnement du parc nucléaire français jusqu’en 2040, en signant un contrat de plus de 10 milliards d’euros",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-23",
         "id": "504e3f39b049",
@@ -187,109 +159,14 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "epargne-reglementee": [
-      {
-        "date": "2026-12-23",
-        "id": "7d0d08fc557d",
-        "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-04",
-        "id": "7eeb90e397dd",
-        "titre": "Le Royaume-Uni et l’Union européenne actent un projet d’accord, levant plusieurs barrières commerciales issues du Brexit",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "45292f2dc21f",
-        "titre": "\"Une décision qui viole les règles de la démocratie\": le gouvernement veut puiser jusqu'à 60 milliards d'euros dans le Livret A pour financer ses futurs réacteurs nucléaires, la gauche s'insurge",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "competitivite-prix-et-hors-prix": [
-      {
-        "date": "2026-12-23",
-        "id": "7974ca6c5d1e",
-        "titre": "Stellantis, les raisons d’un krach boursier",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-15",
-        "id": "4c2b99d83911",
-        "titre": "US signs trade deals with Vietnam and India at G20",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-08",
-        "id": "53d05d4650d4",
-        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
-        "source": "L'Opinion",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-12-06",
-        "id": "852e30a83b9d",
-        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "f042ad99a768",
-        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "82d2b5b7a69a",
-        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "468d0b159145",
-        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ff4fb338c009",
-        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "36f95db9f57b",
-        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "d58b6e3c608d",
-        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "156d6c0b32a1",
-        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "politique-budgetaire": [
+      {
+        "date": "2026-12-24",
+        "id": "34d64abbe847",
+        "titre": "Donald Trump promulgue un vaste plan d’aide aux agriculteurs",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-23",
         "id": "530d9725fe64",
@@ -536,6 +413,298 @@
         "contexte": "Top 5 du jour"
       }
     ],
+    "effet-boule-de-neige": [
+      {
+        "date": "2026-12-24",
+        "id": "28746d7767d3",
+        "titre": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-12",
+        "id": "8a00c1b1954f",
+        "titre": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "93829894f40b",
+        "titre": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "8ea8493d0266",
+        "titre": "Plus de 500 milliards d’euros en dix ans : ces fortunes englouties par la France rien que pour payer les intérêts de sa dette",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92a232df0d43",
+        "titre": "Croissance, dette : la France perd pied",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-23",
+        "id": "7608def25ec1",
+        "titre": "Taux d’intérêt au-delà des 5 % : une hausse qui sanctionne un débat budgétaire enlisé",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-23",
+        "id": "172c63158dd5",
+        "titre": "Du «spread» à l’«effet boule de neige», ces cinq rouages derrière la très dangereuse spirale de la dette française",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-22",
+        "id": "68e90a15b61f",
+        "titre": "En France, la menace d'une crise financière se précise",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "politique-europeenne-de-concurrence": [
+      {
+        "date": "2026-12-24",
+        "id": "62ba2d7fbba6",
+        "titre": "La cinquième offre pourrait être la bonne: le producteur de cigarettes Imperial Brands est prêt à soutenir un rachat à plus de 30 milliards de livres par ses rivaux Altria et Japan Tobacco",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-19",
+        "id": "851a220158fb",
+        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-14",
+        "id": "2dfc4e59b963",
+        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-07",
+        "id": "4b218d4461cd",
+        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "20a2b66b7aa3",
+        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "3bafa49ee210",
+        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "obligation": [
+      {
+        "date": "2026-12-24",
+        "id": "28746d7767d3",
+        "titre": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
+        "source": "franceinfo",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "soutenabilite-de-la-dette-publique": [
+      {
+        "date": "2026-12-23",
+        "id": "2cc34a44e73c",
+        "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-20",
+        "id": "d9c45d098e18",
+        "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "5552ebbf2442",
+        "titre": "Alors que l'Europe croule sous les déficits, le Portugal refuse, lui, de baisser les impôts pour s'offrir une cinquième année consécutive d'excédent budgétaire",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-22",
+        "id": "7e636f38e472",
+        "titre": "Budget : Emmanuel Macron réfléchirait à convoquer le Congrès pour instaurer une règle d'or",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "25b1b03574fb",
+        "titre": "ANALYSE. Finances publiques : comment éviter la faillite de l'Etat grâce à une dévaluation fiscale",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-14",
+        "id": "e2d482a25b7f",
+        "titre": "Budget de la Sécu : le Sénat adopte les recettes mais doit trouver 3,2 milliards d'euros d'économies",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "074e2f263f31",
+        "titre": "François Villeroy de Galhau : « Laisser filer la dette, c’est faire des choix contre la jeunesse, des choix gérontocratiques »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "f05fd09f8d8d",
+        "titre": "Les taux 10 ans français au-dessus du 10 ans américain",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "6d9f67eeb539",
+        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "b09456b32b0d",
+        "titre": "Anne de Guigné : « L’épargne des Français bientôt à la rescousse du désendettement ? »",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "6825d2c17a9c",
+        "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
+        "source": "Le Figaro",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "epargne-reglementee": [
+      {
+        "date": "2026-12-23",
+        "id": "7d0d08fc557d",
+        "titre": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-04",
+        "id": "7eeb90e397dd",
+        "titre": "Le Royaume-Uni et l’Union européenne actent un projet d’accord, levant plusieurs barrières commerciales issues du Brexit",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "45292f2dc21f",
+        "titre": "\"Une décision qui viole les règles de la démocratie\": le gouvernement veut puiser jusqu'à 60 milliards d'euros dans le Livret A pour financer ses futurs réacteurs nucléaires, la gauche s'insurge",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "competitivite-prix-et-hors-prix": [
+      {
+        "date": "2026-12-23",
+        "id": "7974ca6c5d1e",
+        "titre": "Stellantis, les raisons d’un krach boursier",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "4c2b99d83911",
+        "titre": "US signs trade deals with Vietnam and India at G20",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-08",
+        "id": "53d05d4650d4",
+        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
+        "source": "L'Opinion",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-06",
+        "id": "852e30a83b9d",
+        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "f042ad99a768",
+        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "82d2b5b7a69a",
+        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "468d0b159145",
+        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ff4fb338c009",
+        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "36f95db9f57b",
+        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "d58b6e3c608d",
+        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "156d6c0b32a1",
+        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "protectionnisme": [
       {
         "date": "2026-12-22",
@@ -579,43 +748,6 @@
         "id": "7224b556f5e9",
         "titre": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, faut-il stocker de l'argent liquide ?",
         "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "droits-de-douane": [
-      {
-        "date": "2026-12-22",
-        "id": "93fd29827ba0",
-        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "e0d9ddcbfd20",
-        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "7c310b46dc8e",
-        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92391b6e1d8e",
-        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "a344deb0b7ae",
-        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "source": "BBC",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -842,43 +974,6 @@
         "id": "aeaf62698138",
         "titre": "Après l'accord franco-allemand sur la voiture, le « made in Europe » avance à pas comptés",
         "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-europeenne-de-concurrence": [
-      {
-        "date": "2026-12-19",
-        "id": "851a220158fb",
-        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-14",
-        "id": "2dfc4e59b963",
-        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "4b218d4461cd",
-        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "20a2b66b7aa3",
-        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "3bafa49ee210",
-        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
-        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1571,57 +1666,6 @@
         "id": "faa8eb4afaf4",
         "titre": "Les très riches Français ont fait baisser leur impôt sur le revenu en 2025",
         "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "effet-boule-de-neige": [
-      {
-        "date": "2026-12-12",
-        "id": "8a00c1b1954f",
-        "titre": "Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "93829894f40b",
-        "titre": "Dette : S&P abaisse la perspective de la note de la France, la récession inquiète",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-11",
-        "id": "8ea8493d0266",
-        "titre": "Plus de 500 milliards d’euros en dix ans : ces fortunes englouties par la France rien que pour payer les intérêts de sa dette",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92a232df0d43",
-        "titre": "Croissance, dette : la France perd pied",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-23",
-        "id": "7608def25ec1",
-        "titre": "Taux d’intérêt au-delà des 5 % : une hausse qui sanctionne un débat budgétaire enlisé",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-23",
-        "id": "172c63158dd5",
-        "titre": "Du «spread» à l’«effet boule de neige», ces cinq rouages derrière la très dangereuse spirale de la dette française",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-22",
-        "id": "68e90a15b61f",
-        "titre": "En France, la menace d'une crise financière se précise",
-        "source": "franceinfo",
         "contexte": "Top 5 du jour"
       }
     ],
