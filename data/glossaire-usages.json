@@ -1,165 +1,86 @@
 {
   "version_schema": 1,
   "notions": {
-    "droits-de-douane": [
+    "chaine-de-valeur-mondiale": [
       {
-        "date": "2026-12-24",
-        "id": "07b01d7bec9d",
-        "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-22",
-        "id": "93fd29827ba0",
-        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "e0d9ddcbfd20",
-        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "7c310b46dc8e",
-        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92391b6e1d8e",
-        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "a344deb0b7ae",
-        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-industrielle": [
-      {
-        "date": "2026-12-24",
-        "id": "4ba5085c7112",
-        "titre": "EDF et Orano sécurisent l’approvisionnement du parc nucléaire français jusqu’en 2040, en signant un contrat de plus de 10 milliards d’euros",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-23",
-        "id": "504e3f39b049",
-        "titre": "La France va subventionner l’achat d’électricité pour 900 sites industriels",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-22",
-        "id": "77d4a74c4e17",
-        "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-21",
-        "id": "6a17acad210d",
-        "titre": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-20",
-        "id": "f953ad55c6b0",
-        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-19",
-        "id": "fdbc57a840fd",
-        "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "7d5aae4db7fb",
-        "titre": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+        "date": "2026-12-25",
+        "id": "67fa07661c15",
+        "titre": "\"C'est un projet de loi qui peut provoquer beaucoup de problèmes mais je vais le promulguer\": Donald Trump n'opposera pas son veto à la loi de restriction des exportations de puces américaines",
         "source": "BFM Business",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-12-03",
-        "id": "2dbdf75743ee",
-        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
-        "source": "Capital",
+        "date": "2026-12-05",
+        "id": "ec7624a9f82e",
+        "titre": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-02",
+        "id": "7fd8cd07c24d",
+        "titre": "Les émissions importées, l'angle mort des politiques climatiques",
+        "source": "Alternatives Économiques",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-02",
+        "id": "27fdf20dea63",
+        "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-01",
+        "id": "a18d9908fa42",
+        "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "bb3a036fea06",
+        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+        "source": "Le Monde",
         "contexte": "Concept du jour"
       },
       {
-        "date": "2026-11-25",
-        "id": "6dd5339e436e",
-        "titre": "L’Union européenne veut se doter d’une stratégie industrielle sur l’informatique quantique",
-        "source": "Le Monde",
+        "date": "2026-11-22",
+        "id": "e09dc443d765",
+        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
+        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       },
       {
         "date": "2026-11-16",
-        "id": "d490ac203a58",
-        "titre": "Les Européens face au mur du financement de l’IA",
-        "source": "L'Opinion",
+        "id": "ef52bb66c60c",
+        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
+        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-13",
-        "id": "fd1c06c6dbc1",
-        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
-        "source": "BFM Business",
+        "date": "2026-11-09",
+        "id": "eb07f8a2974c",
+        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
+        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       },
       {
-        "date": "2026-11-07",
-        "id": "ff4fb338c009",
-        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "date": "2026-11-01",
+        "id": "274d3e22af88",
+        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
         "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ae95fd4c8c98",
-        "titre": "L’Allemagne va entrer au capital de KNDS et contrôlera le géant de l’armement terrestre à parité avec la France",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-28",
-        "id": "ee8bc342e83a",
-        "titre": "France 2030 : le grand plan d’Emmanuel Macron face à un « mur budgétaire », alerte la Cour des comptes",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-20",
-        "id": "ced71c54d04c",
-        "titre": "Intelligence artificielle : l’Allemagne scelle un partenariat avec Nvidia visant à accélérer son déploiement dans l’industrie",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-18",
-        "id": "66580453350e",
-        "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
-        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
     ],
     "politique-budgetaire": [
+      {
+        "date": "2026-12-25",
+        "id": "89dddfe7918a",
+        "titre": "Plus de 77 milliards d'euros sont consacrés à la défense: le Japon adopte le plus important budget initial jamais présenté",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-24",
         "id": "34d64abbe847",
@@ -410,6 +331,282 @@
         "id": "6825d2c17a9c",
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "croissance-economique": [
+      {
+        "date": "2026-12-25",
+        "id": "1bdbba5060ce",
+        "titre": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-17",
+        "id": "f997e23c2d48",
+        "titre": "Économie: \"La France est en difficulté et ça s'est aggravé en 2026\", note Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-04",
+        "id": "7d2558e8332c",
+        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "d2440c21253d",
+        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "5e9b39d83381",
+        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
+        "source": "INSEE",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "0bc9ad3e079d",
+        "titre": "L’économie française en panne dans une Europe qui tient le choc",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "3b6b643ddb19",
+        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "f9a756ec99e2",
+        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "6ba2e3320848",
+        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "beb98fa83f9b",
+        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "deficit-structurel-et-deficit-conjoncturel": [
+      {
+        "date": "2026-12-25",
+        "id": "e22bbc50216e",
+        "titre": "Daniel Kretinsky s’apprête à prendre le contrôle quasi intégral de Plesio (ex-Casino), qui devrait quitter la Bourse en 2027",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-19",
+        "id": "115d60064a21",
+        "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "investissement-fbcf": [
+      {
+        "date": "2026-12-25",
+        "id": "387b4e730c98",
+        "titre": "Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "330db1a51284",
+        "titre": "Moins de gaz, plus d’électricité : Engie poursuit sa stratégie de cessions pour se désendetter et rééquilibrer son portefeuille",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "fd1c06c6dbc1",
+        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "e40b615f81e9",
+        "titre": "Airbus veut investir 900 millions dans une usine géante près de Toulouse pour verrouiller sa montée en cadence",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "droits-de-douane": [
+      {
+        "date": "2026-12-24",
+        "id": "07b01d7bec9d",
+        "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-22",
+        "id": "93fd29827ba0",
+        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "e0d9ddcbfd20",
+        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "7c310b46dc8e",
+        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92391b6e1d8e",
+        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "a344deb0b7ae",
+        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "politique-industrielle": [
+      {
+        "date": "2026-12-24",
+        "id": "4ba5085c7112",
+        "titre": "EDF et Orano sécurisent l’approvisionnement du parc nucléaire français jusqu’en 2040, en signant un contrat de plus de 10 milliards d’euros",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-23",
+        "id": "504e3f39b049",
+        "titre": "La France va subventionner l’achat d’électricité pour 900 sites industriels",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-22",
+        "id": "77d4a74c4e17",
+        "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-21",
+        "id": "6a17acad210d",
+        "titre": "« C’est le cirque complet » : avis de tempête sur la politique climatique et industrielle européenne",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-20",
+        "id": "f953ad55c6b0",
+        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-19",
+        "id": "fdbc57a840fd",
+        "titre": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-04",
+        "id": "7d5aae4db7fb",
+        "titre": "Nucléaire : Macron annonce trois nouveaux projets de petits réacteurs modulaires",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "2dbdf75743ee",
+        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "6dd5339e436e",
+        "titre": "L’Union européenne veut se doter d’une stratégie industrielle sur l’informatique quantique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "d490ac203a58",
+        "titre": "Les Européens face au mur du financement de l’IA",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "fd1c06c6dbc1",
+        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ff4fb338c009",
+        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ae95fd4c8c98",
+        "titre": "L’Allemagne va entrer au capital de KNDS et contrôlera le géant de l’armement terrestre à parité avec la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-28",
+        "id": "ee8bc342e83a",
+        "titre": "France 2030 : le grand plan d’Emmanuel Macron face à un « mur budgétaire », alerte la Cour des comptes",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-20",
+        "id": "ced71c54d04c",
+        "titre": "Intelligence artificielle : l’Allemagne scelle un partenariat avec Nvidia visant à accélérer son déploiement dans l’industrie",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-18",
+        "id": "66580453350e",
+        "titre": "Il a tout appris chez Audi en Allemagne et puis il est devenu le \"père de la voiture électrique en Chine\": qui est Wan Gang, l'ingénieur dont une lettre à Pékin a déclenché la déferlante chinoise?",
+        "source": "BFM Business",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -1009,15 +1206,6 @@
         "contexte": "Concept du jour"
       }
     ],
-    "deficit-structurel-et-deficit-conjoncturel": [
-      {
-        "date": "2026-12-19",
-        "id": "115d60064a21",
-        "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
-        "source": "Capital",
-        "contexte": "Concept du jour"
-      }
-    ],
     "taux-directeurs": [
       {
         "date": "2026-12-18",
@@ -1320,71 +1508,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "croissance-economique": [
-      {
-        "date": "2026-12-17",
-        "id": "f997e23c2d48",
-        "titre": "Économie: \"La France est en difficulté et ça s'est aggravé en 2026\", note Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "7d2558e8332c",
-        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "d2440c21253d",
-        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "5e9b39d83381",
-        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
-        "source": "INSEE",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "0bc9ad3e079d",
-        "titre": "L’économie française en panne dans une Europe qui tient le choc",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "3b6b643ddb19",
-        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "f9a756ec99e2",
-        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-12",
-        "id": "6ba2e3320848",
-        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "beb98fa83f9b",
-        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "politique-commerciale-commune": [
       {
         "date": "2026-12-16",
@@ -1473,29 +1596,6 @@
         "date": "2026-11-12",
         "id": "f20fe6245a2b",
         "titre": "1 400 milliards de dollars de valorisation : l'ambition folle d'Anthropic pour son entrée en Bourse",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "investissement-fbcf": [
-      {
-        "date": "2026-12-15",
-        "id": "330db1a51284",
-        "titre": "Moins de gaz, plus d’électricité : Engie poursuit sa stratégie de cessions pour se désendetter et rééquilibrer son portefeuille",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "fd1c06c6dbc1",
-        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
-        "source": "BFM Business",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-11",
-        "id": "e40b615f81e9",
-        "titre": "Airbus veut investir 900 millions dans une usine géante près de Toulouse pour verrouiller sa montée en cadence",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
@@ -1898,71 +1998,6 @@
         "titre": "Ce n'était pas arrivé depuis 1929: les travailleurs américains captent désormais moins de la moitié de la richesse produite aux États-Unis",
         "source": "BFM Business",
         "contexte": "Concept du jour"
-      }
-    ],
-    "chaine-de-valeur-mondiale": [
-      {
-        "date": "2026-12-05",
-        "id": "ec7624a9f82e",
-        "titre": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-02",
-        "id": "7fd8cd07c24d",
-        "titre": "Les émissions importées, l'angle mort des politiques climatiques",
-        "source": "Alternatives Économiques",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-02",
-        "id": "27fdf20dea63",
-        "titre": "Au Gabon, le manganèse, dernier actif majeur de la France en Afrique, sous la menace",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-01",
-        "id": "a18d9908fa42",
-        "titre": "Le champion néerlandais ASML de plus en plus menacé par la guerre des puces entre les Etats-Unis et la Chine",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-29",
-        "id": "bb3a036fea06",
-        "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-22",
-        "id": "e09dc443d765",
-        "titre": "États-Unis : Le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "ef52bb66c60c",
-        "titre": "Alice Ekman, sinologue : « Malgré ses difficultés, la Chine veut accélérer la restructuration de la gouvernance mondiale et marginaliser les pays occidentaux »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "eb07f8a2974c",
-        "titre": "Le patron de Nvidia, Jensen Huang, reconnaît avoir eu une liaison extraconjugale avec une personne considérée comme une espionne de Pékin",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "274d3e22af88",
-        "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
       }
     ],
     "risque-systemique": [

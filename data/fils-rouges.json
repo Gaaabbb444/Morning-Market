@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-24T16:45:55+01:00",
+  "mis_a_jour_le": "2026-12-25T12:32:08+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -2502,6 +2502,17 @@
               "url": "https://www.lefigaro.fr/international/un-petrolier-frappe-par-un-projectile-d-origine-inconnue-pres-d-oman-de-multiples-victimes-signalees-20261224"
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "resume": "Les grandes maisons de négoce de pétrole enregistrent des profits records grâce à l'envolée des cours liée au blocus du détroit d'Ormuz et aux tensions géopolitiques au Moyen-Orient.",
+          "liens": [
+            {
+              "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -3019,6 +3030,17 @@
               "titre": "L'ancien chancelier allemand Gerhard Schröder forcé de quitter ses fonctions dans une entreprise russe après les nouvelles sanctions de l'UE",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/l-ancien-chancelier-allemand-gerhard-schroder-force-de-quitter-ses-fonctions-dans-une-entreprise-russe-apres-les-nouvelles-sanctions-de-l-ue_AD-202612180529.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "resume": "La Belgique transfère dix avions de chasse F-16 à l'Ukraine, dont six en état de vol et quatre destinés à fournir des pièces de rechange, en attendant la réception de ses propres F-35.",
+          "liens": [
+            {
+              "titre": "Toujours dans l'attente de F-35 américains, la Belgique transfère dix de ses avions de chasse F-16 vieillissants à l'Ukraine afin qu'elle \"dispose des moyens nécessaires pour se protéger\"",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/defense/toujours-dans-l-attente-de-f-35-americains-la-belgique-transfere-dix-de-ses-avions-de-chasse-f-16-vieillissants-a-l-ukraine-afin-qu-elle-dispose-des-moyens-necessaires-pour-se-proteger_AD-202612240451.html"
             }
           ]
         }
@@ -4377,8 +4399,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française subit des difficultés sectorielles, aggravées par le ralentissement de la consommation et la situation du secteur automobile, à l'image du constructeur Stellantis qui annonce la fermeture de son site de Rennes en février face à la chute de ses ventes. Du côté du marché du travail, France Travail voit ses effectifs et son budget réduits alors que l'Insee anticipe une hausse du chômage.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "L'activité économique française reste marquée par de fortes restructurations sectorielles. Après l'arrêt temporaire annoncé de l'usine Stellantis de Rennes et les réductions de moyens chez France Travail, le secteur de la distribution fait face à des défaillances notables, illustrées par la fermeture définitive du BHV faute de repreneur. Parallèlement, l'enseigne Plesio (ex-Casino) boucle sa restructuration financière sous l'égide de Daniel Kretinsky en prévoyant sa sortie de la cote en 2027.",
+      "ou_en_est_on_maj_le": "2026-12-25",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5750,6 +5772,27 @@
               "url": "https://www.bfmtv.com/economie/video-le-constructeur-automobile-stellantis-confronte-a-une-chute-de-ses-ventes-va-fermer-son-site-de-rennes-pendant-tout-le-mois-de-fevrier_VN-202612240274.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "resume": "Le commerce de détail subit des restructurations majeures avec la fermeture définitive annoncée du BHV Marais et de son antenne de Parly 2, ainsi que la reprise de contrôle et le retrait de cote prévu pour Plesio (ex-Casino).",
+          "liens": [
+            {
+              "titre": "Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_AD-202612240496.html"
+            },
+            {
+              "titre": "Daniel Kretinsky s’apprête à prendre le contrôle quasi intégral de Plesio (ex-Casino), qui devrait quitter la Bourse en 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/daniel-kretinsky-s-apprete-a-prendre-le-controle-quasi-integral-de-casino-qui-devrait-quitter-la-bourse-en-2027-20261224"
+            },
+            {
+              "titre": "Vers un retrait de la cote de l'ex-Casino au printemps prochain: après un report de quelques jours, Plesio annonce la signature de l'accord sur sa restructuration financière",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/la-dette-de-l-ex-casino-va-etre-reduite-de-plus-d-un-milliard-d-euros-apres-un-report-de-quelques-jours-plesio-annonce-la-signature-de-l-accord-sur-sa-restructuration-financiere_AD-202612240430.html"
+            }
+          ]
         }
       ]
     },
@@ -6988,6 +7031,17 @@
               "titre": "Chez Anthropic, les humains ont du mal à suivre le rythme des agents IA",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/international/chez-anthropic-les-humains-ont-du-mal-a-suivre-le-rythme-des-agents-ia"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "resume": "Un rapport sur les modèles développés par Anthropic et la démission d'un cadre de Google DeepMind ravivent les inquiétudes concernant la rapidité des avancées technologiques et la capacité à encadrer l'IA.",
+          "liens": [
+            {
+              "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
             }
           ]
         }
