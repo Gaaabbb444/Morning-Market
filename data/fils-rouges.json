@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-25T12:32:08+01:00",
+  "mis_a_jour_le": "2026-12-25T16:49:57+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1955,8 +1955,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les prix des carburants restent autour de 2 €/litre grâce à la baisse des cours mondiaux et à la libération des stocks stratégiques. Le gouvernement a prolongé le soutien tarifaire jusqu’en février sans puiser de nouvelles réserves. Un incident maritime près d’Oman, où un pétrolier a été frappé par un projectile, souligne les risques géopolitiques affectant le transport du pétrole. L’Agence internationale de l’énergie continue d’envisager un redressement de l’offre mondiale de brut pour 2027.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "Les prix des carburants restent autour de 2 €/litre grâce à la baisse des cours mondiaux et à la libération des stocks stratégiques. Le gouvernement a prolongé le soutien tarifaire jusqu’en février sans puiser de nouvelles réserves. Un incident maritime près d’Oman a rappelé les risques géopolitiques, et l’Iran a déclaré avoir aidé des navires chinois à franchir le détroit d’Ormuz malgré le blocus américain, ce qui pourrait accentuer les tensions dans la région. L’Agence internationale de l’énergie continue d’envisager un redressement de l’offre mondiale de brut pour 2027.",
+      "ou_en_est_on_maj_le": "2026-12-25",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2505,12 +2505,17 @@
         },
         {
           "date": "2026-12-25",
-          "resume": "Les grandes maisons de négoce de pétrole enregistrent des profits records grâce à l'envolée des cours liée au blocus du détroit d'Ormuz et aux tensions géopolitiques au Moyen-Orient.",
+          "resume": "L'Iran affirme avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus naval imposé par les États‑Unis.",
           "liens": [
             {
               "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
+            },
+            {
+              "titre": "\"Nous partageons avec la Chine des intérêts, des amis et des ennemis communs\": l'Iran affirme avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus américain",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/international/nous-partageons-avec-la-chine-des-interets-des-amis-et-des-ennemis-communs-l-iran-affirme-avoir-facilite-le-passage-de-navires-chinois-dans-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250188.html"
             }
           ]
         }
@@ -4117,8 +4122,8 @@
       "categories": [
         "epargne"
       ],
-      "ou_en_est_on": "Le gouvernement a intégré dans les arbitrages budgétaires des dispositifs favorables aux transmissions patrimoniales, notamment via des exonérations sur les dons d'argent en 2027. En complément, le Parlement a adopté un texte renforçant l'attractivité de l'épargne salariale avec une procédure de déblocage exceptionnel. Ces mesures s'accompagnent de débats récurrents sur la fiscalité pesant sur les hauts patrimoines et l'équité des prélèvements.",
-      "ou_en_est_on_maj_le": "2026-12-18",
+      "ou_en_est_on": "Le gouvernement a intégré dans les arbitrages budgétaires du 2027 des dispositifs favorisant les transmissions patrimoniales, notamment des exonérations sur les dons d’argent. Le Parlement a renforcé l’attractivité de l’épargne salariale avec une procédure de déblocage exceptionnel. En parallèle, les règles fiscales relatives aux cadeaux monétaires reçus à Noël précisent les conditions d’exonération ou d’obligation de déclaration, soulignant l’importance de distinguer présent d’usage et donation. Le débat sur l’équité de la fiscalité du patrimoine se poursuit.",
+      "ou_en_est_on_maj_le": "2026-12-25",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4385,6 +4390,17 @@
               "url": "https://www.lefigaro.fr/conjoncture/epargne-salariale-quelle-est-cette-proposition-de-loi-qui-permettrait-un-deblocage-exceptionnel-jusqu-a-7500-euros-20261216"
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "resume": "L'argent reçu à Noël peut être considéré comme présent d’usage ou donation, soumis à des règles d’exonération ou de déclaration fiscale spécifiques.",
+          "liens": [
+            {
+              "titre": "Argent reçu à Noël : faut-il déclarer les cadeaux de ses proches aux impôts ?",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots"
+            }
+          ]
         }
       ]
     },
@@ -4399,7 +4415,7 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste marquée par de fortes restructurations sectorielles. Après l'arrêt temporaire annoncé de l'usine Stellantis de Rennes et les réductions de moyens chez France Travail, le secteur de la distribution fait face à des défaillances notables, illustrées par la fermeture définitive du BHV faute de repreneur. Parallèlement, l'enseigne Plesio (ex-Casino) boucle sa restructuration financière sous l'égide de Daniel Kretinsky en prévoyant sa sortie de la cote en 2027.",
+      "ou_en_est_on": "L'activité économique française reste marquée par de fortes restructurations sectorielles, notamment la fermeture du BHV et les difficultés de Stellantis. Le secteur du jouet affiche un bilan positif des achats pendant les fêtes, tandis que la revente en ligne des cadeaux de Noël se généralise, signe d’une pression sur le pouvoir d’achat des ménages. Ces dynamiques illustrent à la fois des opportunités pour certains commerces et des difficultés pour les ménages face à la conjoncture. Le contexte de restructurations se poursuit avec la sortie de cote prévue pour Plesio en 2027.",
       "ou_en_est_on_maj_le": "2026-12-25",
       "evenements": [
         {
@@ -5775,7 +5791,7 @@
         },
         {
           "date": "2026-12-25",
-          "resume": "Le commerce de détail subit des restructurations majeures avec la fermeture définitive annoncée du BHV Marais et de son antenne de Parly 2, ainsi que la reprise de contrôle et le retrait de cote prévu pour Plesio (ex-Casino).",
+          "resume": "La revente en ligne des cadeaux de Noël se développe, reflétant les tensions sur le pouvoir d’achat des ménages français.",
           "liens": [
             {
               "titre": "Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
@@ -5791,6 +5807,11 @@
               "titre": "Vers un retrait de la cote de l'ex-Casino au printemps prochain: après un report de quelques jours, Plesio annonce la signature de l'accord sur sa restructuration financière",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/entreprises/la-dette-de-l-ex-casino-va-etre-reduite-de-plus-d-un-milliard-d-euros-apres-un-report-de-quelques-jours-plesio-annonce-la-signature-de-l-accord-sur-sa-restructuration-financiere_AD-202612240430.html"
+            },
+            {
+              "titre": "Plus d'un tiers des Français veulent utiliser cet argent pour payer leurs factures: la revente des cadeaux de Noël démarre, sur fond de pouvoir d’achat en berne",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/consommation/plus-d-un-tiers-des-francais-veulent-utiliser-cet-argent-pour-payer-leurs-factures-la-revente-des-cadeaux-de-noel-demarre-sur-fond-de-pouvoir-d-achat-en-berne_AD-202612250182.html"
             }
           ]
         }

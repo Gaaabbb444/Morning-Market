@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-25T12:29:51+01:00",
+  "mis_a_jour_le": "2026-12-25T16:47:48+01:00",
   "entrees": [
     {
       "d": "2026-12-25",
@@ -121,6 +121,15 @@
     },
     {
       "d": "2026-12-25",
+      "i": "52aecbdec7e6",
+      "t": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
+      "r": "L'économie chinoise, très dépendante des exportations, peine à stimuler sa consommation intérieure en raison du chômage des jeunes et de la crise immobilière.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-25",
       "i": "0906188ab5b1",
       "t": "La demande de liquidités en espèces bondit au Canada après une mise en garde contre une cyberattaque",
       "r": "Des Canadiens ont rencontré des problèmes pour retirer des espèces après une recommandation d'Ottawa de conserver du liquide face aux risques de cyberattaque.",
@@ -163,6 +172,15 @@
       "c": "desequilibres",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-25",
+      "i": "bee91549538d",
+      "t": "Plus d'un tiers des Français veulent utiliser cet argent pour payer leurs factures: la revente des cadeaux de Noël démarre, sur fond de pouvoir d’achat en berne",
+      "r": "La revente des cadeaux de Noël se développe sur internet, illustrant les tensions sur le pouvoir d'achat des ménages.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
     },
     {
       "d": "2026-12-25",
@@ -220,6 +238,15 @@
     },
     {
       "d": "2026-12-25",
+      "i": "147112c6fa4f",
+      "t": "Data centers : Orange signe avec Morrison pour accélérer ses investissements",
+      "r": "Orange s'associe au fonds Morrison à travers un investissement de 3 milliards d'euros pour développer cinq centres de données en France.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-25",
       "i": "a2359fb3619c",
       "t": "«Je joue la comédie et je le cède en cachette» : la revente de cadeaux de Noël séduit toujours plus de Français",
       "r": "La conjoncture économique pousse une part des Français à revendre leurs cadeaux de Noël pour soutenir leur pouvoir d'achat.",
@@ -234,6 +261,24 @@
       "r": "Plus d'un Français sur dix a déjà revendu un cadeau de Noël, selon une étude Ifop pour Leboncoin qui anticipe un afflux d'annonces.",
       "c": "epargne",
       "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-25",
+      "i": "1987b7a713ad",
+      "t": "Argent reçu à Noël : faut-il déclarer les cadeaux de ses proches aux impôts ?",
+      "r": "L'argent reçu à Noël peut constituer un présent d'usage ou une donation soumis à des règles d'exonération ou de déclaration fiscale spécifiques.",
+      "c": "epargne",
+      "s": "La Tribune",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-25",
+      "i": "a6b9bded5c06",
+      "t": "Vivre sa retraite au Portugal ou en Espagne : impôts, santé et démarches",
+      "r": "S'installer au Portugal ou en Espagne à la retraite implique de respecter des démarches particulières concernant la fiscalité, la santé et le versement des pensions.",
+      "c": "epargne",
+      "s": "Capital",
       "f": null
     },
     {
