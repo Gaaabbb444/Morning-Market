@@ -1,7 +1,196 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-25T16:47:48+01:00",
+  "mis_a_jour_le": "2026-12-26T11:56:38+01:00",
   "entrees": [
+    {
+      "d": "2026-12-26",
+      "i": "5f7ba79cfa63",
+      "t": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+      "r": "Selon le Centre for Research on Energy and Clean Air (CREA), les tensions autour de l'Iran, le blocage d'Ormuz et les frappes contre les installations russes ont alourdi la facture énergétique des importateurs de 680 milliards de dollars en 2026. L'Union européenne supporte un surcoût de 100 milliards de dollars, tandis que les États-Unis enregistrent un gain de 72 milliards.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "41df18337015",
+      "t": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+      "r": "Les ministres de l'Économie et des Comptes publics ont mandaté quatre économistes pour formuler des propositions afin de réduire le déficit public en vue de la présidentielle de 2027. Selon Bercy, l'objectif est d'inscrire les finances publiques au cœur du débat électoral, un enjeu jugé ignoré par la majorité des candidats.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "50f322732fbe",
+      "t": "La croissance slovène frôle les 4% en 2026: le petit pays de 2 millions d'habitants est sacré \"économie de l'année\" par The Economist tandis que la France dégringole de 23 places au classement",
+      "r": "The Economist classe la Slovénie en tête des 38 économies de l'OCDE en 2026, avec une croissance du PIB proche de 4 %, devant la Corée du Sud et le Portugal. Sur ce même classement, la France enregistre une baisse de 23 places pour s'établir au 34e rang.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "ecabf2f4caa9",
+      "t": "Lithium, cobalt, graphite… Face à la ruée sur les métaux critiques en Afrique, l’Europe reste à la traîne derrière la Chine et les États-Unis",
+      "r": "Les grandes puissances cherchent à sécuriser leurs approvisionnements en métaux critiques (lithium, cobalt, graphite) situés en Afrique. Selon les constats rapportés, la Chine devance l'Europe et les États-Unis en contrôlant l'ensemble de la chaîne, de l'exploration jusqu'au transport.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "bf43941b540f",
+      "t": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+      "r": "L'essor de l'intelligence artificielle générative bouscule le modèle publicitaire de Google, incitant l'entreprise à engager des investissements massifs dans cette technologie. Le groupe s'appuie sur une présence intégrée le long de la chaîne de valeur, incluant puces électroniques, centres de données et assistants virtuels.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "fbd4456e1cbb",
+      "t": "C'est \"le missile le plus recherché au monde\": le Patriot est devenu indispensable à la défense aérienne américaine et de l’OTAN, mais il faut désormais trois ans pour produire un seul intercepteur",
+      "r": "Fortement sollicités sur les fronts iranien et ukrainien, les stocks de missiles Patriot américains s'amenuisent, et leur reconstitution est ralentie par des contraintes industrielles.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "b21038f2038f",
+      "t": "Mylène Gaulard : « Je ne vois pas dans les pays émergents une résistance à l’hégémonie américaine »",
+      "r": "L'économiste Mylène Gaulard relativise la capacité des BRICS+, qui représentent 40 % de la population mondiale et 35 % du PIB global, à défier l'hégémonie américaine.",
+      "c": "mondialisation",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "90aff02431b9",
+      "t": "La Chine met en garde contre un chaos économique mondial en raison de la loi américaine sur les semi-conducteurs",
+      "r": "La Chine met en garde contre un risque de chaos économique mondial et une possible guerre commerciale liés à la législation américaine sur les puces électroniques.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "a8dc1e77cd5b",
+      "t": "Le pays avait été exclu il y a 7 ans: la Turquie serait prête à céder ses S-400 russes à l’Indonésie pour retrouver le programme F-35 américain",
+      "r": "La Turquie s'apprêterait à céder ses systèmes antiaériens russes S-400 à l'Indonésie afin de réintégrer le programme américain d'avions de combat F-35.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "879a9984f913",
+      "t": "Il risque de devoir patienter jusqu'à 2032 avant un changement à la tête de la Banque de France: Jean-Luc Mélenchon peut-il vraiment pousser le gouverneur de l'institution à quitter ses fonctions?",
+      "r": "Jean-Luc Mélenchon a affirmé vouloir pousser le gouverneur de la Banque de France vers le départ en cas d'élection, soulevant des questions sur la possibilité légale d'un tel acte.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "f016ba7cc205",
+      "t": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+      "r": "La hausse des prix de l'essence, consécutive au conflit en Iran, pèse sur les revenus des travailleurs et freine l'accès à l'emploi en augmentant le coût des déplacements.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "29b28f7b3d5d",
+      "t": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
+      "r": "En Argentine, le président Javier Milei défend son bilan économique en saluant le recul de l'inflation, malgré une hausse du chômage et des prix supérieurs aux prévisions.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "96d2e32e9f79",
+      "t": "Ukraine, Ormuz : « Rien n'est stabilisé, tout reste suspendu à chaque tension »",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "d7ea5b88b24b",
+      "t": "Le roi des truffes en chocolat est français : on visite son usine !",
+      "r": "L'entreprise française Chocmod s'impose comme le leader mondial des truffes en chocolat, commercialisant ses produits dans de nombreux pays à travers le monde.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "788c6ac47ca2",
+      "t": "L'heure de la revanche pour les crémants, Vouvray et autres \"pet nat\"? Le champagne perd du terrain et les effervescents moins chers en profitent",
+      "r": "Le marché des vins effervescents évolue avec le recul du champagne face aux crémants et au prosecco, favorisé par des prix plus accessibles en grande distribution.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "ed2f7a654792",
+      "t": "Base lunaire : la Nasa étend ses partenariats industriels",
+      "r": "La Nasa intensifie ses partenariats avec des acteurs industriels dans le cadre de son programme de base lunaire prévu pour 2030.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "ae49f37aa33b",
+      "t": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+      "r": "Un an après son lancement, le modèle de voiture électrique A390 d'Alpine fait l'objet d'une campagne de rappel en raison d'un risque d'incendie.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "24c36422b84b",
+      "t": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "r": "Les ETF synthétiques éligibles au PEA permettent aux épargnants d'investir sur les marchés internationaux tout en bénéficiant d'une fiscalité avantageuse et de performances proches des fonds classiques.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "db7c0af6c3a5",
+      "t": "Groupement forestier : faut-il investir dans la forêt ? La chronique de Jean-Jacques Manceau",
+      "r": "La chronique aborde la question de l'investissement dans les groupements forestiers, en détaillant ses avantages fiscaux et ses pièges pour les épargnants.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-26",
+      "i": "a7c245adb661",
+      "t": "PEA, ETF, analyse technique… Comment investir en Bourse efficacement ? Et quelles erreurs éviter à tout prix ?",
+      "r": "Un article pratique détaille les bonnes pratiques, les avantages des ETF et du PEA, ainsi que les erreurs à éviter pour investir en Bourse.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "3220ef14e84f",
+      "t": "Donation d'argent : comment bien utiliser la fenêtre de tir fiscale exceptionnelle de 2027 pour vos dons familiaux, même après 80 ans",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
     {
       "d": "2026-12-25",
       "i": "67fa07661c15",

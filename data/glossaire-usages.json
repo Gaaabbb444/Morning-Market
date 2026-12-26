@@ -1,7 +1,335 @@
 {
   "version_schema": 1,
   "notions": {
+    "choc-petrolier-choc-d-offre": [
+      {
+        "date": "2026-12-26",
+        "id": "5f7ba79cfa63",
+        "titre": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-14",
+        "id": "ea73e67e82ee",
+        "titre": "Le marché mondial du pétrole devrait redevenir excédentaire au dernier trimestre, selon l’Agence internationale de l’énergie",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "d31232220165",
+        "titre": "Sabotage, défaillances, événement exceptionnel : après la crise russe, l'Allemagne instaure une réserve stratégique de gaz",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-09",
+        "id": "8561e3cd574a",
+        "titre": "Arabie saoudite : le quartier financier de Riyad attaqué, la tour du géant pétrolier Aramco endommagée",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "fe2bd460e083",
+        "titre": "Oil price falls amid hope of a breakthrough to end Iran war",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "d139ede9e737",
+        "titre": "Oil price rises above $117 a barrel amid fears US will renew strikes on Iran",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-23",
+        "id": "f742c3911c35",
+        "titre": "Oil prices jump to five-month high as attacks threaten global supply",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-17",
+        "id": "7333fdccc97b",
+        "titre": "\"Un superpétrolier a heurté une mine\": l'Iran intensifie ses attaques dans le détroit d'Ormuz, alors que le baril de pétrole frôle à nouveau les 110 dollars",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "deficit-public-et-solde-primaire": [
+      {
+        "date": "2026-12-26",
+        "id": "41df18337015",
+        "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-18",
+        "id": "614140a4e6c6",
+        "titre": "La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-18",
+        "id": "da25ba868518",
+        "titre": "Budget 2027 : 5 % de déficit, c'est possible, mais pas gagné",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-16",
+        "id": "27632072c08b",
+        "titre": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-14",
+        "id": "85438ec1e74f",
+        "titre": "Les opérateurs et ministères mis à contribution, la surtaxe sur les grandes entreprises alourdie... Sébastien Lecornu lève le voile sur la version définitive du budget 2027",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "0f6a603d93b6",
+        "titre": "Budget 2027 : la valse des 49.3 se poursuit, le gouvernement engage désormais sa responsabilité sur la partie recettes du projet de loi de finances",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-10",
+        "id": "c6554b43141c",
+        "titre": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-07",
+        "id": "25218dd70799",
+        "titre": "« La France ne traverse pas une crise financière » : la Banque de France veut rassurer avant le budget",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-01",
+        "id": "2c1e25d45df0",
+        "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-30",
+        "id": "af7207861f0c",
+        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "9a0913e08056",
+        "titre": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-27",
+        "id": "0883a53f3a0e",
+        "titre": "Budget 2027 : le gouvernement contraint de réviser sa prévision de croissance",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-23",
+        "id": "13caff96d842",
+        "titre": "Budget : une règle d'or bientôt dans la Constitution française pour sortir de la spirale de la dette ?",
+        "source": "Toute l'Europe",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "3909a60cd5bb",
+        "titre": "Budget de la Sécu 2027 : pensions, mutuelles, cotisations, ce que le Sénat a modifié",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "6c823ffe9b7c",
+        "titre": "\"On a vu une forte hausse des écarts entre les taux d'emprunt\": la Commission européenne appelle la France et la Belgique à réduire leur déficit et leur dette",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-16",
+        "id": "8d7bffb176e0",
+        "titre": "Budget 2027 : le gouvernement face au casse-tête d’une cible de déficit à 5 % intenable ?",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "fbcdf8b1016f",
+        "titre": "Budget : la majorité sénatoriale veut diminuer le déficit de 6 milliards d'euros de plus",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-10",
+        "id": "1cf014e395d8",
+        "titre": "La Cour des comptes repart à la charge contre les niches fiscales",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-05",
+        "id": "fa30e66b169d",
+        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "18db03c9d05f",
+        "titre": "« Ils ne tiennent plus le manche » : le budget de Sébastien Lecornu s’enfonce dans l’impasse",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "72cc7fef130b",
+        "titre": "Budget : comment le gouvernement compte réduire de plus de 9 milliards d’euros le déficit de la Sécurité sociale",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-30",
+        "id": "5af0963a4958",
+        "titre": "Budget 2027 : les députés votent 28 milliards d’euros de dépenses supplémentaires",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-27",
+        "id": "36ad0562eb79",
+        "titre": "L'objectif de déficit public de 5% \"reste intangible\": David Amiel prévient que les 5 milliards d'euros pour répondre à la colère lycéenne devront \"être financés par des efforts supplémentaires\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-26",
+        "id": "c26fa3c4d999",
+        "titre": "La colère sociale fragilise encore davantage les perspectives économiques de la France",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "6d9f67eeb539",
+        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-20",
+        "id": "2f73fb7a1b50",
+        "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "croissance-economique": [
+      {
+        "date": "2026-12-26",
+        "id": "50f322732fbe",
+        "titre": "La croissance slovène frôle les 4% en 2026: le petit pays de 2 millions d'habitants est sacré \"économie de l'année\" par The Economist tandis que la France dégringole de 23 places au classement",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-25",
+        "id": "1bdbba5060ce",
+        "titre": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-17",
+        "id": "f997e23c2d48",
+        "titre": "Économie: \"La France est en difficulté et ça s'est aggravé en 2026\", note Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-04",
+        "id": "7d2558e8332c",
+        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "d2440c21253d",
+        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "5e9b39d83381",
+        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
+        "source": "INSEE",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "0bc9ad3e079d",
+        "titre": "L’économie française en panne dans une Europe qui tient le choc",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "3b6b643ddb19",
+        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-15",
+        "id": "f9a756ec99e2",
+        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-12",
+        "id": "6ba2e3320848",
+        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "beb98fa83f9b",
+        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "chaine-de-valeur-mondiale": [
+      {
+        "date": "2026-12-26",
+        "id": "ecabf2f4caa9",
+        "titre": "Lithium, cobalt, graphite… Face à la ruée sur les métaux critiques en Afrique, l’Europe reste à la traîne derrière la Chine et les États-Unis",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
       {
         "date": "2026-12-25",
         "id": "67fa07661c15",
@@ -69,6 +397,80 @@
         "date": "2026-11-01",
         "id": "274d3e22af88",
         "titre": "La stabilité économique mondiale à nouveau menacée par une possible escalade entre les Etats-Unis et l'Iran",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "investissement-fbcf": [
+      {
+        "date": "2026-12-26",
+        "id": "bf43941b540f",
+        "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-25",
+        "id": "387b4e730c98",
+        "titre": "Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "330db1a51284",
+        "titre": "Moins de gaz, plus d’électricité : Engie poursuit sa stratégie de cessions pour se désendetter et rééquilibrer son portefeuille",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "fd1c06c6dbc1",
+        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "e40b615f81e9",
+        "titre": "Airbus veut investir 900 millions dans une usine géante près de Toulouse pour verrouiller sa montée en cadence",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "transition-energetique": [
+      {
+        "date": "2026-12-26",
+        "id": "5f7ba79cfa63",
+        "titre": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "ba0f257e5d2e",
+        "titre": "« 50 sites les plus polluants » : comment l’industrie baisse ses émissions… en produisant moins",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "2dbdf75743ee",
+        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "830d33f39769",
+        "titre": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-19",
+        "id": "f40b2eda78ae",
+        "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
@@ -334,78 +736,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "croissance-economique": [
-      {
-        "date": "2026-12-25",
-        "id": "1bdbba5060ce",
-        "titre": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-17",
-        "id": "f997e23c2d48",
-        "titre": "Économie: \"La France est en difficulté et ça s'est aggravé en 2026\", note Mathieu Plane, directeur adjoint du département analyse et prévision de l'OFCE",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-04",
-        "id": "7d2558e8332c",
-        "titre": "Croissance, chômage, dette : le tableau noir de l’économie française dressé par l’OCDE",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "d2440c21253d",
-        "titre": "L'économie espagnole fait rêver toute l'Europe et pourtant les Espagnols n'en peuvent plus: comment expliquer cette colère sociale qui peut emporter le gouvernement socialiste",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "5e9b39d83381",
-        "titre": "En novembre 2026, le climat des affaires dans le commerce de détail et d’automobiles se dégrade de nouveau",
-        "source": "INSEE",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "0bc9ad3e079d",
-        "titre": "L’économie française en panne dans une Europe qui tient le choc",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "3b6b643ddb19",
-        "titre": "Prévisions économiques : la France devrait connaître la plus faible croissance de la zone euro en 2027",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-15",
-        "id": "f9a756ec99e2",
-        "titre": "Le lent déclin économique de la France face au reste de l’Europe",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-12",
-        "id": "6ba2e3320848",
-        "titre": "Moody’s prévoit seulement 0,2 % de croissance en France pour 2026",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "beb98fa83f9b",
-        "titre": "Électricité indisponible : Microsoft abandonne un mégaprojet d'IA au Royaume-Uni",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "deficit-structurel-et-deficit-conjoncturel": [
       {
         "date": "2026-12-25",
@@ -420,36 +750,6 @@
         "titre": "Budget 2027 adopté : Sébastien Lecornu échappe aux dernières motions de censure",
         "source": "Capital",
         "contexte": "Concept du jour"
-      }
-    ],
-    "investissement-fbcf": [
-      {
-        "date": "2026-12-25",
-        "id": "387b4e730c98",
-        "titre": "Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-15",
-        "id": "330db1a51284",
-        "titre": "Moins de gaz, plus d’électricité : Engie poursuit sa stratégie de cessions pour se désendetter et rééquilibrer son portefeuille",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "fd1c06c6dbc1",
-        "titre": "Mercedes-Benz suspend tout nouvel investissement en Allemagne et envisage de fermer des usines dans les pays s'il n'arrive pas y réduire ses coûts",
-        "source": "BFM Business",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-11",
-        "id": "e40b615f81e9",
-        "titre": "Airbus veut investir 900 millions dans une usine géante près de Toulouse pour verrouiller sa montée en cadence",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
       }
     ],
     "droits-de-douane": [
@@ -1257,183 +1557,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "deficit-public-et-solde-primaire": [
-      {
-        "date": "2026-12-18",
-        "id": "614140a4e6c6",
-        "titre": "La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-18",
-        "id": "da25ba868518",
-        "titre": "Budget 2027 : 5 % de déficit, c'est possible, mais pas gagné",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-16",
-        "id": "27632072c08b",
-        "titre": "Après le rejet de deux nouvelles motions de censure, le budget de l’État adopté en nouvelle lecture à l’Assemblée nationale",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-14",
-        "id": "85438ec1e74f",
-        "titre": "Les opérateurs et ministères mis à contribution, la surtaxe sur les grandes entreprises alourdie... Sébastien Lecornu lève le voile sur la version définitive du budget 2027",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "0f6a603d93b6",
-        "titre": "Budget 2027 : la valse des 49.3 se poursuit, le gouvernement engage désormais sa responsabilité sur la partie recettes du projet de loi de finances",
-        "source": "Toute l'Europe",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-10",
-        "id": "c6554b43141c",
-        "titre": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "25218dd70799",
-        "titre": "« La France ne traverse pas une crise financière » : la Banque de France veut rassurer avant le budget",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-01",
-        "id": "2c1e25d45df0",
-        "titre": "Budget 2027 : Sébastien Lecornu évoquera le 49.3 mercredi en Conseil des ministres",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-30",
-        "id": "af7207861f0c",
-        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-29",
-        "id": "9a0913e08056",
-        "titre": "La copie gouvernementale \"nous paraît absolument insoutenable\": le Sénat réduit de plusieurs milliards d'euros l'effort demandé aux collectivités locales dans le budget 2027",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-27",
-        "id": "0883a53f3a0e",
-        "titre": "Budget 2027 : le gouvernement contraint de réviser sa prévision de croissance",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-23",
-        "id": "13caff96d842",
-        "titre": "Budget : une règle d'or bientôt dans la Constitution française pour sortir de la spirale de la dette ?",
-        "source": "Toute l'Europe",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "3909a60cd5bb",
-        "titre": "Budget de la Sécu 2027 : pensions, mutuelles, cotisations, ce que le Sénat a modifié",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "6c823ffe9b7c",
-        "titre": "\"On a vu une forte hausse des écarts entre les taux d'emprunt\": la Commission européenne appelle la France et la Belgique à réduire leur déficit et leur dette",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-16",
-        "id": "8d7bffb176e0",
-        "titre": "Budget 2027 : le gouvernement face au casse-tête d’une cible de déficit à 5 % intenable ?",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "fbcdf8b1016f",
-        "titre": "Budget : la majorité sénatoriale veut diminuer le déficit de 6 milliards d'euros de plus",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-10",
-        "id": "1cf014e395d8",
-        "titre": "La Cour des comptes repart à la charge contre les niches fiscales",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-05",
-        "id": "fa30e66b169d",
-        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "18db03c9d05f",
-        "titre": "« Ils ne tiennent plus le manche » : le budget de Sébastien Lecornu s’enfonce dans l’impasse",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "72cc7fef130b",
-        "titre": "Budget : comment le gouvernement compte réduire de plus de 9 milliards d’euros le déficit de la Sécurité sociale",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-30",
-        "id": "5af0963a4958",
-        "titre": "Budget 2027 : les députés votent 28 milliards d’euros de dépenses supplémentaires",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-27",
-        "id": "36ad0562eb79",
-        "titre": "L'objectif de déficit public de 5% \"reste intangible\": David Amiel prévient que les 5 milliards d'euros pour répondre à la colère lycéenne devront \"être financés par des efforts supplémentaires\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-26",
-        "id": "c26fa3c4d999",
-        "titre": "La colère sociale fragilise encore davantage les perspectives économiques de la France",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "6d9f67eeb539",
-        "titre": "Budget de la Sécu 2027 : la Cour des comptes juge «fragile» l’objectif de 12,7 milliards d'euros de déficit",
-        "source": "Capital",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-10-20",
-        "id": "2f73fb7a1b50",
-        "titre": "Budget 2027 : l’Assemblée nationale multiplie les cadeaux fiscaux non chiffrés",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "regionalisation": [
       {
         "date": "2026-12-17",
@@ -1544,36 +1667,6 @@
         "id": "29949a4e1ec4",
         "titre": "Panne mondiale d'Outlook : Microsoft annonce la fin de l'incident",
         "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "transition-energetique": [
-      {
-        "date": "2026-12-15",
-        "id": "ba0f257e5d2e",
-        "titre": "« 50 sites les plus polluants » : comment l’industrie baisse ses émissions… en produisant moins",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-03",
-        "id": "2dbdf75743ee",
-        "titre": "Nucléaire : Emmanuel Macron va annoncer huit nouveaux réacteurs EPR, ce que l'on sait",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-29",
-        "id": "830d33f39769",
-        "titre": "Le pays n'a construit que 10% des lignes électriques dont il aura besoin: l'IA fait exploser la consommation, mais les États-Unis n'ont pas assez de lignes à haute tension",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-19",
-        "id": "f40b2eda78ae",
-        "titre": "Blocage d'Ormuz : comment cette crise historique a instauré un nouvel ordre énergétique mondial",
-        "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -2464,57 +2557,6 @@
         "id": "d490ac203a58",
         "titre": "Les Européens face au mur du financement de l’IA",
         "source": "L'Opinion",
-        "contexte": "Concept du jour"
-      }
-    ],
-    "choc-petrolier-choc-d-offre": [
-      {
-        "date": "2026-11-14",
-        "id": "ea73e67e82ee",
-        "titre": "Le marché mondial du pétrole devrait redevenir excédentaire au dernier trimestre, selon l’Agence internationale de l’énergie",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-12",
-        "id": "d31232220165",
-        "titre": "Sabotage, défaillances, événement exceptionnel : après la crise russe, l'Allemagne instaure une réserve stratégique de gaz",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-09",
-        "id": "8561e3cd574a",
-        "titre": "Arabie saoudite : le quartier financier de Riyad attaqué, la tour du géant pétrolier Aramco endommagée",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "fe2bd460e083",
-        "titre": "Oil price falls amid hope of a breakthrough to end Iran war",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "d139ede9e737",
-        "titre": "Oil price rises above $117 a barrel amid fears US will renew strikes on Iran",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-23",
-        "id": "f742c3911c35",
-        "titre": "Oil prices jump to five-month high as attacks threaten global supply",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-17",
-        "id": "7333fdccc97b",
-        "titre": "\"Un superpétrolier a heurté une mine\": l'Iran intensifie ses attaques dans le détroit d'Ormuz, alors que le baril de pétrole frôle à nouveau les 110 dollars",
-        "source": "BFM Business",
         "contexte": "Concept du jour"
       }
     ],

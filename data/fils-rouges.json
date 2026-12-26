@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-25T16:49:57+01:00",
+  "mis_a_jour_le": "2026-12-26T11:56:59+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1955,8 +1955,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "Les prix des carburants restent autour de 2 €/litre grâce à la baisse des cours mondiaux et à la libération des stocks stratégiques. Le gouvernement a prolongé le soutien tarifaire jusqu’en février sans puiser de nouvelles réserves. Un incident maritime près d’Oman a rappelé les risques géopolitiques, et l’Iran a déclaré avoir aidé des navires chinois à franchir le détroit d’Ormuz malgré le blocus américain, ce qui pourrait accentuer les tensions dans la région. L’Agence internationale de l’énergie continue d’envisager un redressement de l’offre mondiale de brut pour 2027.",
-      "ou_en_est_on_maj_le": "2026-12-25",
+      "ou_en_est_on": "La facture énergétique mondiale a atteint 680 milliards de dollars en 2026 en raison des tensions géopolitiques autour de l'Iran et du détroit d'Ormuz. Cette situation pèse directement sur le pouvoir d'achat des travailleurs, dont les frais de déplacement domicile-travail rognent les revenus, tandis que le gouvernement maintient des dispositifs de soutien tarifaire face à des cours du brut sous surveillance.",
+      "ou_en_est_on_maj_le": "2026-12-26",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2516,6 +2516,22 @@
               "titre": "\"Nous partageons avec la Chine des intérêts, des amis et des ennemis communs\": l'Iran affirme avoir facilité le passage de navires chinois dans le détroit d'Ormuz malgré le blocus américain",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/international/nous-partageons-avec-la-chine-des-interets-des-amis-et-des-ennemis-communs-l-iran-affirme-avoir-facilite-le-passage-de-navires-chinois-dans-le-detroit-d-ormuz-malgre-le-blocus-americain_AD-202612250188.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "resume": "Les tensions géopolitiques autour de l'Iran et la fermeture du détroit d'Ormuz ont alourdi la facture énergétique mondiale de 680 milliards de dollars en 2026 pour les pays importateurs, pesant lourdement sur les coûts de transport des travailleurs.",
+          "liens": [
+            {
+              "titre": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/international/l-europe-paie-100-milliards-de-dollars-de-plus-les-etats-unis-en-gagnent-72-les-tensions-geopolitiques-font-exploser-la-facture-energetique-mondiale-a-680-milliards-de-dollars-en-2026_AV-202612260071.html"
+            },
+            {
+              "titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
             }
           ]
         }
@@ -3740,6 +3756,17 @@
               "titre": "OPINION. « La santé est une affaire d'État : que la présidentielle la traite comme telle ! »",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "resume": "À l'approche de la présidentielle de 2027, Bercy missionne quatre économistes pour formuler des propositions concrètes visant à réduire le déficit public.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
             }
           ]
         }
