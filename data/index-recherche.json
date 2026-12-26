@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-26T11:56:38+01:00",
+  "mis_a_jour_le": "2026-12-26T15:57:04+01:00",
   "entrees": [
     {
       "d": "2026-12-26",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-26",
+      "i": "7438f3471410",
+      "t": "Brie, camembert, gorgonzola, parmesan… La France et l’Italie sous la menace du «Farm bill» de Donald Trump",
+      "r": "La loi agricole américaine promulguée avant Noël et dotée de 1400 milliards de dollars menace les indications géographiques européennes, perçue comme une concurrence déloyale.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
       "i": "879a9984f913",
       "t": "Il risque de devoir patienter jusqu'à 2032 avant un changement à la tête de la Banque de France: Jean-Luc Mélenchon peut-il vraiment pousser le gouverneur de l'institution à quitter ses fonctions?",
       "r": "Jean-Luc Mélenchon a affirmé vouloir pousser le gouverneur de la Banque de France vers le départ en cas d'élection, soulevant des questions sur la possibilité légale d'un tel acte.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-26",
+      "i": "09852b85c5f7",
+      "t": "C'est un record historique: la Chine en passe d'atteindre 300 milliards de dollars de recettes fiscales sur le revenu, après une vaste offensive contre les grandes fortunes et les cryptomonnaies",
+      "r": "La Chine s'apprête à atteindre 298 milliards de dollars de recettes fiscales sur le revenu, soutenue par un durcissement des contrôles ciblant les grandes fortunes.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-26",
       "i": "d7ea5b88b24b",
       "t": "Le roi des truffes en chocolat est français : on visite son usine !",
       "r": "L'entreprise française Chocmod s'impose comme le leader mondial des truffes en chocolat, commercialisant ses produits dans de nombreux pays à travers le monde.",
@@ -154,6 +172,15 @@
       "c": "entreprises",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-26",
+      "i": "9f9387230d6d",
+      "t": "\"Irrespectueux\", \"sensation de harcèlement\" et \"ton pas naturel\": des salariés désabusés face à l'usage croissant de l'IA par leurs managers",
+      "r": "En France, 55 % des managers utilisent l'intelligence artificielle au moins une fois par semaine, selon une étude de l'Apec.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-12-26",

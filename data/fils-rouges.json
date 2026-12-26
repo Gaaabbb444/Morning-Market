@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-26T11:56:59+01:00",
+  "mis_a_jour_le": "2026-12-26T16:01:11+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -5855,8 +5855,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l’intelligence artificielle connaît une forte expansion et attire des investissements français. Face aux géants américains OpenAI et Anthropic, l’Europe renforce sa recherche avec la création d’équipes dédiées chez Mistral. Anthropic signale que ses agents autonomes écrivent du code et gèrent des tâches, soulevant des questions de gouvernance et de contrôle humain. Les enjeux de régulation, de souveraineté et de maîtrise technologique restent centraux.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "Le secteur de l’intelligence artificielle poursuit son expansion en France, attirant des investissements et renforçant la recherche, comme le montre la création d’équipes dédiées chez Mistral. Les géants américains Anthropic et OpenAI continuent de développer des systèmes autonomes capables d’écrire du code, soulevant des questions de gouvernance. Une étude de l’Apec indique que 55 % des managers français recourent à l’IA au moins une fois par semaine pour générer des idées, rédiger des rapports ou analyser des données. Ces usages répandus accentuent les enjeux de régulation, de souveraineté et de contrôle humain sur les technologies émergentes.",
+      "ou_en_est_on_maj_le": "2026-12-26",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -7090,6 +7090,17 @@
               "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "resume": "Une étude de l'Apec révèle que 55 % des managers français utilisent l’intelligence artificielle au moins une fois par semaine pour diverses tâches professionnelles.",
+          "liens": [
+            {
+              "titre": "\"Irrespectueux\", \"sensation de harcèlement\" et \"ton pas naturel\": des salariés désabusés face à l'usage croissant de l'IA par leurs managers",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/emploi/vie-de-bureau/irrespectueux-sensation-de-harcelement-et-ton-pas-naturel-des-salaries-desabuses-face-a-l-usage-croissant-de-l-ia-par-leurs-managers_AD-202612260149.html"
             }
           ]
         }
