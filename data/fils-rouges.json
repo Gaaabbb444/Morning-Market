@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-27T12:11:10+01:00",
+  "mis_a_jour_le": "2026-12-27T16:28:54+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 fait l'objet de contestations et de recours devant le Conseil constitutionnel, notamment sur des mesures fiscales et l'indexation des retraites. Pour faire face aux exigences de maîtrise des comptes publics, le gouvernement s'oriente vers un nouvel emprunt record de 340 milliards d'euros, tandis que l'opposition critique sévèrement les choix budgétaires retenus.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "Le budget 2027 a été adopté à l'issue d'âpres tractations politiques, maintenant la cible gouvernementale d'un déficit ramené à 5 % du PIB. Alors que l'effort de redressement des comptes est salué par certains économistes comme Xavier Ragot, le texte continue de faire l'objet de contestations et de recours devant le Conseil constitutionnel. L'État prévoit toujours un programme d'emprunt record de 340 milliards d'euros pour couvrir ses besoins de financement face aux critiques persistantes de l'opposition.",
+      "ou_en_est_on_maj_le": "2026-12-27",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1422,6 +1422,22 @@
               "titre": "Impôt 2027 : ce que le budget final change pour trois foyers types",
               "source": "Capital",
               "url": "https://www.capital.fr/votre-argent/impot-2027-ce-que-le-budget-final-change-pour-trois-foyers-types-1532866"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "resume": "Le gouvernement a maintenu son objectif de réduction du déficit à 5 % lors de l'adoption du budget 2027, un effort de redressement des comptes publics jugé significatif par l'économiste Xavier Ragot.",
+          "liens": [
+            {
+              "titre": "Les coulisses d’une adoption au forceps d'un Budget 2027 qui ne satisfait personne",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/politique/les-coulisses-dune-adoption-au-forceps-dun-budget-2027-qui-ne-satisfait-personne"
+            },
+            {
+              "titre": "Xavier Ragot : « Dans le contexte politique actuel, l’effort porté par ce budget est plutôt une bonne surprise »",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/xavier-ragot-dans-le-contexte-politique-actuel-leffort-porte-par-ce-budget-est-plutot-une-bonne-surprise"
             }
           ]
         }
@@ -7360,6 +7376,17 @@
               "titre": "La mauvaise surprise qui attend certains retraités en janvier 2027, deux ans après la revalorisation de leur pension",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/social/la-mauvaise-surprise-qui-attend-certains-retraites-en-janvier-2027-deux-ans-apres-la-revalorisation-de-leur-pension-20261219"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "resume": "Le régime de retraite complémentaire Agirc-Arrco prévoit pour 2027 une révision de son barème pour les versements sous forme de capital unique ou de paiement annuel.",
+          "liens": [
+            {
+              "titre": "Versement unique Agirc-Arrco : seuils, calcul et montants en 2027",
+              "source": "Capital",
+              "url": "https://www.capital.fr/votre-retraite/versement-unique-agirc-arrco-seuils-calcul-et-montants-en-2027-1532881"
             }
           ]
         }

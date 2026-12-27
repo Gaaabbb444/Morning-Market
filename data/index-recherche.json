@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-27T12:06:59+01:00",
+  "mis_a_jour_le": "2026-12-27T16:24:49+01:00",
   "entrees": [
     {
       "d": "2026-12-27",
@@ -76,12 +76,30 @@
     },
     {
       "d": "2026-12-27",
+      "i": "bca857b2061f",
+      "t": "Pour stimuler son économie, la Corée du nord mise sur les sports d'hiver",
+      "r": "La Corée du Nord inaugure une station de ski pour attirer les touristes russes et chinois afin de diversifier ses sources de revenus.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
       "i": "221722d93fde",
       "t": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
       "r": "Une banque suisse a identifié dix scénarios de nature à perturber les marchés financiers en 2027, dont une cyberattaque par IA contre une banque centrale.",
       "c": "finance",
       "s": "BFM Business",
       "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "a6c042652c55",
+      "t": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+      "r": "La Banque centrale européenne conseille de conserver 70 à 100 euros en espèces par personne face aux risques de cyberattaques sur les banques.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
     },
     {
       "d": "2026-12-27",
@@ -109,6 +127,24 @@
       "c": "desequilibres",
       "s": "franceinfo",
       "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "e76dffeb7acf",
+      "t": "Les coulisses d’une adoption au forceps d'un Budget 2027 qui ne satisfait personne",
+      "r": "Le gouvernement maintient son objectif de réduction du déficit à 5 % dans le cadre de l'adoption du budget 2027.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "c73d9f88e17c",
+      "t": "Xavier Ragot : « Dans le contexte politique actuel, l’effort porté par ce budget est plutôt une bonne surprise »",
+      "r": "L'économiste Xavier Ragot juge que la loi de finances 2027 présente un effort appréciable de redressement des comptes publics.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
     },
     {
       "d": "2026-12-27",
@@ -157,6 +193,15 @@
     },
     {
       "d": "2026-12-27",
+      "i": "b3d869fb5c2f",
+      "t": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+      "r": "La compagnie aérienne Korean Air a absorbé Asiana pour intégrer le top 20 mondial, en s'appuyant sur son hub de Séoul-Incheon.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
       "i": "5b44d2332425",
       "t": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
       "r": "Les parents d'un enfant handicapé pourront bénéficier d'un nouveau motif de déblocage anticipé de leur Plan d'épargne-retraite (PER).",
@@ -181,6 +226,15 @@
       "c": "epargne",
       "s": "Capital",
       "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "5f4b8ad64eb9",
+      "t": "Versement unique Agirc-Arrco : seuils, calcul et montants en 2027",
+      "r": "Le versement de la retraite complémentaire Agirc-Arrco peut prendre la forme d'un paiement annuel ou d'un capital unique dont le barème recule en 2027.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "retraites"
     },
     {
       "d": "2026-12-26",
