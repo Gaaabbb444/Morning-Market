@@ -1,0 +1,98 @@
+{
+  "version_schema": 1,
+  "type": "semaine",
+  "periode": "2026-W52",
+  "libelle": "Semaine du 21 décembre au 27 décembre 2026",
+  "du": "2026-12-21",
+  "au": "2026-12-27",
+  "genere_le": "2026-12-27T12:13:23+01:00",
+  "accroche": "Budget 2027 adopté, marchés obligataires vigilants, restrictions US sur puces, record d'émission de dette, fermeture du BHV",
+  "synthese": "La semaine a été marquée par l'adoption en urgence du budget 2027, suscitant des débats sur la suffisance des mesures d’austérité. Les marchés obligataires ont réagi en baissant les taux, mais restent prudents quant à la capacité de réduction du déficit. Stellantis a suspendu une partie de sa production, illustrant les tensions dans le secteur automobile européen. Aux États-Unis, le Congrès a limité les exportations de puces vers la Chine, déclenchant des réponses diplomatiques. Enfin, la France prévoit un programme record d’émission de dette pour 2027, reflétant les besoins de financement face aux déficits persistants.",
+  "faits_marquants": [
+    {
+      "date": "2026-12-21",
+      "titre": "Le budget 2027 à peine adopté, Bercy n’exclut pas de nouvelles économies dès le début de l’année",
+      "titre_fr": null,
+      "source": "Le Figaro",
+      "url": "https://www.lefigaro.fr/conjoncture/le-budget-2027-a-peine-adopte-bercy-n-exclut-pas-de-nouvelles-economies-des-le-debut-de-l-annee-20261220",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "c75e490b0964",
+      "a_retenir": "Le budget 2027 adopté via l'article 49.3 montre la contrainte budgétaire et les débats sur les économies futures."
+    },
+    {
+      "date": "2026-12-22",
+      "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "32956dbfb25f",
+      "a_retenir": "Les restrictions américaines sur l'exportation de puces vers la Chine illustrent les tensions technologiques et leurs impacts sur le commerce."
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+      "categorie": "desequilibres",
+      "fil_rouge": "dette-marches",
+      "article_id": "2cc34a44e73c",
+      "a_retenir": "Le programme record d'émission de dette de 340 milliards d'euros en 2027 indique la dépendance accrue aux marchés financiers."
+    },
+    {
+      "date": "2026-12-24",
+      "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "07b01d7bec9d",
+      "a_retenir": "La prolongation de la trêve tarifaire US‑Chine jusqu'en juillet vise à éviter des perturbations économiques majeures."
+    },
+    {
+      "date": "2026-12-27",
+      "titre": "REPORTAGE. \"C'est la chute totale, on est tous tristes\" : après 170 ans d'existence, le BHV vit ses dernières heures",
+      "titre_fr": null,
+      "source": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D",
+      "categorie": "entreprises",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "ac13ca3e4635",
+      "a_retenir": "La fermeture du BHV, symbole du secteur du commerce de détail, reflète les difficultés structurelles du retail français."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Adopté en urgence, le budget 2027 suscite des discussions sur de nouvelles économies dès 2028."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "Les marchés offrent un répit après le budget, mais restent vigilants sur la confiance et le coût de la dette."
+    },
+    {
+      "id": "automobile-europe-chine",
+      "evolution": "Stellantis suspend 40 % de ses usines, soulignant les défis de l'industrie automobile européenne face à la concurrence chinoise."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "Multiples articles montrent une conjoncture française tendue : chômage partiel, fermeture de magasins, pression sur le déficit."
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "Une recrudescence de cyberattaques dopées à l'IA alerte les marchés financiers et les infrastructures numériques."
+    },
+    {
+      "id": "choc-petrolier-ormuz",
+      "evolution": "Les tensions géopolitiques autour d'Ormuz ont fait exploser la facture énergétique mondiale, impactant l'Europe et l'Asie."
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "Bercy mandate des économistes pour proposer des mesures de réduction du déficit en vue de l'élection présidentielle de 2027."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-26T16:01:11+01:00",
+  "mis_a_jour_le": "2026-12-27T12:11:10+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -4428,6 +4428,17 @@
               "url": "https://www.latribune.fr/article/economie/agroconso/1087316036993/argent-recu-a-noel-faut-il-declarer-les-cadeaux-de-ses-proches-aux-impots"
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "resume": "Un nouveau motif de déblocage anticipé du Plan d'épargne-retraite (PER) est introduit pour les parents d'un enfant handicapé.",
+          "liens": [
+            {
+              "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -5841,6 +5852,22 @@
               "url": "https://www.bfmtv.com/economie/consommation/plus-d-un-tiers-des-francais-veulent-utiliser-cet-argent-pour-payer-leurs-factures-la-revente-des-cadeaux-de-noel-demarre-sur-fond-de-pouvoir-d-achat-en-berne_AD-202612250182.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-27",
+          "resume": "Le grand magasin du BHV à Paris ferme définitivement ses portes après 170 ans d'existence.",
+          "liens": [
+            {
+              "titre": "REPORTAGE. \"C'est la chute totale, on est tous tristes\" : après 170 ans d'existence, le BHV vit ses dernières heures",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/commerce/reportage-c-est-la-chute-totale-on-est-tous-tristes-apres-170-ans-d-existence-le-bhv-vit-ses-dernieres-heures_8345768.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre"
+            }
+          ]
         }
       ]
     },
@@ -7101,6 +7128,22 @@
               "titre": "\"Irrespectueux\", \"sensation de harcèlement\" et \"ton pas naturel\": des salariés désabusés face à l'usage croissant de l'IA par leurs managers",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/emploi/vie-de-bureau/irrespectueux-sensation-de-harcelement-et-ton-pas-naturel-des-salaries-desabuses-face-a-l-usage-croissant-de-l-ia-par-leurs-managers_AD-202612260149.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "resume": "Plusieurs institutions et entreprises, notamment dans le secteur bancaire, font face à des cyberattaques inédites dopées à l'intelligence artificielle pendant les fêtes.",
+          "liens": [
+            {
+              "titre": "« Les systèmes ne sont pas dimensionnés pour faire face à une telle vague d’attaques » : Un Noël historique sous le feu des cyberattaques dopées à l’IA",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/la-tribune-dimanche/societe/5166113415079/vu-que-c-est-une-ia-debridee-elle-va-tester-tous-les-types-d-attaque-pour-arriver-a-ses-fins-un-noel-historique-sous-le-feu-des-cyberattaques"
+            },
+            {
+              "titre": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html"
             }
           ]
         }

@@ -1,7 +1,187 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-26T15:57:04+01:00",
+  "mis_a_jour_le": "2026-12-27T12:06:59+01:00",
   "entrees": [
+    {
+      "d": "2026-12-27",
+      "i": "ac13ca3e4635",
+      "t": "REPORTAGE. \"C'est la chute totale, on est tous tristes\" : après 170 ans d'existence, le BHV vit ses dernières heures",
+      "r": "Le Bazar de l'Hôtel de Ville (BHV) à Paris ferme définitivement ses portes après 170 ans d'existence suite à une absence d'offre de reprise satisfaisante, menant à sa liquidation judiciaire.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "983db8160b26",
+      "t": "Brie de Meaux, jambon de la Forêt-Noire... Pourquoi les AOP européennes sont visées par une loi américaine ?",
+      "r": "Une loi agricole promulguée aux États-Unis autorise les producteurs locaux à utiliser des dénominations alimentaires traditionnelles européennes, menaçant la protection internationale de ces appellations.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "6fd8a2e1204f",
+      "t": "« Les systèmes ne sont pas dimensionnés pour faire face à une telle vague d’attaques » : Un Noël historique sous le feu des cyberattaques dopées à l’IA",
+      "r": "De multiples institutions et entreprises, notamment dans le secteur bancaire, ont fait face à une vague d'attaques informatiques dopées à l'intelligence artificielle durant les fêtes de fin d'année.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "b7ec419e5ff0",
+      "t": "Puces et IA : le Japon pris en étau entre Washington et Pékin",
+      "r": "L'adoption par le Congrès américain de nouvelles restrictions sur les puces et l'intelligence artificielle place le Japon en porte-à-faux entre les États-Unis et la Chine.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "3ad9f823ac61",
+      "t": "La Bulgarie championne de la Bourse en 2026",
+      "r": "La Bourse de Sofia a enregistré une progression de 95 % sur l'année 2026, devenant la plus dynamique au monde, un succès lié à l'entrée du pays dans la zone euro mais tempéré par un faible volume de transactions.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "a6d0cef778a2",
+      "t": "Google face à l'IA : le piège dans lequel Kodak est tombé. La chronique de Frédéric Genta",
+      "r": "Les grandes entreprises disposent souvent d'innovations majeures sans pour autant réussir à en tirer le premier profit commercial.",
+      "c": "croissance",
+      "s": "Capital",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "c2abe69328d3",
+      "t": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
+      "r": "L'industrie chinoise du ski s'est développée rapidement en dix ans, devenant exportatrice d'équipements à bas coûts et inquiétant les acteurs européens du secteur.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "19bd258c9d44",
+      "t": "\"Ils n'auront jamais le goût qu'on a ici\" : les fromages américains porteront-ils bientôt les appellations françaises ?",
+      "r": "Une nouvelle législation et offensive commerciale de l'administration américaine suscitent l'inquiétude des fromagers français concernant l'utilisation d'appellations traditionnelles.",
+      "c": "mondialisation",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "221722d93fde",
+      "t": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
+      "r": "Une banque suisse a identifié dix scénarios de nature à perturber les marchés financiers en 2027, dont une cyberattaque par IA contre une banque centrale.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "329c4dcbad56",
+      "t": "Le grand épuisement du modèle social français",
+      "r": "Le modèle social français fait face à des difficultés de financement et à une gestion par la contrainte et la fiscalité.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "3d337d0c229b",
+      "t": "Quelles sont les opportunités pour les cadres du privé dans le secteur de la Défense ?",
+      "r": "L'Apec a analysé les offres d'emploi publiées sur son site entre 2022 et 2025 concernant les métiers de la Défense et de l'Armement pour les cadres.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "3822fcb63dbc",
+      "t": "Est-ce que l'intelligence artificielle va remplacer les métiers du numérique ?",
+      "r": "Les effets de l'intelligence artificielle se font sentir sur les métiers du numérique, sans pour autant conduire à la disparition de l'ensemble de la profession.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "61b7d8910b71",
+      "t": "Guerre en Ukraine : pourquoi l'Allemagne renâcle à contrôler la flotte fantôme russe",
+      "r": "L'exécutif allemand est divisé sur la mise en place de contrôles plus robustes concernant la flotte fantôme russe.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "5ae122b2cf02",
+      "t": "\"Des touche-à-tout, maîtres de rien\": un grand patron japonais doute de l'intérêt des robots humanoïdes (la Chine et Tesla veulent accélérer leur production dans les prochaines années)",
+      "r": "Le PDG de Kawasaki estime que les robots humanoïdes ne serviront pas dans la production de masse dans les prochaines années.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "37c328cf901e",
+      "t": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
+      "r": "Bilan de l'activité immobilière pour l'année 2026, incluant l'évolution des transactions, des prix et des conditions de crédit, ainsi que les perspectives pour 2027.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "7d4956bdef1b",
+      "t": "« Le nombre de déclarations sur le dernier mois est explosif » : les assureurs confrontés à une vague de sinistres cyber",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-27",
+      "i": "d187844a5ffc",
+      "t": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
+      "r": "Le maire de Paris Centre réagit à la fermeture définitive du grand magasin BHV à Paris.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "5b44d2332425",
+      "t": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+      "r": "Les parents d'un enfant handicapé pourront bénéficier d'un nouveau motif de déblocage anticipé de leur Plan d'épargne-retraite (PER).",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "66bb516eb712",
+      "t": "L'argent reçu à Noël doit-il faire l'objet d'une déclaration fiscale ?",
+      "r": "L'argent reçu à Noël sous forme de chèques, d'espèces ou de virements est soumis à des règles de déclaration fiscale différentes des donations classiques.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-27",
+      "i": "3a3f0cfb3dda",
+      "t": "Acheter de l'or : lingots, Napoléon, frais et fiscalité à la revente",
+      "r": "L'achat et la revente d'or (lingots, lingotins, pièces comme le Napoléon) impliquent de prendre en compte les prix, les commissions et la fiscalité applicable.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-26",
       "i": "5f7ba79cfa63",
