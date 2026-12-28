@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-28T13:58:47+01:00",
+  "mis_a_jour_le": "2026-12-28T20:11:58+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 a été adopté à l'issue d'âpres tractations politiques, maintenant la cible gouvernementale d'un déficit ramené à 5 % du PIB. Alors que l'effort de redressement des comptes est salué par certains économistes comme Xavier Ragot, le texte continue de faire l'objet de contestations et de recours devant le Conseil constitutionnel. L'État prévoit toujours un programme d'emprunt record de 340 milliards d'euros pour couvrir ses besoins de financement face aux critiques persistantes de l'opposition.",
-      "ou_en_est_on_maj_le": "2026-12-27",
+      "ou_en_est_on": "Le budget 2027 fait l'objet d'un nombre record de onze saisines de la part de parlementaires, poussant le Conseil constitutionnel à se prononcer sur sa constitutionnalité. L'exécutif a par ailleurs mandaté quatre économistes pour formuler des propositions afin d'éviter une crise de la dette et l'effet boule de neige budgétaire. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre des mesures contestées comme la suppression de 900 postes à France Travail.",
+      "ou_en_est_on_maj_le": "2026-12-28",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1438,6 +1438,22 @@
               "titre": "Xavier Ragot : « Dans le contexte politique actuel, l’effort porté par ce budget est plutôt une bonne surprise »",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/xavier-ragot-dans-le-contexte-politique-actuel-leffort-porte-par-ce-budget-est-plutot-une-bonne-surprise"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "resume": "Le Conseil constitutionnel s'apprête à se prononcer sur les budgets de l'État et de la Sécurité sociale après un nombre record de saisines, tandis que le budget prévoit la suppression de 900 postes à France Travail.",
+          "liens": [
+            {
+              "titre": "Fiscalité sur les indemnités de licenciements, \"taxe lapin\"... Face à un nombre record de 11 saisines, le Conseil constitutionnel rendra son verdict mercredi",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html"
+            },
+            {
+              "titre": "Suppression de postes à France Travail : les salariés en colère",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

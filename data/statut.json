@@ -1,9 +1,9 @@
 {
   "version_schema": 1,
   "derniere_execution": {
-    "debut": "2026-12-28T13:56:43+01:00",
-    "fin": "2026-12-28T13:58:47+01:00",
-    "type": "matin",
+    "debut": "2026-12-28T20:09:46+01:00",
+    "fin": "2026-12-28T20:11:58+01:00",
+    "type": "fin-de-matinee",
     "resultat": "partiel"
   },
   "derniere_edition": "2026-12-28",
@@ -14,23 +14,23 @@
       "etat": "ok",
       "articles": 16,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "lemonde-argent",
       "nom": "Le Monde",
       "etat": "ok",
-      "articles": 2,
+      "articles": 1,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "figaro-eco",
       "nom": "Le Figaro",
       "etat": "ok",
-      "articles": 9,
+      "articles": 14,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "figaro-placement",
@@ -38,47 +38,47 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "franceinfo-eco",
       "nom": "franceinfo",
       "etat": "ok",
-      "articles": 13,
+      "articles": 12,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "lesechos",
       "nom": "Les Echos",
       "etat": "ok",
-      "articles": 41,
+      "articles": 63,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "latribune",
       "nom": "La Tribune",
       "etat": "ok",
-      "articles": 17,
+      "articles": 11,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "bfm-business",
       "nom": "BFM Business",
       "etat": "ok",
-      "articles": 10,
+      "articles": 9,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "capital",
       "nom": "Capital",
       "etat": "ok",
-      "articles": 4,
+      "articles": 3,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "alternatives-eco",
@@ -86,22 +86,22 @@
       "etat": "ok",
       "articles": 2,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "lopinion",
       "nom": "L'Opinion",
       "etat": "ok",
-      "articles": 24,
+      "articles": 26,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "toute-l-europe",
       "nom": "Toute l'Europe",
-      "etat": "vide",
+      "etat": "erreur",
       "articles": 0,
-      "message": "aucun article récent",
+      "message": "HTTPSConnectionPool(host='www.touteleurope.eu', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host=",
       "dernier_succes": "2026-12-28T13:56:52+01:00"
     },
     {
@@ -110,7 +110,7 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "insee",
@@ -118,7 +118,7 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "economie-gouv",
@@ -126,15 +126,15 @@
       "etat": "vide",
       "articles": 0,
       "message": "aucun article récent",
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "bbc-business",
       "nom": "BBC",
       "etat": "ok",
-      "articles": 10,
+      "articles": 7,
       "message": null,
-      "dernier_succes": "2026-12-28T13:56:52+01:00"
+      "dernier_succes": "2026-12-28T20:10:13+01:00"
     },
     {
       "id": "guardian-business",
@@ -150,84 +150,84 @@
       "id": "cac40",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:56:53+01:00",
+      "dernier_succes": "2026-12-28T20:10:13+01:00",
       "message": null
     },
     {
       "id": "eurostoxx50",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:56:53+01:00",
+      "dernier_succes": "2026-12-28T20:10:13+01:00",
       "message": null
     },
     {
       "id": "sp500",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:56:53+01:00",
+      "dernier_succes": "2026-12-28T20:10:14+01:00",
       "message": null
     },
     {
       "id": "brent",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:56:53+01:00",
+      "dernier_succes": "2026-12-28T20:10:14+01:00",
       "message": null
     },
     {
       "id": "or",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:56:53+01:00",
+      "dernier_succes": "2026-12-28T20:10:14+01:00",
       "message": null
     },
     {
       "id": "eur-usd",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:02+01:00",
+      "dernier_succes": "2026-12-28T20:10:25+01:00",
       "message": null
     },
     {
       "id": "taux-depot-bce",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:21+01:00",
+      "dernier_succes": "2026-12-28T20:10:39+01:00",
       "message": null
     },
     {
       "id": "taux-10-ans-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:26+01:00",
+      "dernier_succes": "2026-12-28T20:10:45+01:00",
       "message": null
     },
     {
       "id": "inflation-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:26+01:00",
+      "dernier_succes": "2026-12-28T20:10:45+01:00",
       "message": null
     },
     {
       "id": "inflation-zone-euro",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:27+01:00",
+      "dernier_succes": "2026-12-28T20:10:46+01:00",
       "message": null
     },
     {
       "id": "chomage-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:27+01:00",
+      "dernier_succes": "2026-12-28T20:10:46+01:00",
       "message": null
     },
     {
       "id": "pib-france",
       "etat": "ok",
       "source_utilisee": "principale",
-      "dernier_succes": "2026-12-28T13:57:28+01:00",
+      "dernier_succes": "2026-12-28T20:10:47+01:00",
       "message": null
     }
   ],
@@ -236,9 +236,9 @@
       "gemini",
       "groq"
     ],
-    "requetes": 15,
+    "requetes": 10,
     "requetes_par_modele": {
-      "gemini/gemini-3.5-flash-lite": 9,
+      "gemini/gemini-3.5-flash-lite": 4,
       "gemini/gemini-3.8-flash": 4,
       "groq/openai/gpt-oss-120b": 2
     },
@@ -256,13 +256,6 @@
         "modele": "gemini-3.8-flash",
         "nature": "erreur 503",
         "detail": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]"
-      },
-      {
-        "tache": "edition",
-        "fournisseur": "groq",
-        "modele": "openai/gpt-oss-120b",
-        "nature": "réponse refusée",
-        "detail": "essentiel invalide (3 phrases attendues)"
       },
       {
         "tache": "fils-rouges",
@@ -283,12 +276,12 @@
         "fournisseur": "groq",
         "modele": "openai/gpt-oss-120b",
         "nature": "erreur 413",
-        "detail": "{\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m55k726eekfsb21rp89p8mpg` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 9604,"
+        "detail": "{\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m55k726eekfsb21rp89p8mpg` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8301,"
       }
     ],
     "etapes": {
       "classement": "ia",
-      "top5": "ia",
+      "top5": "inchange",
       "concept": "ia",
       "citation_actu": "ia",
       "fils_rouges": "ia"

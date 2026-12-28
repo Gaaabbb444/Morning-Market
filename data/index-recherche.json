@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-28T13:58:21+01:00",
+  "mis_a_jour_le": "2026-12-28T20:11:45+01:00",
   "entrees": [
     {
       "d": "2026-12-28",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-28",
+      "i": "4b2ab1ab0bcb",
+      "t": "Nscale, CoreWeave, Nebius… Les néoclouds, premiers maillons faibles de la folle course à l'IA",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-28",
       "i": "741d710872db",
       "t": "\"De telles mesures nuisent aux autres sans profiter aux États-Unis eux-mêmes\": la Chine dénonce la loi américaine qui restreint les exportations de puces informatiques",
       "r": "Pékin critique la loi américaine restreignant les exportations de puces informatiques, estimant qu'elle nuit au commerce mondial et aux alliés des États-Unis.",
@@ -117,6 +126,15 @@
       "r": "Les liens commerciaux entre la France et Cuba se sont réduits ces dernières années, bien qu'un lien subsiste.",
       "c": "mondialisation",
       "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "e9e617e26d7d",
+      "t": "Cuba : la dernière guerre de Donald Trump",
+      "r": "Washington renforce son asphyxie économique sur Cuba afin d'exercer une pression militaire et politique pour faire plier le régime.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
       "f": null
     },
     {
@@ -157,6 +175,15 @@
     },
     {
       "d": "2026-12-28",
+      "i": "c52b24cce89b",
+      "t": "CAC 40 : TotalEnergies, Airbus… Le retour en force des champions industriels en 2026",
+      "r": "L'indice CAC 40 s'est transformé en 2026, marqué par le recul du secteur du luxe et le retour en force des fleurons industriels.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
       "i": "545cc37738d5",
       "t": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
       "r": "Plusieurs indicateurs, de la désindustrialisation à la dette record, soulignent les interrogations autour du modèle économique français.",
@@ -193,11 +220,29 @@
     },
     {
       "d": "2026-12-28",
+      "i": "5d7a0d9a9787",
+      "t": "Bercy mise sur des idées de l'étranger pour désamorcer la bombe budgétaire en 2027",
+      "r": "À l'approche de l'élection présidentielle, l'exécutif mandate quatre économistes pour éviter une crise de la dette et l'effet boule de neige budgétaire.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-28",
       "i": "d7cd7a13cbed",
       "t": "Perspectives européennes pour la France",
       "r": "La France dispose d'une fenêtre d'opportunité pour bâtir avec l'Allemagne une politique industrielle face à la concurrence chinoise.",
       "c": "ue",
       "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "d05ea5a22860",
+      "t": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
+      "r": "L'échec des négociations sur la préférence européenne et le moteur thermique soulève la question de l'avenir de l'industrie automobile dans l'UE.",
+      "c": "ue",
+      "s": "Le Monde",
       "f": null
     },
     {
@@ -238,6 +283,15 @@
     },
     {
       "d": "2026-12-28",
+      "i": "046ab04a2a63",
+      "t": "Cet indice qui relie une série de catastrophes en Europe à des actes de sabotage",
+      "r": "Les autorités attribuent à la Russie des explosions et incendies survenus dans des infrastructures industrielles en Europe.",
+      "c": "entreprises",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
       "i": "9462f3d53631",
       "t": "Comptes en Suisse, cryptoactifs non déclarés… Pourquoi le fisc ressuscite sa cellule de régularisation",
       "r": "Le fisc relance une cellule de régularisation pour les comptes en Suisse et cryptoactifs non déclarés, offrant des pénalités réduites.",
@@ -250,6 +304,15 @@
       "i": "9b041a1fbe1b",
       "t": "Banque ou courtier en ligne : lequel choisir pour investir en Bourse ?",
       "r": "Le choix d'un intermédiaire financier pour investir en Bourse, entre banque de réseau et courtier en ligne, influence fortement les frais de courtage payés par l'épargnant.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "74de38d1f043",
+      "t": "Bitcoin : faut-il vendre, garder ou racheter après 60% de chute ?",
+      "r": "Suite à une chute de 60% du bitcoin par rapport à son record, des experts conseillent les investisseurs sur la stratégie patrimoniale et fiscale à adopter.",
       "c": "epargne",
       "s": "Capital",
       "f": null
