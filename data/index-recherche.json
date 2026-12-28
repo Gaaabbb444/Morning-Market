@@ -1,7 +1,259 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-27T16:24:49+01:00",
+  "mis_a_jour_le": "2026-12-28T13:58:21+01:00",
   "entrees": [
+    {
+      "d": "2026-12-28",
+      "i": "437e0f1d3580",
+      "t": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+      "r": "À compter du 1er janvier, l'Union européenne arrêtera d'importer du gaz naturel liquéfié en provenance de Russie. Cette mesure entraînera une redistribution des flux vers l'Asie et pourrait perturber les marchés énergétiques.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "9eb2ebe5dde8",
+      "t": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+      "r": "Le fabricant chinois de robots Estun s'est installé dans des locaux vacants en Bade-Wurtemberg. En 2026, l'Allemagne devrait pour la première fois importer plus de machines industrielles de Chine qu'elle n'en exporte.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "5098a190a160",
+      "t": "Le prix du paracétamol \"Made in France\" sera revalorisé de 6 centimes: le gouvernement annonce que les premières boîtes de médicaments arriveront dès juillet dans les pharmacies",
+      "r": "Un accord a été conclu entre l'État, Seqens, Opella et Upsa pour garantir l'achat pendant cinq ans de paracétamol produit en France. Son prix sera revalorisé de 6 centimes pour les industriels, sans augmentation pour le patient.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "f3166c87aa07",
+      "t": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+      "r": "Le président américain Donald Trump a jugé extrêmement néfaste la loi restreignant les exportations de puces informatiques vers la Chine, choisissant de la laisser suivre son cours sans y apposer sa signature.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "9bdd9d53ffda",
+      "t": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
+      "r": "Le FMI a soldé son programme de prêts à l'Égypte en débloquant un dernier versement de 2,3 milliards de dollars. L'institution salue des progrès satisfaisants tout en soulignant la persistance de vulnérabilités structurelles.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "2079606d111a",
+      "t": "L’Europe n’a jamais produit autant d’armes depuis la guerre froide mais cela ne suffit toujours pas",
+      "r": "Malgré des financements disponibles, les entreprises européennes de la défense peinent à accélérer leur cadence de production.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "95bae84710c5",
+      "t": "« En matière d’IA, l’Europe a besoin de son moment Spoutnik »",
+      "r": "Un patron d'entreprise exhorte l'Union européenne à miser sur l'intelligence artificielle physique et chimique pour rester dans la course technologique.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "8dff23f4929f",
+      "t": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
+      "r": "Au Québec, le projet de devenir une puissance dans l'industrie des batteries électriques est fragilisé par des investissements ratés et le ralentissement de la demande mondiale.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "6573af77077a",
+      "t": "Dario Amodei personnalité de l’année du magazine \"Time\"",
+      "r": "Le magazine Time désigne Dario Amodei, acteur majeur de l'intelligence artificielle, comme personnalité de l'année.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "741d710872db",
+      "t": "\"De telles mesures nuisent aux autres sans profiter aux États-Unis eux-mêmes\": la Chine dénonce la loi américaine qui restreint les exportations de puces informatiques",
+      "r": "Pékin critique la loi américaine restreignant les exportations de puces informatiques, estimant qu'elle nuit au commerce mondial et aux alliés des États-Unis.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "5fb0a309ed8f",
+      "t": "Trump déclare qu'il ne signera pas le projet de loi imposant des limites strictes aux exportations de puces IA",
+      "r": "Donald Trump a indiqué qu'il ne signerait pas le projet de loi limitant les exportations de puces d'intelligence artificielle, tout en le laissant progresser.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "707556a2dfaa",
+      "t": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+      "r": "Le Farm Bill américain promulgué en décembre encourage l'exportation de produits fromagers utilisant des noms protégés en Europe.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "aa75f498215f",
+      "t": "Frappe américaine à Cuba : que pèsent les échanges commerciaux entre la France et l’île communiste ?",
+      "r": "Les liens commerciaux entre la France et Cuba se sont réduits ces dernières années, bien qu'un lien subsiste.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "71cfe96350ee",
+      "t": "Affaire Nvidia : ce qu'il faut savoir sur Megaspeed, la société qui va être inculpée à Singapour",
+      "r": "La firme singapourienne Megaspeed est inculpée pour des infractions financières et de corruption liées au détournement de puces Nvidia vers la Chine.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "2cf156731f9b",
+      "t": "Fêtes de fin d’année : les virements bancaires seront suspendus six jours, dont ceux du 1er au 3 janvier",
+      "r": "Les virements bancaires sont suspendus six jours en raison de la fermeture des systèmes européens de règlement des paiements.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "e770eb34a1c7",
+      "t": "Cuba : les marchés mondiaux ne répercutent pas le risque géopolitique, pour l'instant",
+      "r": "Les tensions géopolitiques à Cuba et sur les semi-conducteurs n'ont pas affecté l'appétit des investisseurs, dans un marché ralenti par les fêtes de fin d'année.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "87752569011e",
+      "t": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+      "r": "Les banques de réseau développent de nouvelles offres internationales pour réduire les frais sur les paiements et retraits en devises face aux banques en ligne.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "545cc37738d5",
+      "t": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+      "r": "Plusieurs indicateurs, de la désindustrialisation à la dette record, soulignent les interrogations autour du modèle économique français.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "5c7a2050e583",
+      "t": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+      "r": "Le projet du Rassemblement national concernant la retraite par capitalisation suscite des inquiétudes quant au financement des secteurs du logement et de la formation.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "d0be8c004d84",
+      "t": "La France produit moins d'un tiers des médicaments qu'elle consomme: la relocalisation est un chantier à plusieurs milliards d'euros dont les résultats ne sont visibles qu'à long terme",
+      "r": "Malgré les milliards mobilisés par l'État et les industriels, la relocalisation de la production de médicaments essentiels en France progresse lentement.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "ce5e2efb51f4",
+      "t": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
+      "r": "Le candidat libéral David Lisnard propose de s'inspirer du modèle canadien pour instaurer des quotas et réduire le nombre de titres de séjour en France.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "d7cd7a13cbed",
+      "t": "Perspectives européennes pour la France",
+      "r": "La France dispose d'une fenêtre d'opportunité pour bâtir avec l'Allemagne une politique industrielle face à la concurrence chinoise.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "1b996c822763",
+      "t": "Un pari industriel à 120 millions d'euros: fermée il y a près de 20 ans, l'usine iséroise de Seqens renaît pour concurrencer la Chine sur le paracétamol",
+      "r": "L'entreprise Seqens rouvre son usine iséroise grâce à un investissement de 120 millions d'euros pour produire du paracétamol et concurrencer la Chine.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "43f26018fca3",
+      "t": "Face à la concurrence chinoise, Toyota et Nissan envisagent un rapprochement, selon la presse japonaise",
+      "r": "Toyota et Nissan étudient un rapprochement pour renforcer leur compétitivité face à la concurrence chinoise, selon la presse japonaise.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "383aecdb2837",
+      "t": "INFO FRANCEINFO. D'ici à 2028, 80% du paracétamol vendu en France contiendra un principe actif français",
+      "r": "Les laboratoires UPSA et Opella s'engagent à acheter pendant cinq ans du paracétamol fabriqué en France pour garantir les débouchés de la production nationale.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "7d61e8872b26",
+      "t": "Paracétamol \"made in France\" : \"Il en va de notre souveraineté et de notre autonomie en termes sanitaires.\"",
+      "r": "La relocalisation de la production de paracétamol en France est présentée par une députée comme un enjeu de souveraineté sanitaire.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-28",
+      "i": "9462f3d53631",
+      "t": "Comptes en Suisse, cryptoactifs non déclarés… Pourquoi le fisc ressuscite sa cellule de régularisation",
+      "r": "Le fisc relance une cellule de régularisation pour les comptes en Suisse et cryptoactifs non déclarés, offrant des pénalités réduites.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-28",
+      "i": "9b041a1fbe1b",
+      "t": "Banque ou courtier en ligne : lequel choisir pour investir en Bourse ?",
+      "r": "Le choix d'un intermédiaire financier pour investir en Bourse, entre banque de réseau et courtier en ligne, influence fortement les frais de courtage payés par l'épargnant.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-27",
       "i": "ac13ca3e4635",

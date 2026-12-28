@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-27T16:28:54+01:00",
+  "mis_a_jour_le": "2026-12-28T13:58:47+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -3092,8 +3092,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "À l'approche de l'élection présidentielle de 2027, les candidats précisent leurs orientations économiques face à la rupture perçue du pacte fiscal et à l'accélération de la fuite des capitaux. Les débats s'organisent autour du pouvoir d'achat, du logement, de la dette, des retraites et de la nécessité de stimuler l'investissement dans l'éducation et l'innovation pour concilier justice sociale et efficacité économique.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "À l'approche de l'élection présidentielle de 2027, les candidats précisent leurs propositions économiques et sociétales, abordant des sujets tels que la régulation de l'immigration, la fiscalité, le pouvoir d'achat et les réformes des retraites. Les débats s'articulent autour de la maîtrise des finances publiques et de la transformation des modèles sociaux et productifs pour répondre aux défis de compétitivité.",
+      "ou_en_est_on_maj_le": "2026-12-28",
       "evenements": [
         {
           "date": "2026-10-20",
@@ -3785,6 +3785,22 @@
               "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "resume": "Le candidat libéral David Lisnard propose de s'inspirer du modèle canadien pour instaurer des quotas d'immigration, et le projet de retraite par capitalisation du Rassemblement national suscite des interrogations.",
+          "liens": [
+            {
+              "titre": "Immigration : comment fonctionne le «modèle canadien» dont David Lisnard veut s’inspirer pour la France ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/social/immigration-comment-fonctionne-le-modele-canadien-dont-david-lisnard-veut-s-inspirer-pour-la-france-20261228"
+            },
+            {
+              "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
+            }
+          ]
         }
       ]
     },
@@ -4469,8 +4485,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste marquée par de fortes restructurations sectorielles, notamment la fermeture du BHV et les difficultés de Stellantis. Le secteur du jouet affiche un bilan positif des achats pendant les fêtes, tandis que la revente en ligne des cadeaux de Noël se généralise, signe d’une pression sur le pouvoir d’achat des ménages. Ces dynamiques illustrent à la fois des opportunités pour certains commerces et des difficultés pour les ménages face à la conjoncture. Le contexte de restructurations se poursuit avec la sortie de cote prévue pour Plesio en 2027.",
-      "ou_en_est_on_maj_le": "2026-12-25",
+      "ou_en_est_on": "L'activité économique française reste marquée par des difficultés sectorielles illustrées par le placement en redressement judiciaire de la marque de jeans 1083 et la fermeture de sites industriels. Parallèlement, un accord entre l'État et des laboratoires pharmaceutiques relance la production locale de paracétamol dans l'Isère pour renforcer la souveraineté sanitaire. Les ménages font par ailleurs face à des tensions sur leur pouvoir d'achat, visibles notamment à travers le développement de la revente en ligne des cadeaux de Noël.",
+      "ou_en_est_on_maj_le": "2026-12-28",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5884,6 +5900,27 @@
               "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "resume": "Un accord finalisé entre l'État et plusieurs laboratoires garantit l'achat sur cinq ans de principe actif de paracétamol produit en France dans l'usine iséroise de Seqens, tandis que la marque de jeans 1083 est placée en redressement judiciaire.",
+          "liens": [
+            {
+              "titre": "Le prix du paracétamol \"Made in France\" sera revalorisé de 6 centimes: le gouvernement annonce que les premières boîtes de médicaments arriveront dès juillet dans les pharmacies",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/economie-social/le-prix-du-paracetamol-made-in-france-sera-revalorise-de-6-centimes-le-gouvernement-annonce-que-les-premieres-boites-de-medicaments-arriveront-des-juillet-dans-les-pharmacies_AD-202612280184.html"
+            },
+            {
+              "titre": "Un pari industriel à 120 millions d'euros: fermée il y a près de 20 ans, l'usine iséroise de Seqens renaît pour concurrencer la Chine sur le paracétamol",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/industries/un-pari-industriel-a-120-millions-d-euros-fermee-il-y-a-pres-de-20-ans-l-usine-iseroise-de-seqens-renait-pour-concurrencer-la-chine-sur-le-paracetamol_AV-202612280293.html"
+            },
+            {
+              "titre": "Les jeans 1083 en redressement judiciaire",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-les-jeans-1083-en-redressement-judiciaire_VN-202612280155.html"
+            }
+          ]
         }
       ]
     },
@@ -5898,8 +5935,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l’intelligence artificielle poursuit son expansion en France, attirant des investissements et renforçant la recherche, comme le montre la création d’équipes dédiées chez Mistral. Les géants américains Anthropic et OpenAI continuent de développer des systèmes autonomes capables d’écrire du code, soulevant des questions de gouvernance. Une étude de l’Apec indique que 55 % des managers français recourent à l’IA au moins une fois par semaine pour générer des idées, rédiger des rapports ou analyser des données. Ces usages répandus accentuent les enjeux de régulation, de souveraineté et de contrôle humain sur les technologies émergentes.",
-      "ou_en_est_on_maj_le": "2026-12-26",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle continue de susciter un intérêt mondial majeur, marqué par la désignation de Dario Amodei comme personnalité de l'année par le magazine Time. En France, la start-up Mistral AI a dû faire face à un incident de sécurité sur certains de ses environnements numériques, tandis que les usages professionnels de l'IA continuent de se diffuser largement au sein des entreprises.",
+      "ou_en_est_on_maj_le": "2026-12-28",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -7160,6 +7197,22 @@
               "titre": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "resume": "La start-up française Mistral AI a confirmé avoir subi un incident de sécurité affectant certains de ses environnements numériques, tandis que le magazine Time a désigné Dario Amodei comme personnalité de l'année.",
+          "liens": [
+            {
+              "titre": "Dario Amodei personnalité de l’année du magazine \"Time\"",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-radio/nouveau-monde/dario-amodei-personnalite-de-l-annee-du-magazine-time_8305218.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident"
             }
           ]
         }
