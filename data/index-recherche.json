@@ -1,7 +1,259 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-28T20:11:45+01:00",
+  "mis_a_jour_le": "2026-12-29T13:17:49+01:00",
   "entrees": [
+    {
+      "d": "2026-12-29",
+      "i": "bde7423469f3",
+      "t": "Crise à Cuba : le roi dollar se renforce encore sur les marchés",
+      "r": "Le dollar a terminé l’année 2026 au sommet, s’appréciant de près de 10 % face à l’euro, selon La Tribune.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "cca61c073c29",
+      "t": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+      "r": "Depuis 2025, le nombre de décès dépasse celui des naissances, créant une menace existentielle sur le financement de la protection sociale et du système de retraite.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "retraites"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "2e960c56eae4",
+      "t": "Atteindre le plein-emploi, le pari perdu du deuxième quinquennat Macron",
+      "r": "Quatre mois avant la fin du mandat, l’objectif de plein‑emploi, fixé lors de la réélection en 2022, apparaît inatteignable selon Alternatives Économiques.",
+      "c": "desequilibres",
+      "s": "Alternatives Économiques",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "18221fc6ecc5",
+      "t": "Face à la guerre commerciale de Donald Trump, comment la France résiste au choc",
+      "r": "Les exportations françaises vers les États-Unis sont restées quasiment stables en 2025, à 48,3 milliards d’euros, selon Business France.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "6afad9bf9897",
+      "t": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+      "r": "Le gel tarifaire des lignes Intercités Paris‑Clermont et Paris‑Toulouse en 2027 évite la transmission de la hausse de l’inflation estimée à 1,9 % aux usagers.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "bfb0ab3b8f70",
+      "t": "« Près de la moitié de l'énergie consommée par l'industrie française reste d'origine fossile, l'électrification doit s'accélérer en 2027 »",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "1b0108d4a67f",
+      "t": "L'économie circulaire décolle, mais pas partout",
+      "r": "L'économie circulaire suscite des espoirs pour l'emploi et l'écologie en réduisant la dépendance aux matières importées, malgré un taux de circularité perfectible.",
+      "c": "croissance",
+      "s": "Alternatives Économiques",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "b3381e6b20a0",
+      "t": "Productivité en berne, investissements faibles, croissance ralentie : la fin du « miracle » pour l'économie grecque",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "6a88cc060d4a",
+      "t": "Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "87f6726b97ee",
+      "t": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+      "r": "Confronté à la concurrence chinoise, le modèle économique allemand a connu en 2026 des remises en cause sur le libre-échange et l'endettement.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "cc0bcb9fea16",
+      "t": "Crise au Moyen-Orient : toutes les mesures de soutien économique",
+      "r": "Le ministère de l'Économie publie l'ensemble des mesures de soutien économique mises en place face à la crise au Moyen-Orient.",
+      "c": "mondialisation",
+      "s": "Ministère de l'Économie",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "c4adf9dccb36",
+      "t": "L’extrême droite brésilienne séduite par le « modèle Paraguayen » : ici, « c’est la loi de l’entrepreneur »",
+      "r": "Le système fiscal avantageux et la flexibilité du droit du travail au Paraguay attirent des entreprises brésiliennes, suscitant des débats politiques.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "c30bed34fb48",
+      "t": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+      "r": "Les autorités aéronautiques interdisent de survoler Cuba suite aux frappes américaines, perturbant le trafic aérien international dans les Caraïbes.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "5fb47b20a963",
+      "t": "Les renseignements sud-coréens estiment que la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026",
+      "r": "Selon les services de renseignement sud-coréens, la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "527fd5d4b675",
+      "t": "Qui sont les gagnants et les perdants du CAC 40 en 2026 ?",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "c6f9b34e02d4",
+      "t": "Bourse : l'Europe termine en fanfare une année compliquée",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "01f226f33fbd",
+      "t": "DPE : au 1er janvier, 470 000 logements vont (encore) gagner une lettre",
+      "r": "Le mode de calcul du DPE change au 1er janvier pour favoriser l'électricité, permettant à de nombreux logements de sortir du statut de passoire énergétique sans travaux.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "22d87a35444b",
+      "t": "Les secrets du miracle Jean Chrétien au Canada",
+      "r": "Au Canada, la politique de réduction drastique des dépenses publiques menée à partir de 1993 a permis de rétablir les comptes de l'État et la croissance.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "0deb66c61cb5",
+      "t": "Prix du gaz : une hausse de 4% attendue au 1er janvier, avant un possible répit",
+      "r": "Les prix du gaz devraient augmenter de 4 % au 1er janvier 2027 avant un possible répit favorisé par un hiver doux.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "ac0f7e67d447",
+      "t": "Successions en déshérence : l’impôt légitime plutôt que la ponction arbitraire",
+      "r": "Dans le budget 2027, le gouvernement a fixé à 40 % le prélèvement sur les avoirs sans héritier confiés à la Caisse des dépôts.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "129e6d9f7a3e",
+      "t": "Un conseil de la simplification pour les entreprises, chargé d'évaluer l'impact des nouvelles normes, sera mis en place en janvier",
+      "r": "Un conseil de la simplification, présidé par Véronique Louwagie et incluant Patrick Martin, sera mis en place en janvier pour évaluer l'impact des nouvelles normes.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "2df339e8173e",
+      "t": "IA : la Chine presse ses entreprises de se protéger contre les cyberattaques",
+      "r": "Le gouvernement chinois formule sept conseils pour renforcer la cybersécurité des entreprises après des vagues de piratages utilisant l'intelligence artificielle.",
+      "c": "entreprises",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-29",
+      "i": "12adb97b5f18",
+      "t": "Électricité : vingt ans après l’ouverture du marché, le bilan est loin de convaincre",
+      "r": "Vingt ans après l'ouverture du marché de l'électricité à la concurrence, l'émergence d'alternatives à EDF n'a apporté que de faibles bénéfices sur les prix.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "89805b337bad",
+      "t": "Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre",
+      "r": "Bercy annonce un vol de données suite à une intrusion sur le site de consultation du cadastre, entraînant l'interruption de la plateforme et des risques d'escroquerie.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "f1fd7d062229",
+      "t": "Taxe sur les logements vacants à Paris : ce que rapporte la mise en location",
+      "r": "La taxe sur les logements vacants à Paris sera multipliée par près de deux au 1er janvier 2027, incitant à la mise en location.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "4ae61f17c60a",
+      "t": "ETF : comment investir sans frais de courtage",
+      "r": "Plusieurs courtiers en ligne proposent des fonds indiciels cotés sans frais de courtage à l'achat, avec des conditions variables.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "db240ec60ab4",
+      "t": "Voitures électriques, rénovation énergétique : quels sont les investissements les plus rentables pour les Français",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "6030e1006cf5",
+      "t": "Investir dans l'immobilier avec 1 000 euros : ce que vaut le fonds Makers Fund",
+      "r": "Un nouveau fonds immobilier permet aux particuliers d'investir dans des biens haut de gamme dès 1 000 euros, malgré des frais et des contraintes de liquidité.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-28",
       "i": "437e0f1d3580",

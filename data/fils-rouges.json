@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-28T20:11:58+01:00",
+  "mis_a_jour_le": "2026-12-29T13:18:08+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 fait l'objet d'un nombre record de onze saisines de la part de parlementaires, poussant le Conseil constitutionnel à se prononcer sur sa constitutionnalité. L'exécutif a par ailleurs mandaté quatre économistes pour formuler des propositions afin d'éviter une crise de la dette et l'effet boule de neige budgétaire. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre des mesures contestées comme la suppression de 900 postes à France Travail.",
-      "ou_en_est_on_maj_le": "2026-12-28",
+      "ou_en_est_on": "Le budget 2027 fait l'objet d'un nombre record de onze saisines de la part de parlementaires, poussant le Conseil constitutionnel à se prononcer sur sa constitutionnalité. L'exécutif a par ailleurs mandaté quatre économistes pour formuler des propositions afin d'éviter une crise de la dette et l'effet boule de neige budgétaire. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre de nouvelles mesures telles qu'un prélèvement sur les avoirs en déshérence, la fin de la gestion de l'Assurance maladie des fonctionnaires par quatre mutuelles et l'évolution des aides au logement pour certains étudiants.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1454,6 +1454,32 @@
               "titre": "Suppression de postes à France Travail : les salariés en colère",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "Le budget 2027 intègre un prélèvement de 40 % sur les avoirs sans héritier confiés à la Caisse des dépôts, la fin de la gestion de l'Assurance maladie des fonctionnaires par les mutuelles, ainsi que des mesures modifiant les aides au logement pour certains étudiants et divers tarifs au 1er janvier.",
+          "liens": [
+            {
+              "titre": "Successions en déshérence : l’impôt légitime plutôt que la ponction arbitraire",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/successions-en-desherence-limpot-legitime-plutot-que-la-ponction-arbitraire"
+            },
+            {
+              "titre": "Retraites, gaz, DPE, Navigo, malus écologique… Ce qui change pour votre budget en janvier 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/retraites-gaz-dpe-navigo-malus-ecologique-ce-qui-change-pour-votre-budget-en-janvier-2027-20261229"
+            },
+            {
+              "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Sécurité sociale : la fonction publique réintègre l'Assurance maladie",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/securite-sociale-la-fonction-publique-reintegre-lassurance-maladie"
             }
           ]
         }
@@ -4501,8 +4527,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste marquée par des difficultés sectorielles illustrées par le placement en redressement judiciaire de la marque de jeans 1083 et la fermeture de sites industriels. Parallèlement, un accord entre l'État et des laboratoires pharmaceutiques relance la production locale de paracétamol dans l'Isère pour renforcer la souveraineté sanitaire. Les ménages font par ailleurs face à des tensions sur leur pouvoir d'achat, visibles notamment à travers le développement de la revente en ligne des cadeaux de Noël.",
-      "ou_en_est_on_maj_le": "2026-12-28",
+      "ou_en_est_on": "L'activité économique française reste marquée par des difficultés sectorielles et des tensions sur le pouvoir d'achat, tandis que l'objectif de plein-emploi visé depuis 2022 est jugé inatteignable à l'approche de la fin du quinquennat. En parallèle, un accord validé avec Seqens permet la création de nouveaux emplois industriels dans l'Isère pour relocaliser la production de paracétamol, malgré la persistance de défaillances d'entreprises.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -5937,6 +5963,22 @@
               "url": "https://www.bfmtv.com/economie/video-les-jeans-1083-en-redressement-judiciaire_VN-202612280155.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "L'objectif de plein-emploi s'avère inatteignable pour la fin du quinquennat, tandis que le fabricant Seqens annonce des créations d'emplois locaux suite à l'accord sur le paracétamol.",
+          "liens": [
+            {
+              "titre": "Atteindre le plein-emploi, le pari perdu du deuxième quinquennat Macron",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/atteindre-le-plein-emploi-le-pari-perdu-du-deuxieme-quinquennat-macron_29-12-2026"
+            },
+            {
+              "titre": "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/sante/medicament/tres-heureux-et-tres-fier-du-travail-accompli-se-felicite-le-dirigeant-du-fabricant-francais-du-principe-actif-apres-un-accord-signe-sur-le-paracetamol_8348357.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -5951,8 +5993,8 @@
         "entreprises",
         "ue"
       ],
-      "ou_en_est_on": "Le secteur de l'intelligence artificielle continue de susciter un intérêt mondial majeur, marqué par la désignation de Dario Amodei comme personnalité de l'année par le magazine Time. En France, la start-up Mistral AI a dû faire face à un incident de sécurité sur certains de ses environnements numériques, tandis que les usages professionnels de l'IA continuent de se diffuser largement au sein des entreprises.",
-      "ou_en_est_on_maj_le": "2026-12-28",
+      "ou_en_est_on": "Le secteur de l'intelligence artificielle continue de susciter un intérêt mondial majeur, confronté à des enjeux croissants de sécurité numérique comme l'illustrent les directives de Pékin face aux cyberattaques et l'incident de sécurité rencontré par Mistral AI. En France, les usages professionnels de l'IA continuent de se diffuser largement au sein des entreprises, tandis que les jeunes s'interrogent sur l'impact de l'automatisation sur les métiers.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -7231,6 +7273,17 @@
               "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/7313176356630/ia-victime-dune-cyberattaque-la-pepite-francaise-mistral-assure-avoir-maitrise-lincident"
             }
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "Le gouvernement chinois formule sept conseils pour renforcer la cybersécurité des entreprises après des vagues de piratages utilisant l'intelligence artificielle.",
+          "liens": [
+            {
+              "titre": "IA : la Chine presse ses entreprises de se protéger contre les cyberattaques",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques"
+            }
+          ]
         }
       ]
     },
@@ -7244,8 +7297,8 @@
         "desequilibres",
         "epargne"
       ],
-      "ou_en_est_on": "Au-delà des débats parlementaires sur le temps de travail et la capitalisation, la question de l'équité intergénérationnelle revient au premier plan. Plusieurs économistes et experts appellent à une réforme rapide du système de retraite et défendent l'éventualité d'une baisse des pensions pour ne pas pénaliser les jeunes générations. Ces prises de position alimentent les discussions sur la soutenabilité financière des régimes.",
-      "ou_en_est_on_maj_le": "2026-12-12",
+      "ou_en_est_on": "Au-delà des débats parlementaires sur le temps de travail et la capitalisation, la question de l'équité intergénérationnelle revient au premier plan dans un contexte marqué par un excédent des décès sur les naissances depuis 2025. Plusieurs économistes et experts appellent à une réforme rapide du système de retraite et défendent l'éventualité d'une baisse des pensions pour ne pas pénaliser les jeunes générations face au défi du vieillissement démographique.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -7456,6 +7509,17 @@
               "titre": "Versement unique Agirc-Arrco : seuils, calcul et montants en 2027",
               "source": "Capital",
               "url": "https://www.capital.fr/votre-retraite/versement-unique-agirc-arrco-seuils-calcul-et-montants-en-2027-1532881"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "Le vieillissement de la population et le déclin démographique font peser une menace sur le financement du système de protection sociale et des retraites.",
+          "liens": [
+            {
+              "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html"
             }
           ]
         }
