@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-29T13:17:49+01:00",
+  "mis_a_jour_le": "2026-12-29T17:36:34+01:00",
   "entrees": [
     {
       "d": "2026-12-29",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-29",
+      "i": "1c9b827df7be",
+      "t": "Mark Zuckerberg, Sam Altman, Elon Musk… Les patrons de la tech convoqués au Congrès américain sur la régulation de l’IA",
+      "r": "Les dirigeants de plusieurs grandes entreprises technologiques sont convoqués au Congrès américain pour une audition sur la régulation de l'intelligence artificielle.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-29",
       "i": "87f6726b97ee",
       "t": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
       "r": "Confronté à la concurrence chinoise, le modèle économique allemand a connu en 2026 des remises en cause sur le libre-échange et l'endettement.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-29",
+      "i": "8d046780e93f",
+      "t": "La fin du gaz russe en France, c’est maintenant",
+      "r": "Les sanctions internationales interdisent aux pays de l'Union européenne de s'approvisionner en gaz naturel liquéfié russe à partir du 1er janvier.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-29",
       "i": "5fb47b20a963",
       "t": "Les renseignements sud-coréens estiment que la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026",
       "r": "Selon les services de renseignement sud-coréens, la Corée du Nord a dérobé 6,5 milliards d'euros à des entreprises étrangères via des cyberattaques en 2026.",
@@ -144,6 +162,15 @@
       "r": "",
       "c": "finance",
       "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "b9dd8df14610",
+      "t": "17 000 dollars misés, 143 000 à la clé : des paris suspects sur la frappe américaine contre Cuba",
+      "r": "Des paris financiers suspects ont été repérés sur des comptes ayant misé sur une frappe américaine contre Cuba peu de temps avant l'attaque.",
+      "c": "finance",
+      "s": "L'Opinion",
       "f": null
     },
     {
@@ -184,6 +211,15 @@
     },
     {
       "d": "2026-12-29",
+      "i": "bd95a6616017",
+      "t": "Inflation : à quelles hausses de prix les Français doivent-ils s’attendre en 2027, selon les experts ?",
+      "r": "Plusieurs institutions s'accordent à anticiper une inflation plus marquée en France pour l'année 2027.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-29",
       "i": "129e6d9f7a3e",
       "t": "Un conseil de la simplification pour les entreprises, chargé d'évaluer l'impact des nouvelles normes, sera mis en place en janvier",
       "r": "Un conseil de la simplification, présidé par Véronique Louwagie et incluant Patrick Martin, sera mis en place en janvier pour évaluer l'impact des nouvelles normes.",
@@ -217,6 +253,15 @@
       "c": "entreprises",
       "s": "Le Figaro",
       "f": null
+    },
+    {
+      "d": "2026-12-29",
+      "i": "1ea9d0f38df6",
+      "t": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+      "r": "Malgré les investissements massifs requis par l'intelligence artificielle, Apple se positionne comme une valeur refuge très rentable sur les marchés financiers.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
     },
     {
       "d": "2026-12-29",

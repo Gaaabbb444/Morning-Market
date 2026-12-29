@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-29T13:18:08+01:00",
+  "mis_a_jour_le": "2026-12-29T17:37:01+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -2865,8 +2865,8 @@
         "mondialisation",
         "ue"
       ],
-      "ou_en_est_on": "Alors que l'UE a acté son 22e paquet de sanctions contre Moscou, les perspectives d'un cessez-le-feu temporaire pour les fêtes de fin d'année sont évoquées par Washington avec l'appui de Kiev, sans confirmation russe. En cas d'arrêt des combats, les besoins financiers pour sécuriser l'Ukraine sur dix ans atteindraient 900 milliards de dollars selon les estimations, ou moitié moins en cas d'adhésion à l'Otan. Le financement à long terme de l'aide demeure un enjeu central pour les alliés occidentaux.",
-      "ou_en_est_on_maj_le": "2026-12-12",
+      "ou_en_est_on": "Alors que l'UE a acté son 22e paquet de sanctions contre Moscou, les approvisionnements en gaz naturel liquéfié russe sont concernés par l'interdiction prenant effet le 1er janvier. Les perspectives d'un cessez-le-feu temporaire pour les fêtes de fin d'année sont évoquées par Washington avec l'appui de Kiev, sans confirmation russe. En cas d'arrêt des combats, les besoins financiers pour sécuriser l'Ukraine sur dix ans atteindraient 900 milliards de dollars selon les estimations, ou moitié moins en cas d'adhésion à l'Otan.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3120,6 +3120,17 @@
               "titre": "Toujours dans l'attente de F-35 américains, la Belgique transfère dix de ses avions de chasse F-16 vieillissants à l'Ukraine afin qu'elle \"dispose des moyens nécessaires pour se protéger\"",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/entreprises/defense/toujours-dans-l-attente-de-f-35-americains-la-belgique-transfere-dix-de-ses-avions-de-chasse-f-16-vieillissants-a-l-ukraine-afin-qu-elle-dispose-des-moyens-necessaires-pour-se-proteger_AD-202612240451.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "Les sanctions internationales interdisent aux pays de l'Union européenne de s'approvisionner en gaz naturel liquéfié russe à partir du 1er janvier.",
+          "liens": [
+            {
+              "titre": "La fin du gaz russe en France, c’est maintenant",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-la-fin-du-gaz-russe-en-france-c-est-maintenant_VN-202612290362.html"
             }
           ]
         }
@@ -3857,8 +3868,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Les négociations européennes sur le soutien au « Made in Europe » restent bloquées, sans consensus sur l’avenir de la filière automobile. Un accord franco‑allemand n’a pas permis de trancher les dérogations pour les moteurs thermiques à biocarburants. Parallèlement, Renault et Stellantis multiplient les collaborations avec des entreprises américaines et chinoises afin de combler leur retard en VE. Les dossiers industriels majeurs sont reportés au début de l’année prochaine.",
-      "ou_en_est_on_maj_le": "2026-12-24",
+      "ou_en_est_on": "Les négociations européennes sur le soutien au « Made in Europe » restent bloquées, sans consensus sur l'avenir de la filière automobile. Parallèlement, Stellantis s'associe au chinois Leapmotor pour assembler un SUV en Espagne afin de contourner les droits de douane, tandis que Huawei met en vente son usine alsacienne face aux menaces d'exclusion de l'UE. Les constructeurs multiplient ainsi les adaptations industrielles pour faire face aux barrières douanières et réglementaires.",
+      "ou_en_est_on_maj_le": "2026-12-29",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4080,6 +4091,22 @@
               "titre": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "resume": "Le constructeur Stellantis s'associe à la marque chinoise Leapmotor pour assembler un SUV électrique en Espagne, permettant de contourner les droits de douane européens, tandis que Huawei met en vente son usine en Alsace.",
+          "liens": [
+            {
+              "titre": "Comment les constructeurs automobiles chinois contournent les droits de douane européens en Espagne",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/comment-les-constructeurs-automobiles-chinois-contournent-les-droits-de-douane-europeens-en-espagne"
+            },
+            {
+              "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
             }
           ]
         }
