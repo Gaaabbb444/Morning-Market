@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-30T12:47:59+01:00",
+  "mis_a_jour_le": "2026-12-30T17:15:04+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le budget 2027 fait l'objet d'un nombre record de onze saisines de la part de parlementaires, poussant le Conseil constitutionnel à se prononcer sur sa constitutionnalité. L'exécutif a par ailleurs mandaté quatre économistes pour formuler des propositions afin d'éviter une crise de la dette et l'effet boule de neige budgétaire. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre de nouvelles mesures telles qu'un prélèvement sur les avoirs en déshérence, la fin de la gestion de l'Assurance maladie des fonctionnaires par quatre mutuelles et l'évolution des aides au logement pour certains étudiants.",
-      "ou_en_est_on_maj_le": "2026-12-29",
+      "ou_en_est_on": "Le Conseil constitutionnel s'apprête à se prononcer sur les budgets de l'État et de la Sécurité sociale après un nombre record de onze saisines. L'exécutif fait face aux critiques de l'agence de notation Fitch, qui s'inquiète du recours à des mesures temporaires insuffisantes pour endiguer durablement le déficit. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre diverses mesures d'ajustement budgétaire et de prélèvements spécifiques.",
+      "ou_en_est_on_maj_le": "2026-12-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1485,12 +1485,17 @@
         },
         {
           "date": "2026-12-30",
-          "resume": "Le Conseil constitutionnel doit examiner onze recours concernant le projet de budget 2027 avant sa promulgation de fin d'année.",
+          "resume": "L'agence de notation Fitch s'inquiète du budget 2027 en raison de mesures temporaires jugées insuffisantes pour enrayer durablement le déficit public de la France.",
           "liens": [
             {
               "titre": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "Pourquoi le budget 2027 ne rassure pas totalement Fitch",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/economie/pourquoi-le-budget-2027-ne-rassure-pas-totalement-fitch"
             }
           ]
         }
@@ -2876,8 +2881,8 @@
         "mondialisation",
         "ue"
       ],
-      "ou_en_est_on": "Alors que l'UE a acté son 22e paquet de sanctions contre Moscou, les approvisionnements en gaz naturel liquéfié russe sont concernés par l'interdiction prenant effet le 1er janvier. Les perspectives d'un cessez-le-feu temporaire pour les fêtes de fin d'année sont évoquées par Washington avec l'appui de Kiev, sans confirmation russe. En cas d'arrêt des combats, les besoins financiers pour sécuriser l'Ukraine sur dix ans atteindraient 900 milliards de dollars selon les estimations, ou moitié moins en cas d'adhésion à l'Otan.",
-      "ou_en_est_on_maj_le": "2026-12-29",
+      "ou_en_est_on": "Alors que l'UE a acté son 22e paquet de sanctions, incluant l'interdiction des approvisionnements en gaz naturel liquéfié russe à partir du 1er janvier, des trêves ponctuelles sont initiées entre l'Ukraine et la Russie, notamment un cessez-le-feu de 48 heures en attendant une pause du 6 au 8 janvier. En parallèle, les besoins financiers pour sécuriser l'Ukraine sur dix ans demeurent évalués à des centaines de milliards de dollars selon les scénarios de sortie de crise.",
+      "ou_en_est_on_maj_le": "2026-12-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -3142,6 +3147,17 @@
               "titre": "La fin du gaz russe en France, c’est maintenant",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/video-la-fin-du-gaz-russe-en-france-c-est-maintenant_VN-202612290362.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "resume": "Les armées russe et ukrainienne ont suspendu leurs attaques pendant 48 heures, un cessez-le-feu étant prévu du 6 au 8 janvier.",
+          "liens": [
+            {
+              "titre": "Trois trêves de la Russie avec l’Ukraine… pour mieux faire la guerre",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/trois-treves-de-la-russie-avec-lukraine-pour-mieux-faire-la-guerre"
             }
           ]
         }
@@ -4565,8 +4581,8 @@
         "desequilibres",
         "entreprises"
       ],
-      "ou_en_est_on": "L'activité économique française reste marquée par des difficultés sectorielles et des tensions sur le pouvoir d'achat, tandis que l'objectif de plein-emploi visé depuis 2022 est jugé inatteignable à l'approche de la fin du quinquennat. En parallèle, un accord validé avec Seqens permet la création de nouveaux emplois industriels dans l'Isère pour relocaliser la production de paracétamol, malgré la persistance de défaillances d'entreprises.",
-      "ou_en_est_on_maj_le": "2026-12-29",
+      "ou_en_est_on": "L'activité économique française reste marquée par des difficultés sectorielles, l'instauration de l'écotaxe poids lourds en Alsace dès le 1er janvier et la mise en place d'un fonds de 110 millions d'euros pour alléger les charges bancaires des agriculteurs touchés par la sécheresse. Parallèlement, la Bretagne enregistre un record d'installations agricoles, tandis que le secteur industriel et le commerce de détail continuent d'affronter des mutations structurelles.",
+      "ou_en_est_on_maj_le": "2026-12-30",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -6015,6 +6031,27 @@
               "titre": "\"Très heureux et très fier du travail accompli\", se félicite le dirigeant du fabricant français du principe actif après un accord signé sur le paracétamol",
               "source": "franceinfo",
               "url": "https://www.franceinfo.fr/sante/medicament/tres-heureux-et-tres-fier-du-travail-accompli-se-felicite-le-dirigeant-du-fabricant-francais-du-principe-actif-apres-un-accord-signe-sur-le-paracetamol_8348357.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "resume": "L'Alsace instaure une écotaxe poids lourds dès le 1er janvier, tandis que la Bretagne enregistre un record d'installations de jeunes agriculteurs en 2026.",
+          "liens": [
+            {
+              "titre": "\"On est obligé d'utiliser ces routes-là\" : en Alsace, l'instauration de l'écotaxe poids lourds fait grimacer les chauffeurs",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/transports/on-est-oblige-d-utiliser-ces-routes-la-en-alsace-l-instauration-de-l-ecotaxe-poids-lourds-fait-grimacer-les-chauffeurs_8349977.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "\"Le challenge est aussi de s'équiper pour garder la santé jusqu'au bout\" : un record d'installations d'agriculteurs en Bretagne",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-challenge-est-aussi-de-s-equiper-pour-garder-la-sante-jusqu-au-bout-un-record-d-installations-d-agriculteurs-en-bretagne_8349995.html#xtor=RSS-3-%5Beconomie%5D"
+            },
+            {
+              "titre": "\"Donner les moyens de passer ce cap difficile\": ouverture du fonds doté de 110 millions d'euros pour réduire les intérêts des prêts des agriculteurs touchés par la sécheresse cet été",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/entreprises/agriculture/donner-les-moyens-de-passer-ce-cap-difficile-ouverture-du-fonds-dote-de-110-millions-d-euros-pour-reduire-les-interets-des-prets-des-agriculteurs-touches-par-la-secheresse-cet-ete_AD-202612300344.html"
             }
           ]
         }

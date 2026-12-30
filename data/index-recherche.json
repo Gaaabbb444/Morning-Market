@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-30T12:47:21+01:00",
+  "mis_a_jour_le": "2026-12-30T17:14:45+01:00",
   "entrees": [
     {
       "d": "2026-12-30",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-30",
+      "i": "52daa831d88c",
+      "t": "La Chine bat un nouveau record annuel de lancements orbitaux",
+      "r": "La Chine a réalisé 99 tentatives de lancements orbitaux en 2026, soutenue par le déploiement de mégaconstellations commerciales.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
       "i": "b8a2027a61d2",
       "t": "Déforestation : après deux reports, le règlement européen entre en application le 30 décembre",
       "r": "Le règlement européen sur la déforestation entre en application, interdisant la commercialisation dans l'Union européenne de certains produits issus de la déforestation.",
@@ -117,6 +126,15 @@
       "r": "Le GAESA, puissant conglomérat contrôlé par l'armée cubaine qui domine de nombreux secteurs économiques, fait face à une grave pénurie de liquidités.",
       "c": "mondialisation",
       "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "5e5d1f145762",
+      "t": "Des métaux \"essentiels\" : le nickel et le cobalt, les autres motivations de Donald Trump pour cibler Cuba ?",
+      "r": "Après les frappes américaines sur le port de La Havane, les spéculations portent sur les raisons de l’attaque, notamment les métaux stratégiques.",
+      "c": "mondialisation",
+      "s": "franceinfo",
       "f": null
     },
     {
@@ -193,6 +211,15 @@
     },
     {
       "d": "2026-12-30",
+      "i": "a437ef4d3949",
+      "t": "Trois trêves de la Russie avec l’Ukraine… pour mieux faire la guerre",
+      "r": "Les armées russe et ukrainienne ont suspendu leurs attaques pendant 48 heures, un cessez-le-feu prévu du 6 au 8 janvier.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "ukraine-sanctions"
+    },
+    {
+      "d": "2026-12-30",
       "i": "5b926aec32f8",
       "t": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
       "r": "Le Brésil interdit l'exportation de viande et de miel vers l'UE, menaçant d'utiliser des recours juridiques pour défendre ses exportations.",
@@ -256,6 +283,15 @@
     },
     {
       "d": "2026-12-30",
+      "i": "a5b6f1612518",
+      "t": "Luca de Meo compare ses clients les plus fortunés à des vaches \"que l'on trait jusqu'à épuisement\", la famille Pinault lui renouvelle sa \"confiance\" à la tête de Kering (Gucci, Yves Saint Laurent...)",
+      "r": "Le directeur général de Kering a comparé ses clients les plus fortunés à des vaches, provoquant une chute du cours de l’action.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
       "i": "833e9c9fbfdd",
       "t": "Actions fractionnées : ce que l'on achète vraiment avec quelques euros",
       "r": "Les fractions d'actions permettent aux petits budgets d'investir en Bourse, malgré l'absence de droits de vote, des frais fixes et une fiscalité lourde.",
@@ -289,6 +325,15 @@
       "c": "epargne",
       "s": "franceinfo",
       "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "53d431fa1fc1",
+      "t": "Livret A, LEP, LDDS... A quelle date toucherez-vous les intérêts de vos comptes d'épargne ?",
+      "r": "Les intérêts des comptes d’épargne comme Livret A, LEP, LDDS seront versés selon le calendrier de chaque banque, arrêté au 31 décembre.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": "fiscalite-epargne-patrimoine"
     },
     {
       "d": "2026-12-29",
