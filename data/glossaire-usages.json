@@ -1,6 +1,184 @@
 {
   "version_schema": 1,
   "notions": {
+    "pacte-de-stabilite-et-de-croissance": [
+      {
+        "date": "2026-12-30",
+        "id": "c3035cbb2b4c",
+        "titre": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-05",
+        "id": "fa30e66b169d",
+        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
+        "source": "Capital",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "3d446df8273f",
+        "titre": "[Carte] Le déficit public des États de l'Union européenne",
+        "source": "Toute l'Europe",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "autonomie-strategique-europeenne": [
+      {
+        "date": "2026-12-30",
+        "id": "2c1a7df84bd0",
+        "titre": "Les entreprises devront prouver par image satellite qu'elles ne déforestent pas: Bruxelles interdit désormais les produits issus de terres déboisées après 2020",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-20",
+        "id": "f953ad55c6b0",
+        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-10",
+        "id": "8a70da0a3d16",
+        "titre": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "c8ebaf15e479",
+        "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "33d5e4297faa",
+        "titre": "\"Ce résultat est avant tout important pour notre front\" : l’Ukraine retrouve une connexion stable à Starlink après plusieurs jours de tensions avec Washington",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-19",
+        "id": "aeaf62698138",
+        "titre": "Après l'accord franco-allemand sur la voiture, le « made in Europe » avance à pas comptés",
+        "source": "L'Opinion",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "hypothese-d-instabilite-financiere": [
+      {
+        "date": "2026-12-30",
+        "id": "f67052d3d64d",
+        "titre": "Paul Jorion, l’anthropologue qui avait vu venir les crises, est mort",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-19",
+        "id": "9215859984b7",
+        "titre": "72 millions de dollars par salarié en moyenne: l'introduction en Bourse d'Anthropic fait exploser les fortunes (dont celle de l'acteur Ashton Kutcher)",
+        "source": "BFM Business",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-13",
+        "id": "b4b275288cdf",
+        "titre": "« La perte de Jensen Huang est un véritable coup dur » : la chute du patron de Nvidia provoque un séisme sur la planète IA",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-26",
+        "id": "57a7e5606a5b",
+        "titre": "Comment des « prêts toxiques » chinois ont alimenté une spirale de surendettement en Zambie",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "desintermediation": [
+      {
+        "date": "2026-12-30",
+        "id": "73f96bbdb89f",
+        "titre": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-05",
+        "id": "3c85b88b7542",
+        "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-03",
+        "id": "5a18d0478587",
+        "titre": "Performance, capitalisation… Les chiffres vertigineux du conglomérat Berkshire Hathaway, véritable mine d’or de Warren Buffett",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "26d782674265",
+        "titre": "Les 6 000 salariés de l’enseigne à petits prix GiFi s’inquiètent pour leur sort",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "inflation-par-la-demande-et-par-les-couts": [
+      {
+        "date": "2026-12-30",
+        "id": "edeb0251d3e3",
+        "titre": "Le prix repère du gaz va augmenter de 3,9% en janvier",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "68a23e4f5a8e",
+        "titre": "Encadrement des loyers : la prolongation de deux ans définitivement adoptée",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-10",
+        "id": "7ff4f93fefb9",
+        "titre": "Le prix de référence du gaz augmentera encore en décembre, de 5,8%",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "6130605ab766",
+        "titre": "Carburants : la baisse du prix du gazole peut-elle durer ?",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-31",
+        "id": "e88b04e610e0",
+        "titre": "Plus de 50 milliards de dollars de bénéfices au troisième trimestre: les géants du pétrole enregistrent des résultats records sur fond de tensions géopolitiques et de flambée des prix des hydrocarbures",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-29",
+        "id": "ddbabbca0389",
+        "titre": "L’Europe entre dans la saison du chauffage avec des prix du gaz au plus haut",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-18",
+        "id": "db61fda82ea6",
+        "titre": "Dans les rayons, la hausse des prix des produits frais risque de se poursuivre",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "taux-de-change": [
       {
         "date": "2026-12-29",
@@ -1738,43 +1916,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "autonomie-strategique-europeenne": [
-      {
-        "date": "2026-12-20",
-        "id": "f953ad55c6b0",
-        "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-12-10",
-        "id": "8a70da0a3d16",
-        "titre": "Droits de douane, quotas, fermeture de son marché… L’Europe sort l’artillerie lourde contre la concurrence chinoise déloyale",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-03",
-        "id": "c8ebaf15e479",
-        "titre": "Macron annonce une alliance de huit géants industriels européens autour de projets pour «gagner la course» à l’IA",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "33d5e4297faa",
-        "titre": "\"Ce résultat est avant tout important pour notre front\" : l’Ukraine retrouve une connexion stable à Starlink après plusieurs jours de tensions avec Washington",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-19",
-        "id": "aeaf62698138",
-        "titre": "Après l'accord franco-allemand sur la voiture, le « made in Europe » avance à pas comptés",
-        "source": "L'Opinion",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "marche-unique": [
       {
         "date": "2026-12-19",
@@ -2265,29 +2406,6 @@
         "contexte": "Concept du jour"
       }
     ],
-    "desintermediation": [
-      {
-        "date": "2026-12-05",
-        "id": "3c85b88b7542",
-        "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-03",
-        "id": "5a18d0478587",
-        "titre": "Performance, capitalisation… Les chiffres vertigineux du conglomérat Berkshire Hathaway, véritable mine d’or de Warren Buffett",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "26d782674265",
-        "titre": "Les 6 000 salariés de l’enseigne à petits prix GiFi s’inquiètent pour leur sort",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "retraite-par-capitalisation": [
       {
         "date": "2026-12-05",
@@ -2546,50 +2664,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "inflation-par-la-demande-et-par-les-couts": [
-      {
-        "date": "2026-11-20",
-        "id": "68a23e4f5a8e",
-        "titre": "Encadrement des loyers : la prolongation de deux ans définitivement adoptée",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-10",
-        "id": "7ff4f93fefb9",
-        "titre": "Le prix de référence du gaz augmentera encore en décembre, de 5,8%",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "6130605ab766",
-        "titre": "Carburants : la baisse du prix du gazole peut-elle durer ?",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-31",
-        "id": "e88b04e610e0",
-        "titre": "Plus de 50 milliards de dollars de bénéfices au troisième trimestre: les géants du pétrole enregistrent des résultats records sur fond de tensions géopolitiques et de flambée des prix des hydrocarbures",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-29",
-        "id": "ddbabbca0389",
-        "titre": "L’Europe entre dans la saison du chauffage avec des prix du gaz au plus haut",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-18",
-        "id": "db61fda82ea6",
-        "titre": "Dans les rayons, la hausse des prix des produits frais risque de se poursuivre",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "bulle-speculative": [
       {
         "date": "2026-11-19",
@@ -2611,29 +2685,6 @@
         "date": "2026-11-19",
         "id": "3a42e9135665",
         "titre": "Aux Etats-Unis, Wall Street met fin à l’euphorie généralisée sur l’IA et cherche à trier les gagnants et les perdants de cette révolution",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "hypothese-d-instabilite-financiere": [
-      {
-        "date": "2026-11-19",
-        "id": "9215859984b7",
-        "titre": "72 millions de dollars par salarié en moyenne: l'introduction en Bourse d'Anthropic fait exploser les fortunes (dont celle de l'acteur Ashton Kutcher)",
-        "source": "BFM Business",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-13",
-        "id": "b4b275288cdf",
-        "titre": "« La perte de Jensen Huang est un véritable coup dur » : la chute du patron de Nvidia provoque un séisme sur la planète IA",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-26",
-        "id": "57a7e5606a5b",
-        "titre": "Comment des « prêts toxiques » chinois ont alimenté une spirale de surendettement en Zambie",
         "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
@@ -2701,22 +2752,6 @@
         "id": "b405a941f93c",
         "titre": "\"On va évidemment en discuter\": une hausse du Smic avant le 1er janvier \"fait partie des débats\", selon Roland Lescure",
         "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "pacte-de-stabilite-et-de-croissance": [
-      {
-        "date": "2026-11-05",
-        "id": "fa30e66b169d",
-        "titre": "Budget 2027 : avant la bataille, l’État annule 3,8 milliards de crédits pour 2026",
-        "source": "Capital",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "3d446df8273f",
-        "titre": "[Carte] Le déficit public des États de l'Union européenne",
-        "source": "Toute l'Europe",
         "contexte": "Top 5 du jour"
       }
     ],

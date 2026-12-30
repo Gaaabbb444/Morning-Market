@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-29T17:37:01+01:00",
+  "mis_a_jour_le": "2026-12-30T12:47:59+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1480,6 +1480,17 @@
               "titre": "Sécurité sociale : la fonction publique réintègre l'Assurance maladie",
               "source": "L'Opinion",
               "url": "https://www.lopinion.fr/economie/securite-sociale-la-fonction-publique-reintegre-lassurance-maladie"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "resume": "Le Conseil constitutionnel doit examiner onze recours concernant le projet de budget 2027 avant sa promulgation de fin d'année.",
+          "liens": [
+            {
+              "titre": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/economie/budget/budget-2027-11-recours-vont-etre-examines-par-le-conseil-constitutionnel-ce-30-decembre_8349665.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
         }

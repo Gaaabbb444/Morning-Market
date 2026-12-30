@@ -1,7 +1,295 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-29T17:36:34+01:00",
+  "mis_a_jour_le": "2026-12-30T12:47:21+01:00",
   "entrees": [
+    {
+      "d": "2026-12-30",
+      "i": "c3035cbb2b4c",
+      "t": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+      "r": "Le budget 2027 fait l'objet d'un nombre record de saisines et onze recours sont examinés par le Conseil constitutionnel le 30 décembre avant sa promulgation.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "2c1a7df84bd0",
+      "t": "Les entreprises devront prouver par image satellite qu'elles ne déforestent pas: Bruxelles interdit désormais les produits issus de terres déboisées après 2020",
+      "r": "Le règlement de l'Union européenne contre la déforestation entre partiellement en vigueur le 30 décembre, interdisant la commercialisation de produits issus de terres déboisées après 2020.",
+      "c": "ue",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "f67052d3d64d",
+      "t": "Paul Jorion, l’anthropologue qui avait vu venir les crises, est mort",
+      "r": "L'anthropologue et économiste Paul Jorion, connu pour avoir anticipé la crise des subprimes et analysé les failles du capitalisme financier, est décédé.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "73f96bbdb89f",
+      "t": "La Corée du Nord accusée d'avoir volé sept milliards de dollars en cryptomonnaies en 2026, un record",
+      "r": "La Corée du Nord a accumulé un montant record de cryptomonnaies volées en 2026, s'élevant à plusieurs milliards de dollars selon les services de renseignements sud-coréens.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "edeb0251d3e3",
+      "t": "Le prix repère du gaz va augmenter de 3,9% en janvier",
+      "r": "La Commission de régulation de l’énergie a annoncé une hausse de 3,9 % du prix repère du gaz au 1er janvier, entraînant une augmentation moyenne de la facture pour les foyers concernés.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "50ab6d1b6ac1",
+      "t": "Et Javier Milei réhabilita la thérapie de choc",
+      "r": "Le président argentin Javier Milei a mis en place des réformes radicales pour réduire la dépense publique et libérer les initiatives.",
+      "c": "croissance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "f4b297c62e19",
+      "t": "Retour en images sur les temps forts de l'année 2026",
+      "r": "L'année 2026 a été marquée par une succession de chocs économiques, énergétiques et sociaux selon une rétrospective d'Alternatives Économiques.",
+      "c": "croissance",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "03f43a6efb4b",
+      "t": "Vers des data centers flottants ? Les start-up misent sur l'énergie de la mer et du vent",
+      "r": "Face à la demande croissante de serveurs cloud liée à l'intelligence artificielle, des start-up développent des data centers flottants alimentés par l'énergie marine.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "6ab6ae0ea5a7",
+      "t": "« Une journée dingue » : 15.000 euros le mégawattheure, le prix record payé par la France pour éviter le black-out début décembre",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "b8a2027a61d2",
+      "t": "Déforestation : après deux reports, le règlement européen entre en application le 30 décembre",
+      "r": "Le règlement européen sur la déforestation entre en application, interdisant la commercialisation dans l'Union européenne de certains produits issus de la déforestation.",
+      "c": "mondialisation",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "309ef8193d5c",
+      "t": "C'était une condition pour acheter des avions F-35 américains: la Turquie annonce que ses S-400 russes ont quitté son territoire",
+      "r": "La Turquie annonce le retrait de ses systèmes de défense antiaérienne S-400 d'origine russe, condition possible pour réintégrer le programme des avions F-35.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "8384cebb2d43",
+      "t": "Gaz, pétrole : cinq graphiques pour comprendre le grand tumulte qui bouleverse les marchés",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "62e438d459ae",
+      "t": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
+      "r": "Le GAESA, puissant conglomérat contrôlé par l'armée cubaine qui domine de nombreux secteurs économiques, fait face à une grave pénurie de liquidités.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "1a055597cf7e",
+      "t": "Une entreprise sur deux cotée à la bourse de Paris a un actionnariat étranger",
+      "r": "Une étude montre qu'un peu plus de la moitié des grandes entreprises cotées du CAC 40 sont détenues par des investisseurs étrangers.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "6509c24dd752",
+      "t": "Une attaque toutes les deux heures : la sidérante accélération de la cybercriminalité",
+      "r": "La France subit une vague de cyberattaques utilisant l'intelligence artificielle, ciblant les cartes Vitale et les administrations.",
+      "c": "finance",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "8da07d54e58b",
+      "t": "L’Italie de Giorgia Meloni adopte un budget 2027 aux accents électoraux",
+      "r": "L'Italie adopte un budget 2027 avec des mesures fiscales et de soutien catégorielles.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "055c089346d3",
+      "t": "Moyens de paiement : les Français utilisent-ils encore les chèques ?",
+      "r": "Les chèques sont progressivement supprimés en France, chaque encaissement coûtant 2,50 euros, et certaines communes interdisent ce mode de paiement.",
+      "c": "finance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "7bb60f4cc864",
+      "t": "2027, l'année de tous les dangers pour la dette française",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "dette-marches"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "a80aab2d11bb",
+      "t": "En Espagne, les prix des carburants baissent: l'inflation recule à 3,5% sur un an en décembre",
+      "r": "En Espagne, l'inflation recule à 3,5% sur un an en décembre, portée notamment par la baisse des prix des carburants.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "cb9702d29933",
+      "t": "On en sait désormais plus sur l'impact de l'IA sur le marché du travail",
+      "r": "L'intelligence artificielle transforme le marché du travail en profitant aux travailleurs expérimentés tandis que les plus jeunes peinent à s'adapter.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "07d5dd703ca3",
+      "t": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
+      "r": "Plusieurs mesures entrent en vigueur en janvier, modifiant le quotidien et le budget des ménages, de l'immobilier aux retraites.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "5b926aec32f8",
+      "t": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
+      "r": "Le Brésil interdit l'exportation de viande et de miel vers l'UE, menaçant d'utiliser des recours juridiques pour défendre ses exportations.",
+      "c": "ue",
+      "s": "Le Monde",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "f07599a32b99",
+      "t": "Bornes de recharge : cette nouvelle norme européenne qui impacte une jeune pousse dans le Nord",
+      "r": "À partir du 1ᵉʳ janvier, l'UE impose de nouvelles normes d'échange d'informations aux bornes de recharge, impactant les jeunes pousses du secteur.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "612b64bb86c2",
+      "t": "Les frappes américaines à Cuba divisent la droite et l'extrême droite en Espagne",
+      "r": "Les partis d'extrême droite et de droite en Espagne se partagent la position sur les frappes américaines à Cuba.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "350bfcaed302",
+      "t": "Deux IA de Google se font pirater, des «copies» de leur code dans la nature",
+      "r": "Le géant Google a annoncé que le code de deux de ses modèles d'intelligence artificielle a été dérobé lors d'une cyberattaque commise à Noël.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "7b91e58084be",
+      "t": "Google indique que du code d'IA de pointe a été volé lors d'un piratage à Noël",
+      "r": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "c": "entreprises",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "29580bc2d00d",
+      "t": "Dans la tech, le difficile retour sur terre des licornes françaises",
+      "r": "La fin de l'argent facile entraîne un difficile retour sur terre pour les licornes de la French Tech et pèse sur leurs valorisations.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "5505ea7a50db",
+      "t": "Mal en point, Stellantis abandonne Samsung dans les batteries pour alléger ses coûts",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "833e9c9fbfdd",
+      "t": "Actions fractionnées : ce que l'on achète vraiment avec quelques euros",
+      "r": "Les fractions d'actions permettent aux petits budgets d'investir en Bourse, malgré l'absence de droits de vote, des frais fixes et une fiscalité lourde.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "d5d036034ef4",
+      "t": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
+      "r": "L'économiste Pierre-Cyrille Hautcœur analyse la mesure gouvernementale permettant un don de liquidités non taxé jusqu'à 100 000 euros, favorable aux ménages aisés.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": "fiscalite-epargne-patrimoine"
+    },
+    {
+      "d": "2026-12-30",
+      "i": "9a9dc0a17ea7",
+      "t": "Employeurs : tout ce que vous devez savoir sur l’épargne salariale",
+      "r": "L'épargne salariale regroupe des dispositifs permettant d'associer les salariés aux performances de l'entreprise tout en offrant des avantages fiscaux et sociaux.",
+      "c": "epargne",
+      "s": "Ministère de l'Économie",
+      "f": null
+    },
+    {
+      "d": "2026-12-30",
+      "i": "a2cc19f9c987",
+      "t": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+      "r": "Le conseil municipal de Deauville a voté l'instauration d'une taxe visant à lutter contre les logements secondaires inoccupés.",
+      "c": "epargne",
+      "s": "franceinfo",
+      "f": null
+    },
     {
       "d": "2026-12-29",
       "i": "bde7423469f3",
