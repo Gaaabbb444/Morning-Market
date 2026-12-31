@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-31T13:12:13+01:00",
+  "mis_a_jour_le": "2026-12-31T17:30:54+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,7 +11,7 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le Conseil constitutionnel a validé l'essentiel des lois de finances et de financement de la Sécurité sociale pour 2027, censurant onze mesures dont la « taxe lapin ». Les textes ayant été promulgués au Journal officiel, la France dispose d'un budget applicable dès le 1er janvier, une première depuis 2024. Parmi les arbitrages confirmés figurent le plafonnement de l'abattement fiscal des retraités, le gel des APL, la fiscalité durcie sur les indemnités de rupture et la résiliation de contrats solaires. L'exécutif applique ainsi sa trajectoire budgétaire malgré les contestations sectorielles et les réserves formulées par les agences de notation sur l'ampleur du déficit.",
+      "ou_en_est_on": "Le budget 2027 a été validé par le Conseil constitutionnel, intégrant un prélèvement sur les avoirs sans héritier et la fin de la gestion mutuelle de l'Assurance maladie. Le texte prévoit de nouvelles mesures fiscales pour les particuliers et les entreprises, dont la revalorisation du barème de l’impôt sur le revenu et l’élargissement du PTZ. Le coût de la campagne présidentielle est estimé à 356 M€, soit une hausse de 50 % par rapport à 2022. La création d’un délai de carence pour les aides aux étrangers a été critiquée comme discriminatoire.",
       "ou_en_est_on_maj_le": "2026-12-31",
       "evenements": [
         {
@@ -1501,7 +1501,7 @@
         },
         {
           "date": "2026-12-31",
-          "resume": "Le Conseil constitutionnel a validé l'essentiel des textes budgétaires pour 2027, censurant seulement onze dispositions dont la « taxe lapin », permettant ainsi la promulgation du budget au Journal officiel avant le 1er janvier pour la première fois depuis 2024.",
+          "resume": "Le projet de loi de finances 2027 détaille de nouvelles mesures fiscales et sociales pour les particuliers et les entreprises, introduit le coût estimé de la présidentielle à 356 M€, et suscite des critiques sur le délai de carence des aides aux étrangers.",
           "liens": [
             {
               "titre": "Conseil constitutionnel : taxe lapin censurée, budget 2027 validé",
@@ -3923,6 +3923,17 @@
               "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Le Rassemblement national sollicite plusieurs banques françaises pour obtenir un emprunt afin de financer la campagne présidentielle de 2027.",
+          "liens": [
+            {
+              "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
+            }
+          ]
         }
       ]
     },
@@ -6123,6 +6134,17 @@
               "url": "https://www.bfmtv.com/economie/entreprises/agriculture/donner-les-moyens-de-passer-ce-cap-difficile-ouverture-du-fonds-dote-de-110-millions-d-euros-pour-reduire-les-interets-des-prets-des-agriculteurs-touches-par-la-secheresse-cet-ete_AD-202612300344.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Le CDI partagé, permettant de travailler simultanément pour plusieurs entreprises sous un même contrat, se développe comme alternative aux contrats courts.",
+          "liens": [
+            {
+              "titre": "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -7426,6 +7448,17 @@
               "titre": "IA : la Chine presse ses entreprises de se protéger contre les cyberattaques",
               "source": "La Tribune",
               "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Des caméras intelligentes sont testées pour détecter les dépôts sauvages de déchets dans les villes, illustrant l’usage de l’IA pour la propreté urbaine.",
+          "liens": [
+            {
+              "titre": "L’IA fait la chasse aux déchets",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/video-l-ia-fait-la-chasse-aux-dechets_VN-202612310321.html"
             }
           ]
         }

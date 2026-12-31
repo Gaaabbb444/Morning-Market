@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-31T13:11:38+01:00",
+  "mis_a_jour_le": "2026-12-31T17:30:41+01:00",
   "entrees": [
     {
       "d": "2026-12-31",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2026-12-31",
+      "i": "b36737dd348e",
+      "t": "Freinée par une demande intérieure atone, la croissance de la Chine ralentit à 4,6% en 2026 et dépend davantage des exportations",
+      "r": "La croissance chinoise ralentit à 4,6 % en 2026, pénalisée par une demande intérieure atone et une dépendance accrue aux exportations.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
       "i": "04f1a44a8902",
       "t": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
       "r": "Trois grands risques économiques se profilent pour 2027, notamment la désindustrialisation intensifiée par la concurrence chinoise et les dommages générés par l'intelligence artificielle.",
@@ -121,6 +130,15 @@
     },
     {
       "d": "2026-12-31",
+      "i": "fee077af6ad1",
+      "t": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
+      "r": "Le président américain Donald Trump interdit les transferts d'fonds vers la Somalie depuis les États-Unis, invoquant des risques de financement du terrorisme.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
       "i": "be9fb7d5d435",
       "t": "+6% pour le Cac 40 en 2026 : bien mais peut mieux faire",
       "r": "Sur l'ensemble de l'année 2026, le Cac 40 a progressé de 5,8 %, porté notamment par Totalenergies malgré la baisse du secteur du luxe.",
@@ -136,6 +154,24 @@
       "c": "finance",
       "s": "Les Echos",
       "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "8734635feecf",
+      "t": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "4a5697e16184",
+      "t": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+      "r": "Le Rassemblement national sollicite plusieurs banques françaises pour obtenir un emprunt bancaire afin de financer la campagne présidentielle de Marine Le Pen.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": "presidentielle-2027"
     },
     {
       "d": "2026-12-31",
@@ -171,6 +207,15 @@
       "r": "",
       "c": "desequilibres",
       "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "7306d0a5f632",
+      "t": "PLF 2027 : les principales mesures pour les particuliers et les entreprises",
+      "r": "Le projet de loi de finances pour 2027 détaille les mesures applicables aux particuliers et aux entreprises en matière fiscale et sociale.",
+      "c": "desequilibres",
+      "s": "Ministère de l'Économie",
       "f": "budget-2027"
     },
     {
@@ -226,6 +271,15 @@
       "c": "entreprises",
       "s": "Le Monde",
       "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "9b0a958704ff",
+      "t": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
+      "r": "La désindustrialisation reprend en France et en Europe, rendant les objectifs de réindustrialisation de la Commission européenne difficiles à atteindre.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "conjoncture-france"
     },
     {
       "d": "2026-12-31",
