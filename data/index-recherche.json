@@ -1,7 +1,268 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-30T17:14:45+01:00",
+  "mis_a_jour_le": "2026-12-31T13:11:38+01:00",
   "entrees": [
+    {
+      "d": "2026-12-31",
+      "i": "ee643213522c",
+      "t": "Conseil constitutionnel : taxe lapin censurée, budget 2027 validé",
+      "r": "Le Conseil constitutionnel a validé l'essentiel des lois de finances et de financement de la Sécurité sociale pour 2027, autorisant leur mise en application au 1er janvier. Onze dispositions ont été censurées, parmi lesquelles figure la « taxe lapin » sur les rendez-vous médicaux non honorés.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "22b1998798b6",
+      "t": "Droits de douane de Trump",
+      "r": "Donald Trump a annoncé l'instauration de droits de douane de 15 % sur les importations de cuivre raffiné dès le 1er janvier, avant un relèvement à 30 % en 2028. Le président américain justifie ce décret par la volonté de limiter la dépendance extérieure des États-Unis face à la hausse des volumes importés.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "e59cfb49e0e0",
+      "t": "Guerre en Iran : la menace de nouvelles attaques américaines fait s’envoler le pétrole de plus de 5%",
+      "r": "Le prix du baril de Brent de la mer du Nord a bondi de 5,37 % pour atteindre 88,85 dollars sur les marchés matinaux. Cette progression fait suite aux menaces de frappes américaines en Iran et aux annonces de riposte formulées par Téhéran.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "76985ab05ea3",
+      "t": "Washington interdit la vente de voitures chinoises jusqu’en 2042, Pékin exprime son «vif mécontentement»",
+      "r": "Les États-Unis ont promulgué une législation bipartisane interdisant la commercialisation de véhicules chinois sur leur territoire jusqu'en 2042 pour des motifs de sécurité nationale. Le gouvernement chinois conteste cette décision, affirmant qu'elle enfreint les règles de l'économie de marché.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "b2b5096566c0",
+      "t": "Concurrence accrue des Chinois, production en berne : l’annus horribilis de l’automobile européenne",
+      "r": "Les constructeurs automobiles européens enregistrent une baisse généralisée de leurs parts de marché face à l'essor des exportations chinoises. Parallèlement, le projet d'un dispositif de soutien « made in Europe » demeure bloqué au niveau communautaire.",
+      "c": "mondialisation",
+      "s": "Le Figaro",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "fe3c8867f044",
+      "t": "IA : les sociétés modernes jouent aux « somnambules », comme à l’aube de la première guerre mondiale",
+      "r": "À l'heure où les intelligences artificielles deviennent autonomes, les États doivent d'urgence reprendre la main sur les acteurs privés pour les contrôler.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "b966ef814b98",
+      "t": "Les 12 graphiques qu’il ne fallait pas rater en 2026",
+      "r": "Alternatives Économiques a sélectionné douze graphiques marquants pour retracer l'année économique et sociale 2026.",
+      "c": "croissance",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "fcbe70cd7ba6",
+      "t": "Des IA de plus en plus incontrôlables, des robots humanoïdes par milliers, des percées médicales majeures… Les 15 prédictions de Microsoft pour 2027",
+      "r": "Le responsable de la branche IA de Microsoft a publié ses prédictions pour 2027 concernant l'évolution de l'intelligence artificielle et des robots humanoïdes.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "92d1479fcc45",
+      "t": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+      "r": "La ville d'Ulanqab en Mongolie-Intérieure attire de nombreux centres de données grâce à son climat, sa proximité avec la capitale et le coût de l'énergie.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "04f1a44a8902",
+      "t": "« Le rouleau compresseur chinois poursuit sa folle destruction des capacités industrielles européennes »",
+      "r": "Trois grands risques économiques se profilent pour 2027, notamment la désindustrialisation intensifiée par la concurrence chinoise et les dommages générés par l'intelligence artificielle.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "afc3d0f92c17",
+      "t": "L’avion électrique chinois secoue l’industrie aéronautique mais bute sur les lois de la physique",
+      "r": "Le constructeur d'État chinois Comac a fait voler un aéronef 100 % électrique de 19 passagers, constituant un défi pour l'industrie aéronautique occidentale.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "fe47a9309700",
+      "t": "Maîtrise de l'IA, menace chinoise sur Taïwan, Trump face à un nouveau Congrès: ces trois chocs géopolitiques qui pourraient bouleverser le monde en 2027",
+      "r": "La maîtrise de l'intelligence artificielle, les risques géopolitiques autour de Taïwan et la présidence américaine figurent parmi les chocs majeurs de 2027.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "4cde75a1bd59",
+      "t": "Trump signe une loi interdisant les voitures chinoises sur le marché américain",
+      "r": "Washington a promulgué une mesure majeure pour interdire les véhicules chinois sur son marché afin de protéger l'emploi et la sécurité nationale.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "be9fb7d5d435",
+      "t": "+6% pour le Cac 40 en 2026 : bien mais peut mieux faire",
+      "r": "Sur l'ensemble de l'année 2026, le Cac 40 a progressé de 5,8 %, porté notamment par Totalenergies malgré la baisse du secteur du luxe.",
+      "c": "finance",
+      "s": "BFM Business",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "a7a946ad52bb",
+      "t": "La menace cyber, un filon pour Wall Street",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "c170a7dd3772",
+      "t": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+      "r": "Les textes budgétaires pour 2027 ont été promulgués au Journal officiel, dotant la France d'un budget au 1er janvier pour la première fois depuis 2024.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "6b8f85ef57ff",
+      "t": "Médicaments à \"service rendu faible\", transports sanitaires… Les prix des complémentaires risquent d’augmenter alors que plusieurs catégories de soins seront moins bien remboursées par la Sécu à partir du 1er janvier",
+      "r": "Les prix des complémentaires santé risquent d'augmenter en raison d'un moindre remboursement de certaines catégories de soins par la Sécurité sociale.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "55c599695051",
+      "t": "Budget 2027 : les Sages valident le texte et maintiennent contre toute attente le tour de vis fiscal sur les indemnités de départ",
+      "r": "Le Conseil constitutionnel a validé le budget 2027, maintenant le tour de vis fiscal sur les indemnités de départ.",
+      "c": "desequilibres",
+      "s": "La Tribune",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "fcef0dd75cda",
+      "t": "Budget 2027 : mission accomplie pour Lecornu",
+      "r": "",
+      "c": "desequilibres",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "61e3e5d1dc31",
+      "t": "2027, année électorale à haut risque pour l’Europe",
+      "r": "L'année 2027 s'annonce comme un test politique majeur pour l'Union européenne en raison de plusieurs scrutins nationaux et de négociations complexes.",
+      "c": "ue",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "6ed32a217c82",
+      "t": "L’Union européenne fait le grand écart entre ses ambitions et ses moyens limités",
+      "r": "Le prochain budget de l'Union européenne privilégie la défense et la souveraineté au détriment de l'agriculture et de la politique régionale.",
+      "c": "ue",
+      "s": "Alternatives Économiques",
+      "f": "budget-ue"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "6f16b632590e",
+      "t": "SpaceX et Tesla privés d’accès aux IA d’Anthropic après leur utilisation clandestine par des ingénieurs",
+      "r": "Des ingénieurs de SpaceX et Tesla ont exploité les capacités de l'intelligence artificielle Claude d'Anthropic pour entraîner leur propre modèle Grok.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "e7bbaf855063",
+      "t": "Télécoms : l'ambitieux plan des Emirats arabes unis pour contourner SpaceX",
+      "r": "Les Émirats arabes unis proposent à l'Europe un projet de constellation de satellites pour smartphones afin de concurrencer SpaceX.",
+      "c": "entreprises",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "e9cb79e79324",
+      "t": "M6, La Poste Mobile, Equans : pourquoi Bouygues rachète tout",
+      "r": "",
+      "c": "entreprises",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "a5cad237f25e",
+      "t": "Cyberattaques : le site des impôts fermé jusqu’au 4 janvier à titre préventif",
+      "r": "Le site des impôts a été fermé à titre préventif jusqu'au 4 janvier suite à des cyberattaques, appliquant une doctrine de précaution gouvernementale.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "b7376fe3dabc",
+      "t": "LMNP 2027 : le plafond de 10 000 euros est validé, les APL gelées",
+      "r": "Le Conseil constitutionnel a validé plusieurs mesures du budget 2027, dont la réforme fiscale du LMNP et le gel des APL.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "644d45209985",
+      "t": "« Les offres vont fleurir avec la flambée des taux » : ces opportunités à saisir pour booster votre épargne sans prendre trop de risques",
+      "r": "La hausse des taux d'intérêt offre de nouvelles opportunités d'investissement, comme les fonds euros et les obligations, pour booster l'épargne sans risque excessif.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2026-12-31",
+      "i": "899d84baae2d",
+      "t": "Prix immobilier : la baisse de 2026 devrait se poursuivre en 2027",
+      "r": "Les prix des logements anciens devraient poursuivre leur baisse au premier semestre 2027 selon la Fnaim, pénalisés par la remontée des taux.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2026-12-31",
+      "i": "a9a8c0e69ae4",
+      "t": "Budget 2027 : la nouvelle réforme de la location meublée validée par le Conseil constitutionnel",
+      "r": "",
+      "c": "epargne",
+      "s": "Les Echos",
+      "f": "budget-2027"
+    },
     {
       "d": "2026-12-30",
       "i": "c3035cbb2b4c",

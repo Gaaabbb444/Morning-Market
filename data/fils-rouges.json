@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-30T17:15:04+01:00",
+  "mis_a_jour_le": "2026-12-31T13:12:13+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -11,8 +11,8 @@
       "categories": [
         "desequilibres"
       ],
-      "ou_en_est_on": "Le Conseil constitutionnel s'apprête à se prononcer sur les budgets de l'État et de la Sécurité sociale après un nombre record de onze saisines. L'exécutif fait face aux critiques de l'agence de notation Fitch, qui s'inquiète du recours à des mesures temporaires insuffisantes pour endiguer durablement le déficit. Alors que l'État maintient son objectif de déficit à 5 % du PIB et prévoit un emprunt record de 340 milliards d'euros, le texte intègre diverses mesures d'ajustement budgétaire et de prélèvements spécifiques.",
-      "ou_en_est_on_maj_le": "2026-12-30",
+      "ou_en_est_on": "Le Conseil constitutionnel a validé l'essentiel des lois de finances et de financement de la Sécurité sociale pour 2027, censurant onze mesures dont la « taxe lapin ». Les textes ayant été promulgués au Journal officiel, la France dispose d'un budget applicable dès le 1er janvier, une première depuis 2024. Parmi les arbitrages confirmés figurent le plafonnement de l'abattement fiscal des retraités, le gel des APL, la fiscalité durcie sur les indemnités de rupture et la résiliation de contrats solaires. L'exécutif applique ainsi sa trajectoire budgétaire malgré les contestations sectorielles et les réserves formulées par les agences de notation sur l'ampleur du déficit.",
+      "ou_en_est_on_maj_le": "2026-12-31",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -1498,6 +1498,37 @@
               "url": "https://www.lopinion.fr/economie/pourquoi-le-budget-2027-ne-rassure-pas-totalement-fitch"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Le Conseil constitutionnel a validé l'essentiel des textes budgétaires pour 2027, censurant seulement onze dispositions dont la « taxe lapin », permettant ainsi la promulgation du budget au Journal officiel avant le 1er janvier pour la première fois depuis 2024.",
+          "liens": [
+            {
+              "titre": "Conseil constitutionnel : taxe lapin censurée, budget 2027 validé",
+              "source": "Capital",
+              "url": "https://www.capital.fr/economie-politique/conseil-constitutionnel-taxe-lapin-censuree-budget-2027-valide-1532973"
+            },
+            {
+              "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
+            },
+            {
+              "titre": "LMNP 2027 : le plafond de 10 000 euros est validé, les APL gelées",
+              "source": "Capital",
+              "url": "https://www.capital.fr/immobilier/lmnp-2027-le-plafond-de-10-000-euros-est-valide-les-apl-gelees-1532978"
+            },
+            {
+              "titre": "Budget 2027 : les Sages valident le texte et maintiennent contre toute attente le tour de vis fiscal sur les indemnités de départ",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart"
+            },
+            {
+              "titre": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat",
+              "source": "franceinfo",
+              "url": "https://www.franceinfo.fr/environnement/energie/le-syndicat-national-des-energies-renouvelables-se-dit-estomaque-par-la-resiliation-anticipee-de-contrats-des-producteurs-d-energie-solaire-avec-l-etat_8350943.html#xtor=RSS-3-%5Beconomie%5D"
+            }
+          ]
         }
       ]
     },
@@ -2029,8 +2060,8 @@
         "mondialisation",
         "desequilibres"
       ],
-      "ou_en_est_on": "La facture énergétique mondiale a atteint 680 milliards de dollars en 2026 en raison des tensions géopolitiques autour de l'Iran et du détroit d'Ormuz. Cette situation pèse directement sur le pouvoir d'achat des travailleurs, dont les frais de déplacement domicile-travail rognent les revenus, tandis que le gouvernement maintient des dispositifs de soutien tarifaire face à des cours du brut sous surveillance.",
-      "ou_en_est_on_maj_le": "2026-12-26",
+      "ou_en_est_on": "Les cours du brut connaissent un net rebond, le baril de Brent progressant de plus de 5 % pour s'établir à 88,85 dollars en raison de nouvelles tensions militaires entre les États-Unis et l'Iran. Cette hausse s'ajoute à une facture énergétique mondiale déjà évaluée à 680 milliards de dollars en 2026 pour les pays importateurs. La persistance du risque géopolitique autour du détroit d'Ormuz continue d'entretenir la volatilité des marchés pétroliers et de peser sur les coûts de transport.",
+      "ou_en_est_on_maj_le": "2026-12-31",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -2606,6 +2637,17 @@
               "titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Les cours du pétrole ont bondi de plus de 5 %, le baril de Brent atteignant 88,85 dollars sur fond de menaces de frappes américaines et de ripostes évoquées par Téhéran.",
+          "liens": [
+            {
+              "titre": "Guerre en Iran : la menace de nouvelles attaques américaines fait s’envoler le pétrole de plus de 5%",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231"
             }
           ]
         }
@@ -3895,8 +3937,8 @@
         "mondialisation",
         "croissance"
       ],
-      "ou_en_est_on": "Les négociations européennes sur le soutien au « Made in Europe » restent bloquées, sans consensus sur l'avenir de la filière automobile. Parallèlement, Stellantis s'associe au chinois Leapmotor pour assembler un SUV en Espagne afin de contourner les droits de douane, tandis que Huawei met en vente son usine alsacienne face aux menaces d'exclusion de l'UE. Les constructeurs multiplient ainsi les adaptations industrielles pour faire face aux barrières douanières et réglementaires.",
-      "ou_en_est_on_maj_le": "2026-12-29",
+      "ou_en_est_on": "Les constructeurs automobiles européens continuent de voir leurs parts de marché s'effriter face aux marques chinoises, tandis que les négociations sur le dispositif communautaire « Made in Europe » demeurent encalminées. Dans le même temps, les États-Unis ont promulgué une loi interdisant les véhicules chinois sur leur sol pour protéger leurs emplois et leur sécurité nationale. Face à ces fragmentations réglementaires et commerciales, les industriels européens oscillent entre demandes de protection et partenariats de production ciblés.",
+      "ou_en_est_on_maj_le": "2026-12-31",
       "evenements": [
         {
           "date": "2026-10-17",
@@ -4136,6 +4178,22 @@
               "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Alors que les constructeurs européens enregistrent une baisse de leurs parts de marché face à la concurrence chinoise, Washington a promulgué l'interdiction des véhicules chinois sur le marché américain pour des motifs de sécurité nationale et d'emploi.",
+          "liens": [
+            {
+              "titre": "Concurrence accrue des Chinois, production en berne : l’annus horribilis de l’automobile européenne",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/societes/concurrence-accrue-des-chinois-production-en-berne-l-annus-horribilis-de-l-automobile-europeenne-20261230"
+            },
+            {
+              "titre": "Trump signs legislation to ban Chinese cars from US market",
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
         }
       ]
     },
@@ -4148,8 +4206,8 @@
       "categories": [
         "ue"
       ],
-      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel 2028-2034 de l'UE, déjà ajournées à la mi-janvier par le président du Conseil européen, subissent la pression du débat politique intérieur français. Marine Le Pen conteste la légitimité du chef de l'État pour engager la France et menace de renégocier les arbitrages en cas d'accession au pouvoir. Cette prise de position accentue l'incertitude autour de la contribution nationale. Le consensus entre les Vingt-Sept apparaît de plus en plus tributaire des agendas électoraux des États membres.",
-      "ou_en_est_on_maj_le": "2026-12-13",
+      "ou_en_est_on": "Les négociations sur le cadre financier pluriannuel de l'Union européenne mettent l'accent sur les dépenses de souveraineté et de défense, entraînant des arbitrages au détriment des crédits alloués à l'agriculture et à la cohésion régionale. Si l'enveloppe globale progresse légèrement, l'équation du financement et des ressources propres demeure un sujet de contentieux majeur. Ce débat budgétaire européen reste par ailleurs sous la contrainte des calendriers politiques nationaux, à l'approche de nouvelles échéances électorales.",
+      "ou_en_est_on_maj_le": "2026-12-31",
       "evenements": [
         {
           "date": "2026-10-19",
@@ -4263,6 +4321,17 @@
               "titre": "Marine Le Pen estime qu'Emmanuel Macron \"n'a plus la légitimité\" pour signer un accord sur le prochain budget européen",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/economie-social/union-europeenne/marine-le-pen-estime-qu-emmanuel-macron-n-a-plus-la-legitimite-pour-signer-un-accord-sur-le-prochain-budget-europeen_AD-202612130269.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "resume": "Les discussions sur le futur cadre financier de l'Union européenne s'orientent vers un renforcement des priorités de défense et de souveraineté au détriment des enveloppes allouées à l'agriculture et aux politiques régionales.",
+          "liens": [
+            {
+              "titre": "L’Union européenne fait le grand écart entre ses ambitions et ses moyens limités",
+              "source": "Alternatives Économiques",
+              "url": "https://www.alternatives-economiques.fr/l-union-europeenne-fait-le-grand-ecart-entre-ses-ambitions-et-ses-moyens-limites_31-12-2026"
             }
           ]
         }
