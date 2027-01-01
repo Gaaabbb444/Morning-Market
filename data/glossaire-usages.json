@@ -1,6 +1,310 @@
 {
   "version_schema": 1,
   "notions": {
+    "politique-europeenne-de-concurrence": [
+      {
+        "date": "2027-01-01",
+        "id": "65090564c6bf",
+        "titre": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-24",
+        "id": "62ba2d7fbba6",
+        "titre": "La cinquième offre pourrait être la bonne: le producteur de cigarettes Imperial Brands est prêt à soutenir un rachat à plus de 30 milliards de livres par ses rivaux Altria et Japan Tobacco",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-19",
+        "id": "851a220158fb",
+        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-14",
+        "id": "2dfc4e59b963",
+        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-07",
+        "id": "4b218d4461cd",
+        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-28",
+        "id": "20a2b66b7aa3",
+        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-26",
+        "id": "3bafa49ee210",
+        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "competitivite-prix-et-hors-prix": [
+      {
+        "date": "2027-01-01",
+        "id": "946518e12dc4",
+        "titre": "Le secret du chinois BYD pour écraser la concurrence est de tout fabriquer en interne, de la batterie au volant, mais son modèle à bas coût va se heurter aux règles européennes sur l'automobile",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-28",
+        "id": "9eb2ebe5dde8",
+        "titre": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-23",
+        "id": "7974ca6c5d1e",
+        "titre": "Stellantis, les raisons d’un krach boursier",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-15",
+        "id": "4c2b99d83911",
+        "titre": "US signs trade deals with Vietnam and India at G20",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-08",
+        "id": "53d05d4650d4",
+        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
+        "source": "L'Opinion",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-12-06",
+        "id": "852e30a83b9d",
+        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-20",
+        "id": "f042ad99a768",
+        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-17",
+        "id": "82d2b5b7a69a",
+        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-08",
+        "id": "468d0b159145",
+        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-07",
+        "id": "ff4fb338c009",
+        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
+        "source": "La Tribune",
+        "contexte": "Concept du jour"
+      },
+      {
+        "date": "2026-11-03",
+        "id": "36f95db9f57b",
+        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
+        "source": "Capital",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-25",
+        "id": "d58b6e3c608d",
+        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-21",
+        "id": "156d6c0b32a1",
+        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "droits-de-douane": [
+      {
+        "date": "2027-01-01",
+        "id": "f98e7f950aef",
+        "titre": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-31",
+        "id": "22b1998798b6",
+        "titre": "Droits de douane de Trump",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-24",
+        "id": "07b01d7bec9d",
+        "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-22",
+        "id": "93fd29827ba0",
+        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-11",
+        "id": "e0d9ddcbfd20",
+        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-25",
+        "id": "7c310b46dc8e",
+        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-02",
+        "id": "92391b6e1d8e",
+        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-24",
+        "id": "a344deb0b7ae",
+        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
+        "source": "BBC",
+        "contexte": "Top 5 du jour"
+      }
+    ],
+    "retraite-par-repartition": [
+      {
+        "date": "2027-01-01",
+        "id": "07b463d60702",
+        "titre": "\"Je n'ai pas su convaincre qu'il fallait travailler plus longtemps\": Emmanuel Macron défend son bilan mais regrette l'échec des réformes des retraites",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-29",
+        "id": "cca61c073c29",
+        "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+        "source": "Le Monde",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-12",
+        "id": "e96a7e2e7f6c",
+        "titre": "Antoine Foucher, Maxime Sbaihi, Nicolas Dufourcq… Ces personnalités qui pourfendent le « confort des boomers »",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-30",
+        "id": "af7207861f0c",
+        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+        "source": "Le Monde",
+        "contexte": "Concept du jour"
+      }
+    ],
+    "inflation": [
+      {
+        "date": "2027-01-01",
+        "id": "ecf7a7b24170",
+        "titre": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-29",
+        "id": "6afad9bf9897",
+        "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+        "source": "Le Figaro",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-12-07",
+        "id": "15483d477b8c",
+        "titre": "Les stocks de gaz de l'Union européenne à leur plus bas niveau depuis 2013",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-30",
+        "id": "6f0ba67c68f3",
+        "titre": "\"Les équipes y vont le couteau entre les dents\" : l'inquiétude d'un patron de PME, à la veille des négociations entre industriels et distributeurs",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-29",
+        "id": "94f8daa616fe",
+        "titre": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
+        "source": "BFM Business",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-18",
+        "id": "bec93ec6de44",
+        "titre": "Le paiement en 3 fois devient un crédit à la consommation",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-11",
+        "id": "4fb60736a818",
+        "titre": "US inflation rose 0.4% in October as price increases cooled and gas costs dipped",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-11-01",
+        "id": "113caf33f837",
+        "titre": "« Il ne faut pas renoncer, sinon, c’est la fin de la démocratie » : malgré des cortèges moins fournis, la jeunesse mobilisée",
+        "source": "La Tribune",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-31",
+        "id": "34d8bdd7b6b9",
+        "titre": "L'Insee prévoit une inflation à 3,4% sur un an en octobre, au plus haut depuis janvier 2024",
+        "source": "franceinfo",
+        "contexte": "Top 5 du jour"
+      },
+      {
+        "date": "2026-10-27",
+        "id": "1fc158ac434d",
+        "titre": "European gas prices soar to four-year high over winter supply fears",
+        "source": "The Guardian",
+        "contexte": "Top 5 du jour"
+      }
+    ],
     "politique-budgetaire": [
       {
         "date": "2026-12-31",
@@ -266,57 +570,6 @@
         "id": "6825d2c17a9c",
         "titre": "Retraite, santé : la protection sociale, principal poste de dépenses de l’État",
         "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "droits-de-douane": [
-      {
-        "date": "2026-12-31",
-        "id": "22b1998798b6",
-        "titre": "Droits de douane de Trump",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-24",
-        "id": "07b01d7bec9d",
-        "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-22",
-        "id": "93fd29827ba0",
-        "titre": "Droits de douane sur les produits laitiers européens : Pékin promet de «défendre fermement» ses intérêts devant l’OMC",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-11",
-        "id": "e0d9ddcbfd20",
-        "titre": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-25",
-        "id": "7c310b46dc8e",
-        "titre": "L’administration Trump annonce de nouveaux droits de douane contre ses principaux partenaires commerciaux, dont l’Union européenne, la Chine et le Mexique",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-02",
-        "id": "92391b6e1d8e",
-        "titre": "Temu, Shein, AliExpress... une nouvelle taxe de deux euros appliquée aux produits importés dans l'Union européenne",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-24",
-        "id": "a344deb0b7ae",
-        "titre": "White House lifts tariffs on some Canadian goods as midterm elections loom",
-        "source": "BBC",
         "contexte": "Top 5 du jour"
       }
     ],
@@ -667,29 +920,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "retraite-par-repartition": [
-      {
-        "date": "2026-12-29",
-        "id": "cca61c073c29",
-        "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-12",
-        "id": "e96a7e2e7f6c",
-        "titre": "Antoine Foucher, Maxime Sbaihi, Nicolas Dufourcq… Ces personnalités qui pourfendent le « confort des boomers »",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-30",
-        "id": "af7207861f0c",
-        "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-        "source": "Le Monde",
-        "contexte": "Concept du jour"
-      }
-    ],
     "chomage-structurel-et-nairu": [
       {
         "date": "2026-12-29",
@@ -736,71 +966,6 @@
         "contexte": "Top 5 du jour"
       }
     ],
-    "inflation": [
-      {
-        "date": "2026-12-29",
-        "id": "6afad9bf9897",
-        "titre": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "15483d477b8c",
-        "titre": "Les stocks de gaz de l'Union européenne à leur plus bas niveau depuis 2013",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-30",
-        "id": "6f0ba67c68f3",
-        "titre": "\"Les équipes y vont le couteau entre les dents\" : l'inquiétude d'un patron de PME, à la veille des négociations entre industriels et distributeurs",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-29",
-        "id": "94f8daa616fe",
-        "titre": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-18",
-        "id": "bec93ec6de44",
-        "titre": "Le paiement en 3 fois devient un crédit à la consommation",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-11",
-        "id": "4fb60736a818",
-        "titre": "US inflation rose 0.4% in October as price increases cooled and gas costs dipped",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-01",
-        "id": "113caf33f837",
-        "titre": "« Il ne faut pas renoncer, sinon, c’est la fin de la démocratie » : malgré des cortèges moins fournis, la jeunesse mobilisée",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-31",
-        "id": "34d8bdd7b6b9",
-        "titre": "L'Insee prévoit une inflation à 3,4% sur un an en octobre, au plus haut depuis janvier 2024",
-        "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-27",
-        "id": "1fc158ac434d",
-        "titre": "European gas prices soar to four-year high over winter supply fears",
-        "source": "The Guardian",
-        "contexte": "Top 5 du jour"
-      }
-    ],
     "sanctions-economiques": [
       {
         "date": "2026-12-28",
@@ -827,92 +992,6 @@
         "date": "2026-10-28",
         "id": "a88d5a773650",
         "titre": "IA : la bulle s'effondre en Chine, 480 milliards de dollars déjà partis en fumée",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "competitivite-prix-et-hors-prix": [
-      {
-        "date": "2026-12-28",
-        "id": "9eb2ebe5dde8",
-        "titre": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-23",
-        "id": "7974ca6c5d1e",
-        "titre": "Stellantis, les raisons d’un krach boursier",
-        "source": "Le Figaro",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-15",
-        "id": "4c2b99d83911",
-        "titre": "US signs trade deals with Vietnam and India at G20",
-        "source": "BBC",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-08",
-        "id": "53d05d4650d4",
-        "titre": "Les exportations de la Chine s’envolent, les Etats-Unis et l'Europe sur le point de riposter",
-        "source": "L'Opinion",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-12-06",
-        "id": "852e30a83b9d",
-        "titre": "Les salariés travailleront 2,5 heures en plus par semaine sans rémunération supplémentaire: pour éviter la fermeture d'usines, Mercedes et les syndicats s'accordent",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-20",
-        "id": "f042ad99a768",
-        "titre": "C'est l'économie européenne la plus dynamique en 2026: grâce à son champion Novo Nordisk, la croissance du Danemark devrait dépasser 4% cette année (mais les consommateurs et les entreprises en profitent peu)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-17",
-        "id": "82d2b5b7a69a",
-        "titre": "« Nous voulons des prix sécurisés sur le long terme » : le cri d'alarme du patron de Solvay pour sauver la production de terres rares en Europe",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-08",
-        "id": "468d0b159145",
-        "titre": "Jean Pisani-Ferry : « La Chine manque d’une stratégie macroéconomique de nature à corriger ses déséquilibres persistants »",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-07",
-        "id": "ff4fb338c009",
-        "titre": "OPINION. « Automobile : faire du \"Made in Europe\" un levier de puissance industrielle »",
-        "source": "La Tribune",
-        "contexte": "Concept du jour"
-      },
-      {
-        "date": "2026-11-03",
-        "id": "36f95db9f57b",
-        "titre": "Négociations commerciales : la grande distribution boycotte la réunion de Bercy",
-        "source": "Capital",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-25",
-        "id": "d58b6e3c608d",
-        "titre": "Le Japon dépend à 95% des États-Unis pour ses importations militaires mais commence à se tourner vers l'Europe (le français Thales est le premier à poser le pied sur l'archipel)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-10-21",
-        "id": "156d6c0b32a1",
-        "titre": "Le 737 MAX 10 certifié, Boeing tourne enfin la page de la crise du MAX",
         "source": "La Tribune",
         "contexte": "Top 5 du jour"
       }
@@ -1627,50 +1706,6 @@
         "id": "68e90a15b61f",
         "titre": "En France, la menace d'une crise financière se précise",
         "source": "franceinfo",
-        "contexte": "Top 5 du jour"
-      }
-    ],
-    "politique-europeenne-de-concurrence": [
-      {
-        "date": "2026-12-24",
-        "id": "62ba2d7fbba6",
-        "titre": "La cinquième offre pourrait être la bonne: le producteur de cigarettes Imperial Brands est prêt à soutenir un rachat à plus de 30 milliards de livres par ses rivaux Altria et Japan Tobacco",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-19",
-        "id": "851a220158fb",
-        "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-14",
-        "id": "2dfc4e59b963",
-        "titre": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
-        "source": "Le Monde",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-12-07",
-        "id": "4b218d4461cd",
-        "titre": "C'est indispensable pour espérer rivaliser avec les États-Unis et la Chine: Bruxelles assouplit ses règles sur les fusions-acquisitions pour aider les entreprises européennes à devenir des \"champions mondiaux\"",
-        "source": "BFM Business",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-28",
-        "id": "20a2b66b7aa3",
-        "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
-        "source": "La Tribune",
-        "contexte": "Top 5 du jour"
-      },
-      {
-        "date": "2026-11-26",
-        "id": "3bafa49ee210",
-        "titre": "« Pour le cartel des parfums, finalement, c’est le consommateur qui a payé l’addition »",
-        "source": "Le Monde",
         "contexte": "Top 5 du jour"
       }
     ],

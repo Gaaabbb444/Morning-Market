@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-31T17:30:54+01:00",
+  "mis_a_jour_le": "2027-01-01T13:35:28+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -7697,6 +7697,17 @@
               "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
               "source": "Le Monde",
               "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "resume": "Lors de ses vœux, Emmanuel Macron a regretté son échec à convaincre de la nécessité de réformer les retraites et de travailler plus longtemps.",
+          "liens": [
+            {
+              "titre": "\"Je n'ai pas su convaincre qu'il fallait travailler plus longtemps\": Emmanuel Macron défend son bilan mais regrette l'échec des réformes des retraites",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html"
             }
           ]
         }

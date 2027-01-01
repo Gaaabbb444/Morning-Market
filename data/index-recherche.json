@@ -1,7 +1,277 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-31T17:30:41+01:00",
+  "mis_a_jour_le": "2027-01-01T13:32:42+01:00",
   "entrees": [
+    {
+      "d": "2027-01-01",
+      "i": "65090564c6bf",
+      "t": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
+      "r": "À compter du 1er janvier, l’Union européenne interdit les importations de gaz naturel liquéfié depuis la Russie, qui représentait encore 15 % de ses importations totales en 2026.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "946518e12dc4",
+      "t": "Le secret du chinois BYD pour écraser la concurrence est de tout fabriquer en interne, de la batterie au volant, mais son modèle à bas coût va se heurter aux règles européennes sur l'automobile",
+      "r": "Le constructeur chinois BYD mise sur une production quasi intégrale en interne pour casser les prix en Chine, mais son implantation en Europe, à commencer par son usine hongroise retardée, se heurte aux règles de Bruxelles.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "f98e7f950aef",
+      "t": "Trump augmente les droits de douane américains sur l'automobile visant le Canada dans une escalade de la guerre commerciale",
+      "r": "Des experts estiment que les nouvelles taxes américaines pourraient perturber le secteur automobile nord‑américain, deuxième plus grand au monde après la Chine.",
+      "c": "mondialisation",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "07b463d60702",
+      "t": "\"Je n'ai pas su convaincre qu'il fallait travailler plus longtemps\": Emmanuel Macron défend son bilan mais regrette l'échec des réformes des retraites",
+      "r": "Lors de ses derniers vœux du 31 décembre, Emmanuel Macron a reconnu ne pas avoir su convaincre de la nécessité de travailler plus longtemps, admettant un échec de la réforme des retraites.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": "retraites"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "ecf7a7b24170",
+      "t": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies",
+      "r": "Selon une infographie du Figaro, les chocs extérieurs (blocage du détroit d’Ormuz, guerre en Ukraine, canicules…) et l’incertitude politique ont fragilisé durablement l’activité économique française en 2026.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "53e8f163bb20",
+      "t": "ENQUÊTE. Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
+      "r": "L'industrie aéronautique poursuit sa croissance malgré les objectifs de décarbonation et les inquiétudes sur son impact climatique.",
+      "c": "croissance",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "e8ace8559732",
+      "t": "«Ce rebond profite davantage aux constructeurs étrangers» : en 2026, les ventes de voitures neuves ont progressé de 6,55 % en France",
+      "r": "En 2026, les ventes de voitures neuves ont progressé en France, portées notamment par le bond des ventes de véhicules électriques malgré la hausse des carburants.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "c79397e8cdae",
+      "t": "«On dirait des humains en costume» : Tesla dévoile son robot humanoïde aux gestes plus fluides que jamais",
+      "r": "Tesla présente les avancées de son robot humanoïde Optimus Gen 3 aux mouvements jugés plus fluides.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "cec79bbf06f1",
+      "t": "Elle veut envoyer 88.000 satellites dans l'espace: après SpaceX, l'entreprise Starcloud est autorisée à lancer des centres de données pour l'IA en orbite",
+      "r": "L'entreprise américaine Starcloud a obtenu le feu vert du régulateur pour envoyer des dizaines de milliers de satellites afin d'héberger des centres de données pour l'intelligence artificielle dans l'espace.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "e5e8bd0f3432",
+      "t": "2026 aura été l'année du comeback pour le dollar",
+      "r": "Le dollar a enregistré une progression en 2026, notamment face à l'euro, après une année 2025 marquée par les droits de douane de Donald Trump.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "b861928c415c",
+      "t": "« Il y aura un énorme fossé que les Etats-Unis vont combler » : le gaz russe en Europe, c'est (presque) fini",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "f1d7fe2895da",
+      "t": "« Un pari calculé » : la croissance chinoise résiste, au prix d'une dépendance croissante aux exportations qui exaspère le reste du monde",
+      "r": "",
+      "c": "mondialisation",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "8ff07f119339",
+      "t": "\"On gagne 20 ou 30 dollars et, quand on va à l'épicerie, tout y passe\": un an après la capture de Nicolas Maduro par les forces américaines, les Vénézuéliens attendent toujours la fin de la crise économique",
+      "r": "Un an après l'intervention américaine au Venezuela, la population locale constate l'absence d'amélioration de sa situation économique.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "a694871173e9",
+      "t": "Bourses mondiales : des gains en 2026, mais à géométrie variable",
+      "r": "Les cours boursiers mondiaux ont progressé en 2026, affichant des hausses contrastées selon les places financières, de modestes pour le CAC 40 à prononcées à Taipei.",
+      "c": "finance",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "f7cf983d624a",
+      "t": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+      "r": "L'économiste Yanis Varoufakis suggère de confisquer des actions des géants de la tech au profit d'un fonds public pour verser un dividende universel.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "e69991bedad7",
+      "t": "Fortune de 950 milliards de dollars, bond de 50% : comment Elon Musk a bouclé une année 2026 record",
+      "r": "L'introduction en Bourse de SpaceX a contribué à faire d'Elon Musk le premier billionnaire de l'histoire pour une période de quelques semaines au cours de l'année 2026.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "0bb2db6e503b",
+      "t": "De Wall Street à la menace quantique : une année de krach et de premières historiques pour le bitcoin",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "d0ed5f4822c2",
+      "t": "Programme, tandem Le Pen-Bardella, rythme : en janvier, le RN à l'épreuve de l'accélération",
+      "r": "Le Rassemblement national s'apprête à accélérer sa campagne présidentielle en janvier avec la présentation de son programme.",
+      "c": "desequilibres",
+      "s": "L'Opinion",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "22c3dcbd9dc2",
+      "t": "Prime d'activité, APL, point d'indice : ce qui est gelé en 2027",
+      "r": "Les prix augmentent tandis que certaines aides sociales et prestations familiales restent gelées en 2027, réduisant le pouvoir d'achat des ménages.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "f3e8cbbc8660",
+      "t": "Ce qui change le 1er janvier pour le budget des ménages",
+      "r": "Le 1er janvier 2027 apporte de multiples changements pour les finances personnelles des ménages, touchant les revenus, les prix et les aides.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "00923c4eae05",
+      "t": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+      "r": "Bercy lance une cellule de dégrisement pour permettre aux contribuables repentis de déclarer leurs actifs cachés et espère récupérer un milliard d'euros.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "e01fe6a3d7f8",
+      "t": "Présidence du Conseil de l'UE : la Lituanie place la défense européenne au cœur de ses priorités",
+      "r": "La Lituanie a pris pour six mois la présidence tournante du Conseil de l'Union européenne en plaçant la défense européenne au cœur de ses priorités.",
+      "c": "ue",
+      "s": "Toute l'Europe",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "5a348f1a82b7",
+      "t": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "r": "En 2026, les véhicules électriques et les marques chinoises ont progressé sur le marché automobile français, qui s'oriente vers de nouvelles implantations d'usines.",
+      "c": "entreprises",
+      "s": "Le Monde",
+      "f": "automobile-europe-chine"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "1b32c96e4a51",
+      "t": "Parcoursup, Assemblée nationale, Beauvau… La semaine noire des services publics, criblés par les cyberattaques",
+      "r": "Plusieurs services publics et sites gouvernementaux ont subi des cyberattaques mettant en lumière la vulnérabilité des systèmes informatiques.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "fe41d1e0793c",
+      "t": "« FaceStealer » : les dessous de la cyberattaque nord-coréenne à 400 millions de dollars",
+      "r": "Des pirates nord-coréens ont utilisé des assistants IA américains pour mener une cyberattaque ayant fait plus de 1 400 victimes et rapporté 400 millions de dollars.",
+      "c": "entreprises",
+      "s": "L'Opinion",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "353ccffb7e72",
+      "t": "Scandale Cambridge Analytica : Meta va verser 150 millions de dollars au Texas",
+      "r": "Meta accepte de verser 150 millions de dollars au Texas pour solder les poursuites liées au scandale Cambridge Analytica.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "ffcd51846459",
+      "t": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki",
+      "r": "Le candidat à l'élection présidentielle David Lisnard promet une baisse des prélèvements sur les salaires et une part obligatoire de capitalisation pour les retraites.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": "presidentielle-2027"
+    },
+    {
+      "d": "2027-01-01",
+      "i": "6eb39e3d3235",
+      "t": "Les bons plans pour placer son argent sans risque en période d’incertitude",
+      "r": "Les banques se livrent une forte concurrence pour attirer l'épargne sans risque dans un contexte de taux d'intérêt jugé favorable.",
+      "c": "epargne",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "0255080ba65e",
+      "t": "Leur patrimoine cumulé a progressé de plus de 580 milliards d’euros: les gagnants et les perdants du classement des grandes fortunes mondiales en 2026 (Elon Musk et Aliko Dangote s'envolent, Larry Ellison et Jensen Huang dévissent)",
+      "r": "Le patrimoine net des 500 plus grandes fortunes mondiales a progressé de 584 milliards d'euros en 2026, porté notamment par les secteurs de la tech et de l'énergie.",
+      "c": "epargne",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "46ed5ef98627",
+      "t": "Taxe sur les logements vacants : louer 91 jours pour y échapper",
+      "r": "L'alourdissement de la fiscalité des logements vacants incite certains propriétaires à se tourner vers la location meublée de moyenne durée dès janvier 2027.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
     {
       "d": "2026-12-31",
       "i": "ee643213522c",

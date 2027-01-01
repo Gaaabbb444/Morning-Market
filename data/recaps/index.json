@@ -2,6 +2,14 @@
   "version_schema": 1,
   "recaps": [
     {
+      "fichier": "recaps/mois-2026-12.json",
+      "type": "mois",
+      "periode": "2026-12",
+      "libelle": "Décembre 2026",
+      "du": "2026-12-01",
+      "au": "2026-12-31"
+    },
+    {
       "fichier": "recaps/semaine-2026-W52.json",
       "type": "semaine",
       "periode": "2026-W52",

@@ -1,0 +1,161 @@
+{
+  "version_schema": 1,
+  "type": "mois",
+  "periode": "2026-12",
+  "libelle": "Décembre 2026",
+  "du": "2026-12-01",
+  "au": "2026-12-31",
+  "genere_le": "2027-01-01T13:38:02+01:00",
+  "accroche": "Budget 2027 adopté par 49.3, accord de libre-échange historique entre l'UE et l'Inde, la dette publique française atteignant 119,6 % du PIB",
+  "synthese": "Le mois de décembre 2026 a été dominé par l'adoption laborieuse du budget 2027 en France, marqué par de multiples recours à l'article 49.3, le rejet de motions de censure et un objectif de déficit public fixé autour de 5 %. Face à la dégradation de la conjoncture et à des prévisions de croissance révisées à la baisse, le gouvernement et le Parlement ont dû composer avec un ratio de dette publique atteignant 119,6 % du PIB au troisième trimestre et un programme d'émissions record pour l'Agence France Trésor. Sur le plan monétaire, la Banque centrale européenne a poursuivi le resserrement de ses taux directeurs, accentuant les tensions sur le crédit et la croissance malgré les critiques. À l'échelle internationale, l'actualité a été rythmée par la conclusion d'un accord commercial d'envergure entre l'Union européenne et l'Inde créant la plus grande zone de libre-échange au monde, ainsi que par les tensions géopolitiques et commerciales persistantes autour des technologies et de l'énergie entre les États-Unis, la Chine et l'Europe. Enfin, le secteur industriel européen, notamment automobile, a continué de subir de fortes pressions concurrentielles et des ajustements de production.",
+  "faits_marquants": [
+    {
+      "date": "2026-12-01",
+      "titre": "L’Europe tente de préserver son industrie automobile face à l’offensive des constructeurs chinois de véhicules électriques",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/01/sebastien-martin-ministre-delegue-a-l-industrie-sans-l-accord-franco-allemand-sur-l-automobile-byd-n-aurait-pas-choisi-la-france_6817280_3234.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "4c68f6121a83",
+      "a_retenir": "L'industrie automobile européenne cherche à préserver ses emplois et sa compétitivité face à l'offensive des véhicules électriques chinois."
+    },
+    {
+      "date": "2026-12-05",
+      "titre": "\"Le plus important investissement industriel de l'histoire américaine\": TSMC annonce 100 milliards de dollars supplémentaires dans un immense site de production de puces aux États-Unis",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/international/le-plus-important-investissement-industriel-de-l-histoire-americaine-tsmc-annonce-100-milliards-de-dollars-d-investissements-supplementaires-dans-un-immense-campus-de-800-hectares_AV-202612050216.html",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "ec7624a9f82e",
+      "a_retenir": "Le géant taïwanais TSMC réalise un investissement massif de 100 milliards de dollars dans les puces en Arizona, illustrant la relocalisation technologique américaine."
+    },
+    {
+      "date": "2026-12-10",
+      "titre": "Un \"grand jour pour la souveraineté européenne\" : un accord entre le Parlement et le Conseil ouvre la voie à la mise en place de l'euro numérique, alternative européenne à Visa et Mastercard",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/economie-et-social/un-grand-jour-pour-la-souverainete-europeenne-un-accord-entre-le-parlement-et-le-conseil-ouvre-la-voie-a-la-mise-en-place-de-l-euro-numerique-alternative-europeenne-a-visa-et-mastercard/",
+      "categorie": "ue",
+      "fil_rouge": null,
+      "article_id": "b2b087369603",
+      "a_retenir": "L'accord sur l'euro numérique vise à renforcer la souveraineté européenne en offrant une alternative aux réseaux de paiement privés Visa et Mastercard."
+    },
+    {
+      "date": "2026-12-16",
+      "titre": "L'UE et l'Inde signent un accord commercial créant la plus grande zone de libre-échange au monde",
+      "titre_fr": null,
+      "source": "Toute l'Europe",
+      "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/l-ue-et-l-inde-signent-un-accord-commercial-creant-la-plus-grande-zone-de-libre-echange-au-monde/",
+      "categorie": "mondialisation",
+      "fil_rouge": null,
+      "article_id": "a7411203d2e7",
+      "a_retenir": "L'UE et l'Inde signent un accord commercial majeur instaurant la plus grande zone de libre-échange au monde dans un contexte de tensions tarifaires."
+    },
+    {
+      "date": "2026-12-18",
+      "titre": "À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB",
+      "titre_fr": null,
+      "source": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques/9203481",
+      "categorie": "desequilibres",
+      "fil_rouge": "dette-marches",
+      "article_id": "ba1953298703",
+      "a_retenir": "La dette publique française s'établit à 119,6 % du PIB au troisième trimestre 2026, alourdissant la charge financière de l'État."
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Vers un marché des télécoms à 3 opérateurs: Bouygues, Iliad et Orange signent avec Altice un \"accord engageant\" pour la vente de SFR (qui pourrait être concrétisée d'ici fin 2027)",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/emploi/vers-un-marche-des-telecoms-a-3-operateurs-bouygues-iliad-et-orange-signent-avec-altice-un-accord-engageant-pour-la-vente-de-sfr-qui-pourrait-etre-concretisee-d-ici-fin-2027_AD-202612190160.html",
+      "categorie": "entreprises",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "851a220158fb",
+      "a_retenir": "Un projet d'accord de rachat de SFR par Bouygues, Iliad et Orange tend à restructurer le marché des télécoms français vers un oligopole à trois acteurs."
+    },
+    {
+      "date": "2026-12-21",
+      "titre": "\"On devait produire 100 000 véhicules sur l'année, on n'en produira que 70 000\" : les salariés d'usines Stellantis mis au chômage partiel jusqu'en janvier",
+      "titre_fr": null,
+      "source": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/automobile/on-devait-produire-100-000-vehicules-sur-l-annee-on-n-en-produira-que-70-000-les-salaries-d-usines-stellantis-mis-au-chomage-partiel-jusqu-en-janvier_8338430.html#xtor=RSS-3-%5Beconomie%5D",
+      "categorie": "entreprises",
+      "fil_rouge": "conjoncture-france",
+      "article_id": "a93864a164ab",
+      "a_retenir": "Les difficultés de la demande contraignent Stellantis à placer des salariés au chômage partiel suite à la baisse des volumes de production."
+    },
+    {
+      "date": "2026-12-23",
+      "titre": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+      "titre_fr": null,
+      "source": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+      "categorie": "desequilibres",
+      "fil_rouge": "dette-marches",
+      "article_id": "2cc34a44e73c",
+      "a_retenir": "L'Agence France Trésor annonce un programme d'émissions de dette record à 340 milliards d'euros pour financer les besoins de l'État en 2027."
+    },
+    {
+      "date": "2026-12-26",
+      "titre": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+      "titre_fr": null,
+      "source": "BFM Business",
+      "url": "https://www.bfmtv.com/economie/international/l-europe-paie-100-milliards-de-dollars-de-plus-les-etats-unis-en-gagnent-72-les-tensions-geopolitiques-font-exploser-la-facture-energetique-mondiale-a-680-milliards-de-dollars-en-2026_AV-202612260071.html",
+      "categorie": "mondialisation",
+      "fil_rouge": "choc-petrolier-ormuz",
+      "article_id": "5f7ba79cfa63",
+      "a_retenir": "Les tensions géopolitiques autour de l'Iran font exploser la facture énergétique mondiale, pénalisant particulièrement l'économie européenne."
+    },
+    {
+      "date": "2026-12-31",
+      "titre": "Conseil constitutionnel : taxe lapin censurée, budget 2027 validé",
+      "titre_fr": null,
+      "source": "Capital",
+      "url": "https://www.capital.fr/economie-politique/conseil-constitutionnel-taxe-lapin-censuree-budget-2027-valide-1532973",
+      "categorie": "desequilibres",
+      "fil_rouge": "budget-2027",
+      "article_id": "ee643213522c",
+      "a_retenir": "Le Conseil constitutionnel valide l'essentiel du budget 2027, permettant son application malgré les contestations sur les déficits."
+    }
+  ],
+  "fils_rouges": [
+    {
+      "id": "budget-2027",
+      "evolution": "Le budget 2027 a été âprement négocié avant d'être adopté de force via de multiples recours à l'article 49.3 et validé par le Conseil constitutionnel, malgré des prévisions de déficit maintenues autour de 5 % du PIB et des plans d'économies répétés."
+    },
+    {
+      "id": "dette-marches",
+      "evolution": "La dette publique française a atteint 119,6 % du PIB, tandis que les marchés accordent un répit temporaire à la France tout en exigeant des garanties face à un besoin d'emprunt record de 340 milliards d'euros pour 2027."
+    },
+    {
+      "id": "choc-petrolier-ormuz",
+      "evolution": "Les tensions géopolitiques liées à l'Iran et au détroit d'Ormuz ont entraîné un renchérissement de la facture énergétique mondiale et provoqué des rebonds marqués des cours du pétrole."
+    },
+    {
+      "id": "inflation-bce",
+      "evolution": "La BCE a poursuivi le relèvement de ses taux directeurs (portés à 2,75 %) pour contrer l'inflation, tout en rejetant l'idée d'une intervention pour suppléer les défaillances budgétaires nationales."
+    },
+    {
+      "id": "ukraine-sanctions",
+      "evolution": "Les sanctions contre la Russie se sont durcies avec la préparation d'un embargo de l'UE sur le GNL russe, sur fond de menaces géopolitiques américaines concernant l'aide européenne."
+    },
+    {
+      "id": "presidentielle-2027",
+      "evolution": "La campagne présidentielle de 2027 s'est structurée autour des propositions économiques relatives à la protection sociale, au statut des fonctionnaires et aux mesures d'austérité budgétaire."
+    },
+    {
+      "id": "conjoncture-france",
+      "evolution": "La conjoncture française s'est dégradée avec des prévisions de croissance abaissées à 0,5 % pour 2027, des difficultés persistantes dans l'industrie et le commerce, et des interrogations sur l'atteinte du plein-emploi."
+    },
+    {
+      "id": "intelligence-artificielle",
+      "evolution": "L'intelligence artificielle s'affirme comme un enjeu géostratégique majeur entre investissements massifs des géants technologiques, cyberattaques accrues et débats sur sa régulation internationale."
+    },
+    {
+      "id": "retraites",
+      "evolution": "Les débats sur les retraites et le financement de la protection sociale se sont intensifiés, portés par le défi démographique et la comparaison avec des modèles par capitalisation étrangers."
+    }
+  ]
+}
