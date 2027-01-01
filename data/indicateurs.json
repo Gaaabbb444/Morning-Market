@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2027-01-01T13:31:23+01:00",
+  "mis_a_jour_le": "2027-01-01T17:46:16+01:00",
   "indicateurs": [
     {
       "id": "cac40",
@@ -503,7 +503,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:14+01:00"
+      "dernier_succes": "2027-01-01T17:46:00+01:00"
     },
     {
       "id": "eurostoxx50",
@@ -1006,7 +1006,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:15+01:00"
+      "dernier_succes": "2027-01-01T17:46:00+01:00"
     },
     {
       "id": "sp500",
@@ -1497,7 +1497,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:15+01:00"
+      "dernier_succes": "2027-01-01T17:46:00+01:00"
     },
     {
       "id": "brent",
@@ -2000,7 +2000,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:15+01:00"
+      "dernier_succes": "2027-01-01T17:46:00+01:00"
     },
     {
       "id": "or",
@@ -2503,7 +2503,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:15+01:00"
+      "dernier_succes": "2027-01-01T17:46:00+01:00"
     },
     {
       "id": "eur-usd",
@@ -3098,7 +3098,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:17+01:00"
+      "dernier_succes": "2027-01-01T17:46:04+01:00"
     },
     {
       "id": "taux-depot-bce",
@@ -3785,7 +3785,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:19+01:00"
+      "dernier_succes": "2027-01-01T17:46:11+01:00"
     },
     {
       "id": "taux-10-ans-france",
@@ -3960,7 +3960,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:21+01:00"
+      "dernier_succes": "2027-01-01T17:46:15+01:00"
     },
     {
       "id": "inflation-france",
@@ -4171,7 +4171,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:22+01:00"
+      "dernier_succes": "2027-01-01T17:46:15+01:00"
     },
     {
       "id": "inflation-zone-euro",
@@ -4382,7 +4382,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:22+01:00"
+      "dernier_succes": "2027-01-01T17:46:16+01:00"
     },
     {
       "id": "chomage-france",
@@ -4589,7 +4589,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:23+01:00"
+      "dernier_succes": "2027-01-01T17:46:16+01:00"
     },
     {
       "id": "pib-france",
@@ -4704,7 +4704,7 @@
         ]
       ],
       "etat": "ok",
-      "dernier_succes": "2027-01-01T13:31:23+01:00"
+      "dernier_succes": "2027-01-01T17:46:16+01:00"
     }
   ]
 }

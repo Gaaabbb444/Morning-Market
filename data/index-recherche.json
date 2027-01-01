@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2027-01-01T13:32:42+01:00",
+  "mis_a_jour_le": "2027-01-01T17:46:22+01:00",
   "entrees": [
     {
       "d": "2027-01-01",
@@ -85,6 +85,15 @@
     },
     {
       "d": "2027-01-01",
+      "i": "5bc5652f053c",
+      "t": "Une année « hautement incertaine » : le secteur automobile français se projette en 2027 avec prudence",
+      "r": "Le marché automobile français a progressé en 2026, mais le secteur aborde 2027 avec prudence face à l'inflation et au contexte géopolitique.",
+      "c": "croissance",
+      "s": "La Tribune",
+      "f": "conjoncture-france"
+    },
+    {
+      "d": "2027-01-01",
       "i": "e5e8bd0f3432",
       "t": "2026 aura été l'année du comeback pour le dollar",
       "r": "Le dollar a enregistré une progression en 2026, notamment face à l'euro, après une année 2025 marquée par les droits de douane de Donald Trump.",
@@ -117,6 +126,15 @@
       "r": "Un an après l'intervention américaine au Venezuela, la population locale constate l'absence d'amélioration de sa situation économique.",
       "c": "mondialisation",
       "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "10876d876dc2",
+      "t": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+      "r": "L'embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur pour encourager la transformation locale, malgré le manque de moyens des industriels.",
+      "c": "mondialisation",
+      "s": "Le Monde",
       "f": null
     },
     {
@@ -193,6 +211,15 @@
     },
     {
       "d": "2027-01-01",
+      "i": "37da5fe4d15b",
+      "t": "Le taux de chômage dans le secteur financier est au plus haut depuis plus de 30 ans: après avoir subi le naufrage de Crédit Suisse, les banquiers helvétiques en première ligne face à l'essor de l'intelligence artificielle",
+      "r": "Le taux de chômage dans le secteur financier suisse atteint un niveau élevé, pénalisé par la restructuration de Crédit Suisse et l'essor de l'intelligence artificielle.",
+      "c": "desequilibres",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
       "i": "e01fe6a3d7f8",
       "t": "Présidence du Conseil de l'UE : la Lituanie place la défense européenne au cœur de ses priorités",
       "r": "La Lituanie a pris pour six mois la présidence tournante du Conseil de l'Union européenne en plaçant la défense européenne au cœur de ses priorités.",
@@ -238,6 +265,15 @@
     },
     {
       "d": "2027-01-01",
+      "i": "5df0a736b342",
+      "t": "Une nouvelle étape dans la chute d'Evergrande: \"incapable de régler ses dettes\", la principale filiale du groupe immobilier chinois déclarée en faillite par la justice",
+      "r": "La justice chinoise a déclaré en faillite Hengda Real Estate Group, la principale filiale du promoteur immobilier Evergrande, dont les actifs sont insuffisants pour couvrir le passif.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
       "i": "ffcd51846459",
       "t": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki",
       "r": "Le candidat à l'élection présidentielle David Lisnard promet une baisse des prélèvements sur les salaires et une part obligatoire de capitalisation pour les retraites.",
@@ -268,6 +304,15 @@
       "i": "46ed5ef98627",
       "t": "Taxe sur les logements vacants : louer 91 jours pour y échapper",
       "r": "L'alourdissement de la fiscalité des logements vacants incite certains propriétaires à se tourner vers la location meublée de moyenne durée dès janvier 2027.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2027-01-01",
+      "i": "79830ca999e1",
+      "t": "Succession : comment récupérer les cryptomonnaies d'un défunt",
+      "r": "Les cryptomonnaies font partie d'une succession et nécessitent des démarches spécifiques pour être transmises aux héritiers et déclarées au fisc.",
       "c": "epargne",
       "s": "Capital",
       "f": null
