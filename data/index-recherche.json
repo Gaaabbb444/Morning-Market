@@ -1,7 +1,241 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2027-01-01T17:46:22+01:00",
+  "mis_a_jour_le": "2027-01-02T12:19:42+01:00",
   "entrees": [
+    {
+      "d": "2027-01-02",
+      "i": "09cc7437c952",
+      "t": "Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
+      "r": "À la suite des frappes américano-israéliennes contre l'Iran et de la riposte de Téhéran, des compagnies aériennes européennes comme Air France, Lufthansa et British Airways ont suspendu leurs vols vers le Moyen-Orient.",
+      "c": "mondialisation",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "31ebc9130b6f",
+      "t": "Connectivité spatiale sécurisée : SES, Eutelsat et Hispasat vont se partager un contrat astronomique de 22,7 milliards d'euros sur 12 ans",
+      "r": "Le consortium SpaceRISE, regroupant les opérateurs SES, Eutelsat et Hispasat, s'est vu attribuer un contrat de 22,75 milliards d'euros sur 12 ans par la Commission européenne pour le programme Union Secure Connectivity.",
+      "c": "ue",
+      "s": "La Tribune",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "62432869e79b",
+      "t": "Elles ont plus que doublé en un an pour atteindre 141 milliards de dollars: portées par les champions de l'IA, les exportations de la Corée du Sud ont signé un nouveau record en décembre",
+      "r": "Les exportations de la Corée du Sud ont doublé en un an pour atteindre 141 milliards de dollars en décembre, portées par les champions de l'intelligence artificielle.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "4bbeb86f0a53",
+      "t": "Le conflit au Moyen-Orient pourrait rapprocher l'économie mondiale de la récession, prévient un économiste",
+      "r": "Selon l'économiste Mohamed El-Erian, une escalade du conflit entre les États-Unis, Israël et l'Iran rendrait presque inévitables une hausse des coûts de l'énergie et des taux d'intérêt, rapprochant l'économie mondiale d'une récession.",
+      "c": "croissance",
+      "s": "BBC",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "03f1c00bc874",
+      "t": "\"Je m'auto-assure, c'est à ma charge\" : de plus en plus de Français sans mutuelle",
+      "r": "Le transfert de 1,5 milliard d'euros de prises en charge de la Sécurité sociale vers les complémentaires santé entraîne une hausse de 7% des tarifs de ces dernières, incitant de plus en plus de Français à renoncer à leur mutuelle.",
+      "c": "desequilibres",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "eafcbb37bc60",
+      "t": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
+      "r": "Le Parlement chinois a présenté un projet de réglementation pour encadrer l'industrie de l'intelligence artificielle face aux risques extrêmes de cette technologie.",
+      "c": "croissance",
+      "s": "BFM Business",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "41bceaf89214",
+      "t": "Piratages des banques et des transports dopés à l’IA, cybersécurité : 2027 sera-t-elle vraiment l’année de tous les dangers ?",
+      "r": "Face aux risques croissants de piratages dopés à l'intelligence artificielle, l'Europe cherche des parades en matière de cybersécurité entre les géants américains et chinois.",
+      "c": "croissance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "0c95fbe1f6d2",
+      "t": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+      "r": "L'économiste Nouriel Roubini suggère qu'une distribution de la richesse créée par l'intelligence artificielle pourrait éviter un effondrement lié au chômage technologique.",
+      "c": "croissance",
+      "s": "Le Monde",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "6e3838b52dc4",
+      "t": "Bientôt la fin du tapis rouge ? Les géants de l'IA voient arriver une vague de régulations",
+      "r": "",
+      "c": "croissance",
+      "s": "Les Echos",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "d472f9478bc9",
+      "t": "Les Etats-Unis et Israël frappent l’Iran à nouveau",
+      "r": "Les États-Unis et Israël ont mené de nouvelles frappes contre l'Iran, qui affirme en retour avoir frappé Bahreïn et Oman.",
+      "c": "mondialisation",
+      "s": "L'Opinion",
+      "f": "choc-petrolier-ormuz"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "8c71d666fba0",
+      "t": "La Chine numéro une mondiale en 2048, l'Allemagne perdrait son statut, dépassée par le Royaume-Uni, la France toujours 7e... : à quoi ressemblera l'économie mondiale dans 20 ans?",
+      "r": "Selon un cabinet de conseil, la Chine pourrait devenir la première puissance économique mondiale au milieu du siècle avant d'être dépassée par l'Inde et les États-Unis.",
+      "c": "mondialisation",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "77477a78bd06",
+      "t": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+      "r": "Les fabricants chinois de smartphones perdent des parts de marché en Europe, pénalisés par la flambée des prix des puces mémoires liée à l'essor de l'intelligence artificielle.",
+      "c": "mondialisation",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "a3f971bbfb99",
+      "t": "Du « made in China » au « created in China », et 3 autres conseils de lecture",
+      "r": "Des spécialistes de l'économie chinoise analysent la nouvelle dynamique entrepreneuriale à l'œuvre dans l'Empire du Milieu.",
+      "c": "mondialisation",
+      "s": "Alternatives Économiques",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "b8905b13c189",
+      "t": "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027",
+      "r": "Les principaux enjeux de la tech pour 2027 incluent les risques liés à l'intelligence artificielle, la cybersécurité et l'introduction en Bourse d'OpenAI.",
+      "c": "finance",
+      "s": "Le Figaro",
+      "f": "intelligence-artificielle"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "4b3cbdc91790",
+      "t": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+      "r": "Les cours des cryptomonnaies ont chuté en 2026 en raison d'inquiétudes sur le chiffrement, de la concurrence de l'IA et de scandales de piratage.",
+      "c": "finance",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "ea94cfb281e0",
+      "t": "« Un nuage d'incertitude » : ces grands chantiers qui attendent le successeur de Christine Lagarde à la BCE",
+      "r": "",
+      "c": "finance",
+      "s": "Les Echos",
+      "f": "inflation-bce"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "491299f62942",
+      "t": "Bourse : Nestlé, Sonova, Roche... Investir sur les actions de la Suisse, un placement à privilégier pour 2027 ?",
+      "r": "La lettre d'investissement de Capital analyse la surperformance potentielle des actions suisses et des sociétés comme Nestlé, Roche ou Novartis pour l'année 2027.",
+      "c": "finance",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "61d9cf37240f",
+      "t": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+      "r": "Selon l'économiste Joseph Stiglitz, un éventuel rejet de Donald Trump aux élections de mi-mandat pourrait entraîner une paralysie politique en 2027 pesant sur l'économie mondiale.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "903d1503811c",
+      "t": "« Un lobbying de folie » : malgré des critiques sur son coût, le texte «Territoires zéro chômeur de longue durée » entre en vigueur au 1er janvier",
+      "r": "Le dispositif « Territoires zéro chômeur de longue durée » entre en vigueur au 1er janvier après son adoption à l'Assemblée nationale.",
+      "c": "desequilibres",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "9253f228490f",
+      "t": "Accident du travail : vos indemnités perçues en 2026 seront imposées en totalité, ce que vous devrez déclarer",
+      "r": "La loi de finances pour 2027 supprime l'exonération partielle des indemnités journalières d'accident du travail et de maladie professionnelle, qui seront désormais imposées en totalité.",
+      "c": "desequilibres",
+      "s": "Capital",
+      "f": "budget-2027"
+    },
+    {
+      "d": "2027-01-02",
+      "i": "8ffa8e8d7ffd",
+      "t": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+      "r": "Thomas Piketty propose la mise en place d'un quotient conjugal égalitaire pour assurer une égalisation des revenus après impôt entre les femmes et les hommes.",
+      "c": "desequilibres",
+      "s": "Le Monde",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "b3ef371669ed",
+      "t": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+      "r": "La SNCF applique une hausse de 1,5 % en moyenne sur les tarifs de ses trains Inoui à compter du 2 janvier.",
+      "c": "entreprises",
+      "s": "franceinfo",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "5b3a0ff9ad66",
+      "t": "Les robots-taxis se rapprochent des rues de Londres",
+      "r": "Plusieurs opérateurs attendent l'autorisation des autorités de transport pour déployer des taxis sans chauffeur à Londres.",
+      "c": "entreprises",
+      "s": "Le Figaro",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "e04479779e46",
+      "t": "Pour solder ses accusations dans le scandale Cambridge Analytica, Meta accepte de payer 150 millions de dollars au Texas",
+      "r": "Meta accepte de verser 150 millions de dollars à l'État du Texas pour solder ses accusations dans le scandale Cambridge Analytica.",
+      "c": "entreprises",
+      "s": "BFM Business",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "5da3e457f53a",
+      "t": "Fonds en euros : comment juger le taux de son assurance vie. La chronique de Jean-Jacques Manceau",
+      "r": "La chronique de Capital décrypte le taux des fonds en euros dévoilé par les assureurs et aide à évaluer la performance de son assurance vie.",
+      "c": "epargne",
+      "s": "Capital",
+      "f": null
+    },
+    {
+      "d": "2027-01-02",
+      "i": "a4a0abaf7723",
+      "t": "Le transfert sans frais, un atout-clé du PER à exploiter",
+      "r": "Le Monde rappelle l'intérêt de la règle du transfert sans frais du plan d'épargne-retraite (PER) après cinq ans d'immobilisation pour optimiser son placement.",
+      "c": "epargne",
+      "s": "Le Monde",
+      "f": null
+    },
     {
       "d": "2027-01-01",
       "i": "65090564c6bf",

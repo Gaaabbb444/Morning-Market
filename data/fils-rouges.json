@@ -1,6 +1,6 @@
 {
   "version_schema": 1,
-  "mis_a_jour_le": "2027-01-01T17:46:40+01:00",
+  "mis_a_jour_le": "2027-01-02T12:20:19+01:00",
   "fils": [
     {
       "id": "budget-2027",
@@ -1529,6 +1529,17 @@
               "url": "https://www.franceinfo.fr/environnement/energie/le-syndicat-national-des-energies-renouvelables-se-dit-estomaque-par-la-resiliation-anticipee-de-contrats-des-producteurs-d-energie-solaire-avec-l-etat_8350943.html#xtor=RSS-3-%5Beconomie%5D"
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "resume": "La loi de finances pour 2027 supprime l'exonération partielle des indemnités journalières d'accident du travail et de maladie professionnelle, qui seront désormais imposées en totalité dès les sommes perçues en 2026.",
+          "liens": [
+            {
+              "titre": "Accident du travail : vos indemnités perçues en 2026 seront imposées en totalité, ce que vous devrez déclarer",
+              "source": "Capital",
+              "url": "https://www.capital.fr/votre-carriere/accident-du-travail-vos-indemnites-percues-en-2026-seront-imposees-en-totalite-ce-que-vous-devrez-declarer-1533029"
+            }
+          ]
         }
       ]
     },
@@ -2648,6 +2659,22 @@
               "titre": "Guerre en Iran : la menace de nouvelles attaques américaines fait s’envoler le pétrole de plus de 5%",
               "source": "Le Figaro",
               "url": "https://www.lefigaro.fr/conjoncture/marches-le-petrole-bondit-avec-le-risque-de-nouvelles-frappes-en-iran-20261231"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "resume": "De nouvelles frappes menées par les États-Unis et Israël contre l'Iran entraînent des ripostes et provoquent la suspension des vols de plusieurs compagnies aériennes européennes vers le Moyen-Orient.",
+          "liens": [
+            {
+              "titre": "Les Etats-Unis et Israël frappent l’Iran à nouveau",
+              "source": "L'Opinion",
+              "url": "https://www.lopinion.fr/international/les-etats-unis-et-israel-frappent-liran-a-nouveau"
+            },
+            {
+              "titre": "Frappes contre l’Iran : Air France, Lufthansa et British Airways suspendent leurs vols au Moyen-Orient",
+              "source": "La Tribune",
+              "url": "https://www.latribune.fr/article/transports/38369594766161/frappes-contre-l-iran-air-france-lufthansa-et-british-airways-suspendent-leurs-vols-au-moyen-orient"
             }
           ]
         }
@@ -7470,6 +7497,32 @@
               "titre": "L’IA fait la chasse aux déchets",
               "source": "BFM Business",
               "url": "https://www.bfmtv.com/economie/video-l-ia-fait-la-chasse-aux-dechets_VN-202612310321.html"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "resume": "Le Parlement chinois présente un projet de réglementation pour encadrer l'intelligence artificielle face aux risques extrêmes, tandis que les enjeux de cybersécurité et les prévisions économiques liées à cette technologie continuent de mobiliser les experts.",
+          "liens": [
+            {
+              "titre": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
+              "source": "BFM Business",
+              "url": "https://www.bfmtv.com/economie/international/que-l-ia-soit-orientee-vers-le-bien-la-chine-a-presente-un-projet-de-reglementation-face-aux-risques-extremes-de-l-intelligence-artificielle_AD-202701020145.html"
+            },
+            {
+              "titre": "Piratages des banques et des transports dopés à l’IA, cybersécurité : 2027 sera-t-elle vraiment l’année de tous les dangers ?",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/piratages-des-banques-et-des-transports-dopes-a-l-ia-cybersecurite-2027-sera-t-elle-vraiment-l-annee-de-tous-les-dangers-20270102"
+            },
+            {
+              "titre": "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027",
+              "source": "Le Figaro",
+              "url": "https://www.lefigaro.fr/secteur/high-tech/cyberapocalypse-ia-hors-de-controle-openai-en-bourse-les-dossiers-chauds-de-la-tech-a-suivre-en-2027-20270102"
+            },
+            {
+              "titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+              "source": "Le Monde",
+              "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html"
             }
           ]
         }
